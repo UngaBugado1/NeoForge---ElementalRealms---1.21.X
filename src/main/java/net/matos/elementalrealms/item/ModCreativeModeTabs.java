@@ -35,6 +35,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.FUNGUS_SPORES.get());
                         pOutput.accept(ModItems.TECTORAX_SPAWN_EGG.get());
                         pOutput.accept(ModItems.ROCKSPINE_SPAWN_EGG.get());
+                        pOutput.accept(ModItems.PRIMAL_CLUB.get());
                     })
                     .build());
 

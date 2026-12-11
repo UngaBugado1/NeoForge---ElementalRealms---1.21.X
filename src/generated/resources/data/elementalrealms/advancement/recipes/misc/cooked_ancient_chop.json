@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cooked_ancient_meat": {
+      "conditions": {
+        "items": [
+          {
+            "items": "elementalrealms:cooked_ancient_meat"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "elementalrealms:cooked_ancient_chop"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_cooked_ancient_meat"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "elementalrealms:cooked_ancient_chop"
+    ]
+  }
+}

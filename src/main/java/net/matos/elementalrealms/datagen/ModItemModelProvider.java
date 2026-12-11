@@ -1,0 +1,60 @@
+
+package net.matos.elementalrealms.datagen;
+
+import net.matos.elementalrealms.ElementalRealms;
+import net.matos.elementalrealms.block.ModBlocks;
+import net.matos.elementalrealms.item.ModItems;
+import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.block.Block;
+import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import net.neoforged.neoforge.registries.DeferredBlock;
+
+public class ModItemModelProvider extends ItemModelProvider {
+    public ModItemModelProvider(PackOutput output, ExistingFileHelper existingFileHelper) {
+        super(output, ElementalRealms.MOD_ID, existingFileHelper);
+    }
+
+    @Override
+    protected void registerModels() {
+        basicItem(ModItems.ANCIENT_STEW.get());
+        basicItem(ModItems.FUNGUS_SPORES.get());
+        basicItem(ModItems.VERINDITE_CRYSTAL.get());
+        basicItem(ModItems.BUCKET_OF_MOSSHROOM.get());
+        basicItem(ModItems.RAW_ANCIENT_CHOP.get());
+        basicItem(ModItems.COOKED_ANCIENT_CHOP.get());
+        basicItem(ModItems.GOLDEN_ESSENCE.get());
+
+        withExistingParent(ModItems.MOSSBACK_TOAD_SPAWN_EGG.getId().getPath(),
+                mcLoc("item/template_spawn_egg"));
+        basicItem(ModItems.MOSSHROOM_CAP.get());
+        withExistingParent(ModItems.MOSSHROOM_SPAWN_EGG.getId().getPath(),
+                mcLoc("item/template_spawn_egg"));
+
+        basicItem(ModItems.PRIMAL_CLUB.get());
+
+        withExistingParent(ModItems.ROCKSPINE_SPAWN_EGG.getId().getPath(),
+                mcLoc("item/template_spawn_egg"));
+        withExistingParent(ModItems.TECTORAX_SPAWN_EGG.getId().getPath(),
+                mcLoc("item/template_spawn_egg"));
+    }
+
+    public void buttonItem(DeferredBlock<Block> block, DeferredBlock<Block> baseBlock) {
+        this.withExistingParent(block.getId().getPath(), mcLoc("block/button_inventory"))
+                .texture("texture", ResourceLocation.fromNamespaceAndPath(ElementalRealms.MOD_ID,
+                        "block/" + baseBlock.getId().getPath()));
+    }
+
+    public void fenceItem(DeferredBlock<Block> block, DeferredBlock<Block> baseBlock) {
+        this.withExistingParent(block.getId().getPath(), mcLoc("block/fence_inventory"))
+                .texture("texture", ResourceLocation.fromNamespaceAndPath(ElementalRealms.MOD_ID,
+                        "block/" + baseBlock.getId().getPath()));
+    }
+
+    public void wallItem(DeferredBlock<Block> block, DeferredBlock<Block> baseBlock) {
+        this.withExistingParent(block.getId().getPath(), mcLoc("block/wall_inventory"))
+                .texture("wall", ResourceLocation.fromNamespaceAndPath(ElementalRealms.MOD_ID,
+                        "block/" + baseBlock.getId().getPath()));
+    }
+}

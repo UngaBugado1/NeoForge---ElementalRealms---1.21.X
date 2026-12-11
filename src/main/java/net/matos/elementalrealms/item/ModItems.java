@@ -4,6 +4,7 @@ import net.matos.elementalrealms.ElementalRealms;
 import net.matos.elementalrealms.entity.ModEntities;
 import net.matos.elementalrealms.item.custom.*;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
@@ -69,8 +70,9 @@ public class ModItems {
             () -> new DeferredSpawnEggItem(ModEntities.ROCKSPINE, 0x786750, 0x6B322F,
                     new Item.Properties()));
 
-    public static final DeferredItem<Item> PRIMAL_CLUB = ITEMS.register(
-            "primal_club", PrimalClubItem::new);
+    public static final DeferredItem<PrimalClubItem> PRIMAL_CLUB =
+            ITEMS.register("primal_club",
+            () -> new PrimalClubItem(new Item.Properties()));
 
 
 

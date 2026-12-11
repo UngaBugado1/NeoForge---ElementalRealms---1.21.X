@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "group": "ancient_meat",
+  "ingredient": {
+    "item": "elementalrealms:raw_ancient_meat"
+  },
+  "result": {
+    "count": 1,
+    "id": "elementalrealms:cooked_ancient_meat"
+  }
+}

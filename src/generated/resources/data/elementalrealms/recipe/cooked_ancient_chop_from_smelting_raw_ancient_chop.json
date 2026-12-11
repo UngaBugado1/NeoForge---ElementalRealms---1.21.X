@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "group": "ancient_chop",
+  "ingredient": {
+    "item": "elementalrealms:raw_ancient_chop"
+  },
+  "result": {
+    "count": 1,
+    "id": "elementalrealms:cooked_ancient_chop"
+  }
+}
