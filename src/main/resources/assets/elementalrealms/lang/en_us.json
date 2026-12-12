@@ -20,12 +20,17 @@
   "block.elementalrealms.terraite": "Terraite",
   "block.elementalrealms.terraite_stairs": "Terraite Stairs",
   "block.elementalrealms.terraite_slab": "Terraite Slab",
+  "block.elementalrealms.terraite_wall": "Terraite Wall",
   "block.elementalrealms.polished_terraite": "Polished Terraite",
   "block.elementalrealms.polished_terraite_stairs": "Polished Terraite Stairs",
   "block.elementalrealms.polished_terraite_slab": "Polished Terraite Slab",
+  "block.elementalrealms.polished_terraite_wall": "Polished Terraite Wall",
+  "block.elementalrealms.polished_terraite_pressure_plate": "Polished Terraite Pressure Plate",
+  "block.elementalrealms.polished_terraite_button": "Polished Terraite Button",
   "block.elementalrealms.terraite_bricks": "Terraite Bricks",
   "block.elementalrealms.terraite_bricks_stairs": "Terraite Bricks Stairs",
   "block.elementalrealms.terraite_bricks_slab": "Terraite Bricks Slab",
+  "block.elementalrealms.terraite_bricks_wall": "Terraite Bricks Wall",
 
   "tooltip.elementalrealms.mosshroom_cap": "How could you do §4§lTHIS?§r",
 

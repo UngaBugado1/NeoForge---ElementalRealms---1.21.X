@@ -39,12 +39,17 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.TERRAITE.get());
                         pOutput.accept(ModBlocks.TERRAITE_STAIRS.get());
                         pOutput.accept(ModBlocks.TERRAITE_SLAB.get());
+                        pOutput.accept(ModBlocks.TERRAITE_WALL.get());
                         pOutput.accept(ModBlocks.POLISHED_TERRAITE.get());
                         pOutput.accept(ModBlocks.POLISHED_TERRAITE_STAIRS.get());
                         pOutput.accept(ModBlocks.POLISHED_TERRAITE_SLAB.get());
+                        pOutput.accept(ModBlocks.POLISHED_TERRAITE_WALL.get());
+                        pOutput.accept(ModBlocks.POLISHED_TERRAITE_PRESSURE_PLATE.get());
+                        pOutput.accept(ModBlocks.POLISHED_TERRAITE_BUTTON.get());
                         pOutput.accept(ModBlocks.TERRAITE_BRICKS.get());
                         pOutput.accept(ModBlocks.TERRAITE_BRICKS_STAIRS.get());
                         pOutput.accept(ModBlocks.TERRAITE_BRICKS_SLAB.get());
+                        pOutput.accept(ModBlocks.TERRAITE_BRICKS_WALL.get());
                     })
                     .build());
 

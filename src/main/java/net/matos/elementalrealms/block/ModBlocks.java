@@ -8,6 +8,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -41,6 +42,9 @@ public class ModBlocks {
     public static final DeferredBlock<Block> TERRAITE_SLAB = registerBlock("terraite_slab",
             () -> new SlabBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
 
+    public static final DeferredBlock<Block> TERRAITE_WALL = registerBlock("terraite_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+
 
 
 
@@ -54,6 +58,15 @@ public class ModBlocks {
     public static final DeferredBlock<Block> POLISHED_TERRAITE_SLAB = registerBlock("polished_terraite_slab",
             () -> new SlabBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
 
+    public static final DeferredBlock<Block> POLISHED_TERRAITE_WALL = registerBlock("polished_terraite_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> POLISHED_TERRAITE_PRESSURE_PLATE = registerBlock("polished_terraite_pressure_plate",
+            () -> new PressurePlateBlock(BlockSetType.POLISHED_BLACKSTONE, BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> POLISHED_TERRAITE_BUTTON = registerBlock("polished_terraite_button",
+            () -> new ButtonBlock(BlockSetType.POLISHED_BLACKSTONE, 10, BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops().noCollission()));
+
 
 
 
@@ -66,6 +79,12 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> TERRAITE_BRICKS_SLAB = registerBlock("terraite_bricks_slab",
             () -> new SlabBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> TERRAITE_BRICKS_WALL = registerBlock("terraite_bricks_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+
+
+
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
         DeferredBlock<T> toReturn = BLOCKS.register(name, block);

@@ -22,18 +22,23 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.TERRAITE.get())
                 .add(ModBlocks.TERRAITE_STAIRS.get())
                 .add(ModBlocks.TERRAITE_SLAB.get())
+                .add(ModBlocks.TERRAITE_WALL.get())
                 .add(ModBlocks.POLISHED_TERRAITE.get())
                 .add(ModBlocks.POLISHED_TERRAITE_STAIRS.get())
                 .add(ModBlocks.POLISHED_TERRAITE_SLAB.get())
+                .add(ModBlocks.POLISHED_TERRAITE_WALL.get())
                 .add(ModBlocks.TERRAITE_BRICKS.get())
                 .add(ModBlocks.TERRAITE_BRICKS_STAIRS.get())
-                .add(ModBlocks.TERRAITE_BRICKS_SLAB.get());
+                .add(ModBlocks.TERRAITE_BRICKS_SLAB.get())
+                .add(ModBlocks.TERRAITE_BRICKS_WALL.get());
 
         this.tag(BlockTags.NEEDS_IRON_TOOL);
 
         this.tag(BlockTags.NEEDS_DIAMOND_TOOL);
 
-
+        tag(BlockTags.WALLS).add(ModBlocks.TERRAITE_WALL.get());
+        tag(BlockTags.WALLS).add(ModBlocks.POLISHED_TERRAITE_WALL.get());
+        tag(BlockTags.WALLS).add(ModBlocks.TERRAITE_BRICKS_WALL.get());
     }
 }
 

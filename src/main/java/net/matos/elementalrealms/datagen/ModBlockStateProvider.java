@@ -21,21 +21,28 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockWithItem(ModBlocks.TERRAITE);
         stairsBlock(((StairBlock) ModBlocks.TERRAITE_STAIRS.get()), blockTexture(ModBlocks.TERRAITE.get()));
         slabBlock(((SlabBlock) ModBlocks.TERRAITE_SLAB.get()), blockTexture(ModBlocks.TERRAITE.get()), blockTexture(ModBlocks.TERRAITE.get()));
+        wallBlock(((WallBlock) ModBlocks.TERRAITE_WALL.get()), blockTexture(ModBlocks.TERRAITE.get()));
 
         blockWithItem(ModBlocks.POLISHED_TERRAITE);
         stairsBlock(((StairBlock) ModBlocks.POLISHED_TERRAITE_STAIRS.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()));
         slabBlock(((SlabBlock) ModBlocks.POLISHED_TERRAITE_SLAB.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()));
+        wallBlock(((WallBlock) ModBlocks.POLISHED_TERRAITE_WALL.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()));
 
         blockWithItem(ModBlocks.TERRAITE_BRICKS);
         stairsBlock(((StairBlock) ModBlocks.TERRAITE_BRICKS_STAIRS.get()), blockTexture(ModBlocks.TERRAITE_BRICKS.get()));
         slabBlock(((SlabBlock) ModBlocks.TERRAITE_BRICKS_SLAB.get()), blockTexture(ModBlocks.TERRAITE_BRICKS.get()), blockTexture(ModBlocks.TERRAITE_BRICKS.get()));
+        wallBlock(((WallBlock) ModBlocks.TERRAITE_BRICKS_WALL.get()), blockTexture(ModBlocks.TERRAITE_BRICKS.get()));
 
         blockItem(ModBlocks.TERRAITE_STAIRS);
         blockItem(ModBlocks.TERRAITE_SLAB);
         blockItem(ModBlocks.POLISHED_TERRAITE_STAIRS);
         blockItem(ModBlocks.POLISHED_TERRAITE_SLAB);
+        blockItem(ModBlocks.POLISHED_TERRAITE_PRESSURE_PLATE);
         blockItem(ModBlocks.TERRAITE_BRICKS_STAIRS);
         blockItem(ModBlocks.TERRAITE_BRICKS_SLAB);
+
+        pressurePlateBlock(((PressurePlateBlock) ModBlocks.POLISHED_TERRAITE_PRESSURE_PLATE.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()));
+        buttonBlock(((ButtonBlock) ModBlocks.POLISHED_TERRAITE_BUTTON.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()));
     }
 
     private void blockWithItem(DeferredBlock<Block> deferredBlock) {

@@ -40,6 +40,13 @@ public class ModItemModelProvider extends ItemModelProvider {
                 mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.TECTORAX_SPAWN_EGG.getId().getPath(),
                 mcLoc("item/template_spawn_egg"));
+
+
+        buttonItem(ModBlocks.POLISHED_TERRAITE_BUTTON, ModBlocks.POLISHED_TERRAITE);
+
+        wallItem(ModBlocks.TERRAITE_WALL, ModBlocks.TERRAITE);
+        wallItem(ModBlocks.POLISHED_TERRAITE_WALL, ModBlocks.POLISHED_TERRAITE);
+        wallItem(ModBlocks.TERRAITE_BRICKS_WALL, ModBlocks.TERRAITE_BRICKS);
     }
 
     public void buttonItem(DeferredBlock<Block> block, DeferredBlock<Block> baseBlock) {

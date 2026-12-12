@@ -1,4 +1,4 @@
-// 1.21	2026-12-12T16:42:24.9321349	Item Models: elementalrealms
+// 1.21	2026-12-12T22:39:19.8190346	Item Models: elementalrealms
 cde9552bc679449c15894234549ea44773a46b52 assets/elementalrealms/models/item/ancient_stew.json
 f288261c7d8b5e0998343d370dff06176f111d8b assets/elementalrealms/models/item/bucket_of_mosshroom.json
 2ff26d22eb0af3f22e4ebb5b0543cf2700b22a9d assets/elementalrealms/models/item/cooked_ancient_chop.json
@@ -7,8 +7,12 @@ c16964b8de10956d87a970d15b919f5256407b78 assets/elementalrealms/models/item/fung
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/elementalrealms/models/item/mossback_toad_spawn_egg.json
 b68f7f6b929f22598b5f31f265a49d7d441728dd assets/elementalrealms/models/item/mosshroom_cap.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/elementalrealms/models/item/mosshroom_spawn_egg.json
+cdbeedceee5f1b2c68316bc83180ad46db92d862 assets/elementalrealms/models/item/polished_terraite_button.json
+871f91f4a960f71b78e08049ce8eadfa4dddbd80 assets/elementalrealms/models/item/polished_terraite_wall.json
 0107c96e9d836a9432ff4f82c2878d4f69ce8a1f assets/elementalrealms/models/item/primal_club.json
 38ca7e2711c402e5f0859ae42a7c28cfba84c944 assets/elementalrealms/models/item/raw_ancient_chop.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/elementalrealms/models/item/rockspine_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/elementalrealms/models/item/tectorax_spawn_egg.json
+9d8e134f0c39c183931f931d711046b5e12571d6 assets/elementalrealms/models/item/terraite_bricks_wall.json
+a98ac07d98589791526edefd93c43220918a7821 assets/elementalrealms/models/item/terraite_wall.json
 1dec09705f3944f3e9cd6d9cda85bc503a7138f9 assets/elementalrealms/models/item/verindite_crystal.json

@@ -57,14 +57,19 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
 
         stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_STAIRS.get(), 1);
         stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_WALL.get(), 1);
         stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.POLISHED_TERRAITE_STAIRS.get(), 1);
         stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.POLISHED_TERRAITE_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.POLISHED_TERRAITE_WALL.get(), 2);
         stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_BRICKS_STAIRS.get(), 1);
         stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_BRICKS_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_BRICKS_WALL.get(), 1);
         stonecuttingRecipe(pRecipeOutput, ModBlocks.POLISHED_TERRAITE.get(), ModBlocks.POLISHED_TERRAITE_STAIRS.get(), 1);
         stonecuttingRecipe(pRecipeOutput, ModBlocks.POLISHED_TERRAITE.get(), ModBlocks.POLISHED_TERRAITE_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.POLISHED_TERRAITE.get(), ModBlocks.POLISHED_TERRAITE_WALL.get(), 1);
         stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE_BRICKS.get(), ModBlocks.TERRAITE_BRICKS_STAIRS.get(), 1);
         stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE_BRICKS.get(), ModBlocks.TERRAITE_BRICKS_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE_BRICKS.get(), ModBlocks.TERRAITE_BRICKS_WALL.get(), 1);
 
 
         slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.TERRAITE_SLAB.get(), ModBlocks.TERRAITE.get());
@@ -77,6 +82,14 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy("has_polished_terraite", has(ModBlocks.POLISHED_TERRAITE.get())).save(pRecipeOutput);
         stairBuilder(ModBlocks.TERRAITE_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.TERRAITE_BRICKS.get())).group("terraite_bricks")
                 .unlockedBy("has_terraite_bricks", has(ModBlocks.TERRAITE_BRICKS.get())).save(pRecipeOutput);
+
+        wall(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.TERRAITE_WALL.get(), ModBlocks.TERRAITE.get());
+        wall(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_TERRAITE_WALL.get(), ModBlocks.POLISHED_TERRAITE.get());
+        wall(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.TERRAITE_BRICKS_WALL.get(), ModBlocks.TERRAITE_BRICKS.get());
+
+        pressurePlate(pRecipeOutput, ModBlocks.POLISHED_TERRAITE_PRESSURE_PLATE.get(), ModBlocks.POLISHED_TERRAITE.get());
+        buttonBuilder(ModBlocks.POLISHED_TERRAITE_BUTTON.get(), Ingredient.of(ModBlocks.POLISHED_TERRAITE.get())).group("polished_terraite")
+                .unlockedBy("has_polished_terraite", has(ModBlocks.POLISHED_TERRAITE.get())).save(pRecipeOutput);
     }
 
     protected static void oreSmelting(RecipeOutput pRecipeOutput, List<ItemLike> pIngredients, RecipeCategory pCategory, ItemLike pResult,

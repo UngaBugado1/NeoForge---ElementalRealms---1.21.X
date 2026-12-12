@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "elementalrealms:block/polished_terraite_pressure_plate"
+    },
+    "powered=true": {
+      "model": "elementalrealms:block/polished_terraite_pressure_plate_down"
+    }
+  }
+}
