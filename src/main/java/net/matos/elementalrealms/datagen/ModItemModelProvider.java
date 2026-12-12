@@ -25,14 +25,16 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.RAW_ANCIENT_CHOP.get());
         basicItem(ModItems.COOKED_ANCIENT_CHOP.get());
         basicItem(ModItems.GOLDEN_ESSENCE.get());
+        basicItem(ModItems.MOSSHROOM_CAP.get());
 
         withExistingParent(ModItems.MOSSBACK_TOAD_SPAWN_EGG.getId().getPath(),
                 mcLoc("item/template_spawn_egg"));
-        basicItem(ModItems.MOSSHROOM_CAP.get());
+
         withExistingParent(ModItems.MOSSHROOM_SPAWN_EGG.getId().getPath(),
                 mcLoc("item/template_spawn_egg"));
 
-        basicItem(ModItems.PRIMAL_CLUB.get());
+        withExistingParent(ModItems.PRIMAL_CLUB.getId().getPath(), mcLoc("item/handheld"))
+                .texture("layer0", modLoc("item/primal_club"));
 
         withExistingParent(ModItems.ROCKSPINE_SPAWN_EGG.getId().getPath(),
                 mcLoc("item/template_spawn_egg"));

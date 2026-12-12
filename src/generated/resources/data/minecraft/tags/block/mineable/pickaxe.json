@@ -1,3 +1,13 @@
 {
-  "values": []
+  "values": [
+    "elementalrealms:terraite",
+    "elementalrealms:terraite_stairs",
+    "elementalrealms:terraite_slab",
+    "elementalrealms:polished_terraite",
+    "elementalrealms:polished_terraite_stairs",
+    "elementalrealms:polished_terraite_slab",
+    "elementalrealms:terraite_bricks",
+    "elementalrealms:terraite_bricks_stairs",
+    "elementalrealms:terraite_bricks_slab"
+  ]
 }

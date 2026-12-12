@@ -6,8 +6,7 @@ import net.matos.elementalrealms.block.custom.RawAncientMeatBlock;
 import net.matos.elementalrealms.item.ModItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
@@ -28,6 +27,45 @@ public class ModBlocks {
             registerBlock("cooked_ancient_meat", () -> new CookedAncientMeatBlock(BlockBehaviour.Properties.of()
                     .strength(0.8F)
                     .sound(SoundType.HONEY_BLOCK)));
+
+
+
+    // Terraite
+    public static final DeferredBlock<Block> TERRAITE = registerBlock("terraite",
+            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.TUFF).strength(3f)));
+
+    public static final DeferredBlock<Block> TERRAITE_STAIRS = registerBlock("terraite_stairs",
+            () -> new StairBlock(ModBlocks.TERRAITE.get().defaultBlockState(),
+                    BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> TERRAITE_SLAB = registerBlock("terraite_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+
+
+
+
+    public static final DeferredBlock<Block> POLISHED_TERRAITE = registerBlock("polished_terraite",
+            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.POLISHED_TUFF).strength(3)));
+
+    public static final DeferredBlock<Block> POLISHED_TERRAITE_STAIRS = registerBlock("polished_terraite_stairs",
+            () -> new StairBlock(ModBlocks.POLISHED_TERRAITE.get().defaultBlockState(),
+                    BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> POLISHED_TERRAITE_SLAB = registerBlock("polished_terraite_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+
+
+
+
+    public static final DeferredBlock<Block> TERRAITE_BRICKS = registerBlock("terraite_bricks",
+            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.TUFF_BRICKS).strength(3)));
+
+    public static final DeferredBlock<Block> TERRAITE_BRICKS_STAIRS = registerBlock("terraite_bricks_stairs",
+            () -> new StairBlock(ModBlocks.TERRAITE_BRICKS.get().defaultBlockState(),
+                    BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> TERRAITE_BRICKS_SLAB = registerBlock("terraite_bricks_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
         DeferredBlock<T> toReturn = BLOCKS.register(name, block);

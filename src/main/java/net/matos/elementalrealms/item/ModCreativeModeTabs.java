@@ -36,6 +36,15 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.TECTORAX_SPAWN_EGG.get());
                         pOutput.accept(ModItems.ROCKSPINE_SPAWN_EGG.get());
                         pOutput.accept(ModItems.PRIMAL_CLUB.get());
+                        pOutput.accept(ModBlocks.TERRAITE.get());
+                        pOutput.accept(ModBlocks.TERRAITE_STAIRS.get());
+                        pOutput.accept(ModBlocks.TERRAITE_SLAB.get());
+                        pOutput.accept(ModBlocks.POLISHED_TERRAITE.get());
+                        pOutput.accept(ModBlocks.POLISHED_TERRAITE_STAIRS.get());
+                        pOutput.accept(ModBlocks.POLISHED_TERRAITE_SLAB.get());
+                        pOutput.accept(ModBlocks.TERRAITE_BRICKS.get());
+                        pOutput.accept(ModBlocks.TERRAITE_BRICKS_STAIRS.get());
+                        pOutput.accept(ModBlocks.TERRAITE_BRICKS_SLAB.get());
                     })
                     .build());
 

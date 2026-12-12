@@ -1,1 +1,10 @@
-// 1.21	2026-12-11T18:18:46.6192285	Loot Tables
+// 1.21	2026-12-12T20:11:45.2879902	Loot Tables
+be7b7283b7ad2639287778952ad3a99cd3650283 data/elementalrealms/loot_table/blocks/polished_terraite.json
+db8d4b7e0cad803306d725ad7ad94c5e40e4fe50 data/elementalrealms/loot_table/blocks/polished_terraite_slab.json
+c0e98ec581658e981d70c281a8db6d64bcfa1cfe data/elementalrealms/loot_table/blocks/polished_terraite_stairs.json
+32e6b453c98feee39d2a70becb087237fbfca266 data/elementalrealms/loot_table/blocks/terraite.json
+1dfd9fb9f2112e4cb483a9c01e8cc57430d24ad6 data/elementalrealms/loot_table/blocks/terraite_bricks.json
+d2063b511fae4c371d164459ee8cdd53ce3b7cf8 data/elementalrealms/loot_table/blocks/terraite_bricks_slab.json
+0a23cf72efbb4a9859f96f1f76c81c604e82a1d7 data/elementalrealms/loot_table/blocks/terraite_bricks_stairs.json
+ec181aeef9eeffe9e7b361e96ac2412885ad5c10 data/elementalrealms/loot_table/blocks/terraite_slab.json
+e80e3a1c07fa7d31e2c56ec60a4122ed220de089 data/elementalrealms/loot_table/blocks/terraite_stairs.json

@@ -46,6 +46,37 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .requires(Items.BOWL)
                 .requires(ModItems.MOSSHROOM_CAP.get())
                 .unlockedBy("has_golden_essence", has(ModItems.GOLDEN_ESSENCE.get())).save(pRecipeOutput);
+
+// Terraite
+        polishedRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.POLISHED_TERRAITE.get());
+        brickRecipe(pRecipeOutput, ModBlocks.POLISHED_TERRAITE.get(), ModBlocks.TERRAITE_BRICKS.get());
+
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.POLISHED_TERRAITE.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_BRICKS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.POLISHED_TERRAITE.get(), ModBlocks.TERRAITE_BRICKS.get(), 1);
+
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.POLISHED_TERRAITE_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.POLISHED_TERRAITE_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_BRICKS_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_BRICKS_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.POLISHED_TERRAITE.get(), ModBlocks.POLISHED_TERRAITE_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.POLISHED_TERRAITE.get(), ModBlocks.POLISHED_TERRAITE_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE_BRICKS.get(), ModBlocks.TERRAITE_BRICKS_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.TERRAITE_BRICKS.get(), ModBlocks.TERRAITE_BRICKS_SLAB.get(), 2);
+
+
+        slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.TERRAITE_SLAB.get(), ModBlocks.TERRAITE.get());
+        slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_TERRAITE_SLAB.get(), ModBlocks.POLISHED_TERRAITE.get());
+        slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.TERRAITE_BRICKS_SLAB.get(), ModBlocks.TERRAITE_BRICKS.get());
+
+        stairBuilder(ModBlocks.TERRAITE_STAIRS.get(), Ingredient.of(ModBlocks.TERRAITE.get())).group("terraite")
+                .unlockedBy("has_terraite", has(ModBlocks.TERRAITE.get())).save(pRecipeOutput);
+        stairBuilder(ModBlocks.POLISHED_TERRAITE_STAIRS.get(), Ingredient.of(ModBlocks.POLISHED_TERRAITE.get())).group("polished_terraite")
+                .unlockedBy("has_polished_terraite", has(ModBlocks.POLISHED_TERRAITE.get())).save(pRecipeOutput);
+        stairBuilder(ModBlocks.TERRAITE_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.TERRAITE_BRICKS.get())).group("terraite_bricks")
+                .unlockedBy("has_terraite_bricks", has(ModBlocks.TERRAITE_BRICKS.get())).save(pRecipeOutput);
     }
 
     protected static void oreSmelting(RecipeOutput pRecipeOutput, List<ItemLike> pIngredients, RecipeCategory pCategory, ItemLike pResult,
@@ -66,5 +97,29 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
             SimpleCookingRecipeBuilder.generic(Ingredient.of(itemlike), pCategory, pResult, pExperience, pCookingTime, pCookingSerializer, factory).group(pGroup).unlockedBy(getHasName(itemlike), has(itemlike))
                     .save(pRecipeOutput, "elementalrealms:" + getItemName(pResult) + pRecipeName + "_" + getItemName(itemlike));
         }
+    }
+
+    protected static void polishedRecipe(RecipeOutput pRecipeOutput, ItemLike pIngredient, ItemLike pResult) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, pResult, 4)
+                .pattern("##")
+                .pattern("##")
+                .define('#', pIngredient)
+                .unlockedBy(getHasName(pIngredient), has(pIngredient))
+                .save(pRecipeOutput);
+    }
+
+    protected static void brickRecipe(RecipeOutput pRecipeOutput, ItemLike pIngredient, ItemLike pResult) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, pResult, 4)
+                .pattern("##")
+                .pattern("##")
+                .define('#', pIngredient)
+                .unlockedBy(getHasName(pIngredient), has(pIngredient))
+                .save(pRecipeOutput);
+    }
+
+    protected static void stonecuttingRecipe(RecipeOutput pRecipeOutput, ItemLike pIngredient, ItemLike pResult, int count) {
+        SingleItemRecipeBuilder.stonecutting(Ingredient.of(pIngredient), RecipeCategory.BUILDING_BLOCKS, pResult, count)
+                .unlockedBy(getHasName(pIngredient), has(pIngredient))
+                .save(pRecipeOutput, "elementalrealms:" + getItemName(pResult) + "_from_" + getItemName(pIngredient) + "_stonecutting");
     }
 }

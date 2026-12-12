@@ -17,6 +17,15 @@
 
   "block.elementalrealms.raw_ancient_meat": "Raw Ancient Meat",
   "block.elementalrealms.cooked_ancient_meat": "Cooked Ancient Meat",
+  "block.elementalrealms.terraite": "Terraite",
+  "block.elementalrealms.terraite_stairs": "Terraite Stairs",
+  "block.elementalrealms.terraite_slab": "Terraite Slab",
+  "block.elementalrealms.polished_terraite": "Polished Terraite",
+  "block.elementalrealms.polished_terraite_stairs": "Polished Terraite Stairs",
+  "block.elementalrealms.polished_terraite_slab": "Polished Terraite Slab",
+  "block.elementalrealms.terraite_bricks": "Terraite Bricks",
+  "block.elementalrealms.terraite_bricks_stairs": "Terraite Bricks Stairs",
+  "block.elementalrealms.terraite_bricks_slab": "Terraite Bricks Slab",
 
   "tooltip.elementalrealms.mosshroom_cap": "How could you do §4§lTHIS?§r",
 

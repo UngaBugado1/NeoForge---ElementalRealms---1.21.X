@@ -18,6 +18,24 @@ public class ModBlockStateProvider extends BlockStateProvider {
 
     @Override
     protected void registerStatesAndModels() {
+        blockWithItem(ModBlocks.TERRAITE);
+        stairsBlock(((StairBlock) ModBlocks.TERRAITE_STAIRS.get()), blockTexture(ModBlocks.TERRAITE.get()));
+        slabBlock(((SlabBlock) ModBlocks.TERRAITE_SLAB.get()), blockTexture(ModBlocks.TERRAITE.get()), blockTexture(ModBlocks.TERRAITE.get()));
+
+        blockWithItem(ModBlocks.POLISHED_TERRAITE);
+        stairsBlock(((StairBlock) ModBlocks.POLISHED_TERRAITE_STAIRS.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()));
+        slabBlock(((SlabBlock) ModBlocks.POLISHED_TERRAITE_SLAB.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()));
+
+        blockWithItem(ModBlocks.TERRAITE_BRICKS);
+        stairsBlock(((StairBlock) ModBlocks.TERRAITE_BRICKS_STAIRS.get()), blockTexture(ModBlocks.TERRAITE_BRICKS.get()));
+        slabBlock(((SlabBlock) ModBlocks.TERRAITE_BRICKS_SLAB.get()), blockTexture(ModBlocks.TERRAITE_BRICKS.get()), blockTexture(ModBlocks.TERRAITE_BRICKS.get()));
+
+        blockItem(ModBlocks.TERRAITE_STAIRS);
+        blockItem(ModBlocks.TERRAITE_SLAB);
+        blockItem(ModBlocks.POLISHED_TERRAITE_STAIRS);
+        blockItem(ModBlocks.POLISHED_TERRAITE_SLAB);
+        blockItem(ModBlocks.TERRAITE_BRICKS_STAIRS);
+        blockItem(ModBlocks.TERRAITE_BRICKS_SLAB);
     }
 
     private void blockWithItem(DeferredBlock<Block> deferredBlock) {
@@ -25,10 +43,7 @@ public class ModBlockStateProvider extends BlockStateProvider {
     }
 
     private void blockItem(DeferredBlock<Block> deferredBlock) {
-        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("mccourse:block/" + deferredBlock.getId().getPath()));
+        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("elementalrealms:block/" + deferredBlock.getId().getPath()));
     }
 
-    private void blockItem(DeferredBlock<Block> deferredBlock, String appendix) {
-        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("mccourse:block/" + deferredBlock.getId().getPath() + appendix));
-    }
 }

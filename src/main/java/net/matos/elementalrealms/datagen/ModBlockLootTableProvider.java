@@ -26,6 +26,21 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
     @Override
     protected void generate() {
+
+        dropSelf(ModBlocks.TERRAITE.get());
+        dropSelf(ModBlocks.TERRAITE_STAIRS.get());
+        this.add(ModBlocks.TERRAITE_SLAB.get(),
+                block -> createSlabItemTable(ModBlocks.TERRAITE_SLAB.get()));
+
+        dropSelf(ModBlocks.POLISHED_TERRAITE.get());
+        dropSelf(ModBlocks.POLISHED_TERRAITE_STAIRS.get());
+        this.add(ModBlocks.POLISHED_TERRAITE_SLAB.get(),
+                block -> createSlabItemTable(ModBlocks.POLISHED_TERRAITE_SLAB.get()));
+
+        dropSelf(ModBlocks.TERRAITE_BRICKS.get());
+        dropSelf(ModBlocks.TERRAITE_BRICKS_STAIRS.get());
+        this.add(ModBlocks.TERRAITE_BRICKS_SLAB.get(),
+                block -> createSlabItemTable(ModBlocks.TERRAITE_BRICKS_SLAB.get()));
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block pBlock, Item item, float minDrops, float maxDrops) {

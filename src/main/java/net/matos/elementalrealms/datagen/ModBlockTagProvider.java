@@ -18,6 +18,22 @@ public class ModBlockTagProvider extends BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider pProvider) {
-        this.tag(BlockTags.MINEABLE_WITH_PICKAXE);
+        this.tag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(ModBlocks.TERRAITE.get())
+                .add(ModBlocks.TERRAITE_STAIRS.get())
+                .add(ModBlocks.TERRAITE_SLAB.get())
+                .add(ModBlocks.POLISHED_TERRAITE.get())
+                .add(ModBlocks.POLISHED_TERRAITE_STAIRS.get())
+                .add(ModBlocks.POLISHED_TERRAITE_SLAB.get())
+                .add(ModBlocks.TERRAITE_BRICKS.get())
+                .add(ModBlocks.TERRAITE_BRICKS_STAIRS.get())
+                .add(ModBlocks.TERRAITE_BRICKS_SLAB.get());
+
+        this.tag(BlockTags.NEEDS_IRON_TOOL);
+
+        this.tag(BlockTags.NEEDS_DIAMOND_TOOL);
+
+
     }
 }
+
