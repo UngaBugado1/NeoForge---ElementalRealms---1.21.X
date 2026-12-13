@@ -39,6 +39,15 @@ public class ModBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.WALLS).add(ModBlocks.TERRAITE_WALL.get());
         tag(BlockTags.WALLS).add(ModBlocks.POLISHED_TERRAITE_WALL.get());
         tag(BlockTags.WALLS).add(ModBlocks.TERRAITE_BRICKS_WALL.get());
+
+        tag(BlockTags.FENCES).add(ModBlocks.ARCHAIC_FENCE.get());
+        tag(BlockTags.FENCE_GATES).add(ModBlocks.ARCHAIC_FENCE_GATE.get());
+
+        this.tag(BlockTags.LOGS_THAT_BURN)
+                .add(ModBlocks.ARCHAIC_LOG.get())
+                .add(ModBlocks.ARCHAIC_WOOD.get())
+                .add(ModBlocks.STRIPPED_ARCHAIC_LOG.get())
+                .add(ModBlocks.STRIPPED_ARCHAIC_WOOD.get());
     }
 }
 

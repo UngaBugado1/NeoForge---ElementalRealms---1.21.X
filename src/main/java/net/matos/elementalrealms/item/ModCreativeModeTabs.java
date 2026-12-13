@@ -50,6 +50,21 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.TERRAITE_BRICKS_STAIRS.get());
                         pOutput.accept(ModBlocks.TERRAITE_BRICKS_SLAB.get());
                         pOutput.accept(ModBlocks.TERRAITE_BRICKS_WALL.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_LOG.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_WOOD.get());
+                        pOutput.accept(ModBlocks.STRIPPED_ARCHAIC_LOG.get());
+                        pOutput.accept(ModBlocks.STRIPPED_ARCHAIC_WOOD.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_PLANKS.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_STAIRS.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_SLAB.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_FENCE.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_FENCE_GATE.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_DOOR);
+                        pOutput.accept(ModBlocks.ARCHAIC_TRAPDOOR);
+                        pOutput.accept(ModBlocks.ARCHAIC_PRESSURE_PLATE.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_BUTTON.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_LEAVES.get());
+                        pOutput.accept(ModBlocks.ARCHAIC_SAPLING.get());
                     })
                     .build());
 

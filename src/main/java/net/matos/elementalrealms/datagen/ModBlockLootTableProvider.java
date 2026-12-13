@@ -46,6 +46,30 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         this.add(ModBlocks.TERRAITE_BRICKS_SLAB.get(),
                 block -> createSlabItemTable(ModBlocks.TERRAITE_BRICKS_SLAB.get()));
         dropSelf(ModBlocks.TERRAITE_BRICKS_WALL.get());
+
+        this.dropSelf(ModBlocks.ARCHAIC_LOG.get());
+        this.dropSelf(ModBlocks.ARCHAIC_WOOD.get());
+        this.dropSelf(ModBlocks.STRIPPED_ARCHAIC_LOG.get());
+        this.dropSelf(ModBlocks.STRIPPED_ARCHAIC_WOOD.get());
+
+        this.dropSelf(ModBlocks.ARCHAIC_PLANKS.get());
+        this.dropSelf(ModBlocks.ARCHAIC_FENCE.get());
+        this.dropSelf(ModBlocks.ARCHAIC_FENCE_GATE.get());
+        this.dropSelf(ModBlocks.ARCHAIC_SAPLING.get());
+
+        dropSelf(ModBlocks.ARCHAIC_TRAPDOOR.get());
+        this.add(ModBlocks.ARCHAIC_DOOR.get(),
+                block -> createDoorTable(ModBlocks.ARCHAIC_DOOR.get()));
+
+        dropSelf(ModBlocks.ARCHAIC_PRESSURE_PLATE.get());
+        dropSelf(ModBlocks.ARCHAIC_BUTTON.get());
+
+        dropSelf(ModBlocks.ARCHAIC_STAIRS.get());
+        this.add(ModBlocks.ARCHAIC_SLAB.get(),
+                block -> createSlabItemTable(ModBlocks.TERRAITE_BRICKS_SLAB.get()));;
+
+        this.add(ModBlocks.ARCHAIC_LEAVES.get(), block ->
+                createLeavesDrops(block, ModBlocks.ARCHAIC_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block pBlock, Item item, float minDrops, float maxDrops) {

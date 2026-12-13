@@ -13,6 +13,8 @@ import net.matos.elementalrealms.item.ModCreativeModeTabs;
 import net.matos.elementalrealms.item.ModItems;
 import net.matos.elementalrealms.particle.ModParticles;
 import net.matos.elementalrealms.sound.ModSounds;
+import net.matos.elementalrealms.worldgen.tree.ModFoliagePlacers;
+import net.matos.elementalrealms.worldgen.tree.ModTrunkPlacers;
 import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -55,6 +57,8 @@ public class ElementalRealms {
         ModSounds.register(modEventBus);
         ModEffects.register(modEventBus);
         ModParticles.register(modEventBus);
+        ModTrunkPlacers.register(modEventBus);
+        ModFoliagePlacers.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(GoldenBloomHeartHandler.class);
         NeoForge.EVENT_BUS.register(RockspineSoundHandler.class);

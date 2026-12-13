@@ -75,6 +75,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
         slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.TERRAITE_SLAB.get(), ModBlocks.TERRAITE.get());
         slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_TERRAITE_SLAB.get(), ModBlocks.POLISHED_TERRAITE.get());
         slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.TERRAITE_BRICKS_SLAB.get(), ModBlocks.TERRAITE_BRICKS.get());
+        slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.ARCHAIC_SLAB.get(), ModBlocks.ARCHAIC_SLAB.get());
 
         stairBuilder(ModBlocks.TERRAITE_STAIRS.get(), Ingredient.of(ModBlocks.TERRAITE.get())).group("terraite")
                 .unlockedBy("has_terraite", has(ModBlocks.TERRAITE.get())).save(pRecipeOutput);
@@ -82,6 +83,8 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy("has_polished_terraite", has(ModBlocks.POLISHED_TERRAITE.get())).save(pRecipeOutput);
         stairBuilder(ModBlocks.TERRAITE_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.TERRAITE_BRICKS.get())).group("terraite_bricks")
                 .unlockedBy("has_terraite_bricks", has(ModBlocks.TERRAITE_BRICKS.get())).save(pRecipeOutput);
+        stairBuilder(ModBlocks.ARCHAIC_STAIRS.get(), Ingredient.of(ModBlocks.ARCHAIC_PLANKS.get())).group("archaic")
+                .unlockedBy("has_archaic_planks", has(ModBlocks.ARCHAIC_PLANKS.get())).save(pRecipeOutput);
 
         wall(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.TERRAITE_WALL.get(), ModBlocks.TERRAITE.get());
         wall(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_TERRAITE_WALL.get(), ModBlocks.POLISHED_TERRAITE.get());
@@ -90,6 +93,42 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
         pressurePlate(pRecipeOutput, ModBlocks.POLISHED_TERRAITE_PRESSURE_PLATE.get(), ModBlocks.POLISHED_TERRAITE.get());
         buttonBuilder(ModBlocks.POLISHED_TERRAITE_BUTTON.get(), Ingredient.of(ModBlocks.POLISHED_TERRAITE.get())).group("polished_terraite")
                 .unlockedBy("has_polished_terraite", has(ModBlocks.POLISHED_TERRAITE.get())).save(pRecipeOutput);
+
+        pressurePlate(pRecipeOutput, ModBlocks.ARCHAIC_PRESSURE_PLATE.get(), ModBlocks.ARCHAIC_PLANKS.get());
+        buttonBuilder(ModBlocks.ARCHAIC_BUTTON.get(), Ingredient.of(ModBlocks.ARCHAIC_PLANKS.get())).group("archaic")
+                .unlockedBy("has_archaic_planks", has(ModBlocks.ARCHAIC_PLANKS.get())).save(pRecipeOutput);
+
+
+        // Logs to planks
+        planksFromBlock(pRecipeOutput, ModBlocks.ARCHAIC_LOG.get(),
+                ModBlocks.ARCHAIC_PLANKS.get(), "archaic_planks_from_archaic_log");
+
+        planksFromBlock(pRecipeOutput, ModBlocks.STRIPPED_ARCHAIC_LOG.get(),
+                ModBlocks.ARCHAIC_PLANKS.get(), "archaic_planks_from_stripped_archaic_log");
+
+        // Wood blocks to planks
+        planksFromBlock(pRecipeOutput, ModBlocks.ARCHAIC_WOOD.get(),
+                ModBlocks.ARCHAIC_PLANKS.get(), "archaic_planks_from_archaic_wood");
+
+        planksFromBlock(pRecipeOutput, ModBlocks.STRIPPED_ARCHAIC_WOOD.get(),
+                ModBlocks.ARCHAIC_PLANKS.get(), "archaic_planks_from_stripped_archaic_wood");
+
+        // Logs to wood
+        woodFromLogs(pRecipeOutput, ModBlocks.ARCHAIC_LOG.get(),
+                ModBlocks.ARCHAIC_WOOD.get(), "archaic_wood_from_logs");
+
+        woodFromLogs(pRecipeOutput, ModBlocks.STRIPPED_ARCHAIC_LOG.get(),
+                ModBlocks.STRIPPED_ARCHAIC_WOOD.get(), "stripped_archaic_wood_from_logs");
+
+        fenceBuilder(ModBlocks.ARCHAIC_FENCE.get(), Ingredient.of(ModBlocks.ARCHAIC_PLANKS.get())).group("archaic")
+                .unlockedBy("has_archaic_planks", has(ModBlocks.ARCHAIC_PLANKS.get())).save(pRecipeOutput);
+        fenceGateBuilder(ModBlocks.ARCHAIC_FENCE_GATE.get(), Ingredient.of(ModBlocks.ARCHAIC_PLANKS.get())).group("archaic")
+                .unlockedBy("has_archaic_planks", has(ModBlocks.ARCHAIC_PLANKS.get())).save(pRecipeOutput);
+
+        doorBuilder(ModBlocks.ARCHAIC_DOOR.get(), Ingredient.of(ModBlocks.ARCHAIC_PLANKS.get())).group("archaic")
+                .unlockedBy("has_archaic_planks", has(ModBlocks.ARCHAIC_PLANKS.get())).save(pRecipeOutput);
+        trapdoorBuilder(ModBlocks.ARCHAIC_TRAPDOOR.get(), Ingredient.of(ModBlocks.ARCHAIC_PLANKS.get())).group("archaic")
+                .unlockedBy("has_archaic_planks", has(ModBlocks.ARCHAIC_PLANKS.get())).save(pRecipeOutput);
     }
 
     protected static void oreSmelting(RecipeOutput pRecipeOutput, List<ItemLike> pIngredients, RecipeCategory pCategory, ItemLike pResult,
@@ -135,4 +174,32 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy(getHasName(pIngredient), has(pIngredient))
                 .save(pRecipeOutput, "elementalrealms:" + getItemName(pResult) + "_from_" + getItemName(pIngredient) + "_stonecutting");
     }
+
+
+    protected static void planksFromBlock(
+            RecipeOutput output,
+            ItemLike ingredient,
+            ItemLike result,
+            String recipeName
+    ) {
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, result, 4)
+                .requires(ingredient)
+                .unlockedBy(getHasName(ingredient), has(ingredient))
+                .save(output, "elementalrealms:" + recipeName);
+    }
+
+    protected static void woodFromLogs(
+            RecipeOutput output,
+            ItemLike ingredient,
+            ItemLike result,
+            String recipeName
+    ) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, result, 3)
+                .pattern("##")
+                .pattern("##")
+                .define('#', ingredient)
+                .unlockedBy(getHasName(ingredient), has(ingredient))
+                .save(output, "elementalrealms:" + recipeName);
+    }
+
 }
