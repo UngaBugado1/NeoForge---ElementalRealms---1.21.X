@@ -37,13 +37,13 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> TERRAITE_STAIRS = registerBlock("terraite_stairs",
             () -> new StairBlock(ModBlocks.TERRAITE.get().defaultBlockState(),
-                    BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+                    BlockBehaviour.Properties.of().sound(SoundType.TUFF).strength(3f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> TERRAITE_SLAB = registerBlock("terraite_slab",
-            () -> new SlabBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+            () -> new SlabBlock(BlockBehaviour.Properties.of().sound(SoundType.TUFF).strength(3f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> TERRAITE_WALL = registerBlock("terraite_wall",
-            () -> new WallBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+            () -> new WallBlock(BlockBehaviour.Properties.of().sound(SoundType.TUFF).strength(3f).requiresCorrectToolForDrops()));
 
 
 
@@ -53,19 +53,19 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> POLISHED_TERRAITE_STAIRS = registerBlock("polished_terraite_stairs",
             () -> new StairBlock(ModBlocks.POLISHED_TERRAITE.get().defaultBlockState(),
-                    BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+                    BlockBehaviour.Properties.of().sound(SoundType.POLISHED_TUFF).strength(3f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> POLISHED_TERRAITE_SLAB = registerBlock("polished_terraite_slab",
-            () -> new SlabBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+            () -> new SlabBlock(BlockBehaviour.Properties.of().sound(SoundType.POLISHED_TUFF).strength(3f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> POLISHED_TERRAITE_WALL = registerBlock("polished_terraite_wall",
-            () -> new WallBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+            () -> new WallBlock(BlockBehaviour.Properties.of().sound(SoundType.POLISHED_TUFF).strength(3f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> POLISHED_TERRAITE_PRESSURE_PLATE = registerBlock("polished_terraite_pressure_plate",
-            () -> new PressurePlateBlock(BlockSetType.POLISHED_BLACKSTONE, BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+            () -> new PressurePlateBlock(BlockSetType.POLISHED_BLACKSTONE, BlockBehaviour.Properties.of().sound(SoundType.POLISHED_TUFF).strength(3f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> POLISHED_TERRAITE_BUTTON = registerBlock("polished_terraite_button",
-            () -> new ButtonBlock(BlockSetType.POLISHED_BLACKSTONE, 10, BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops().noCollission()));
+            () -> new ButtonBlock(BlockSetType.POLISHED_BLACKSTONE, 10, BlockBehaviour.Properties.of().sound(SoundType.POLISHED_TUFF).strength(3f).noCollission()));
 
 
 
@@ -75,13 +75,13 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> TERRAITE_BRICKS_STAIRS = registerBlock("terraite_bricks_stairs",
             () -> new StairBlock(ModBlocks.TERRAITE_BRICKS.get().defaultBlockState(),
-                    BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+                    BlockBehaviour.Properties.of().sound(SoundType.TUFF_BRICKS).strength(3f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> TERRAITE_BRICKS_SLAB = registerBlock("terraite_bricks_slab",
-            () -> new SlabBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+            () -> new SlabBlock(BlockBehaviour.Properties.of().sound(SoundType.TUFF_BRICKS).strength(3f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> TERRAITE_BRICKS_WALL = registerBlock("terraite_bricks_wall",
-            () -> new WallBlock(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops()));
+            () -> new WallBlock(BlockBehaviour.Properties.of().sound(SoundType.TUFF_BRICKS).strength(3f).requiresCorrectToolForDrops()));
 
 
 
