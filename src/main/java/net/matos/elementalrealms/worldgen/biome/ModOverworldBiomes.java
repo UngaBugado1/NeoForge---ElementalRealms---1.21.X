@@ -2,9 +2,7 @@
 package net.matos.elementalrealms.worldgen.biome;
 
 import net.matos.elementalrealms.particle.ModParticles;
-import net.matos.elementalrealms.worldgen.ModPlacedFeatures;
 import net.minecraft.core.HolderGetter;
-import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.data.worldgen.BiomeDefaultFeatures;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.Musics;
@@ -49,18 +47,18 @@ public class ModOverworldBiomes {
 
         return new Biome.BiomeBuilder()
                 .hasPrecipitation(false)
-                .temperature(0.2F)
+                .temperature(4.0F)
                 .downfall(0.0F)
                 .specialEffects(
                         new BiomeSpecialEffects.Builder()
-                                .waterColor(0x35BDE8)
-                                .waterFogColor(0x176F91)
-                                .fogColor(0x829B70)
-                                .skyColor(0x91AA78)
-                                .skyColor(calculateSkyColor(2.0F))
+
+                                // Crystal-clear blue water
+                                .waterColor(0x45CDEB)
+                                .waterFogColor(0x16859F)
+
                                 .ambientParticle(
                                         new AmbientParticleSettings(
-                                                    ModParticles.MOSS_POISON.get(),
+                                                ModParticles.MOSS_POISON.get(),
                                                 0.00725f
                                         )
                                 )

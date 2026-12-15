@@ -1,3 +1,4 @@
+
 {
   "required": true,
   "minVersion": "0.8.5",
@@ -5,6 +6,10 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "MixinClimateParameterList"
+  ],
+  "client": [
+    "MixinClientLevel",
+    "MixinFogRenderer"
   ],
   "injectors": {
     "defaultRequire": 1
