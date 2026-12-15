@@ -3,16 +3,16 @@ package net.matos.elementalrealms.worldgen.biome.region;
 public final class TerravalePlacementSettings {
 
     // Distance between possible Terravale placement cells.
-    public static final long CELL_SPACING_BLOCKS = 320_000L;
+    public static final long CELL_SPACING_BLOCKS = 15_000L;
 
     // Chance that a placement cell contains a Terravale area.
-    public static final double CELL_CHANCE = 0.25D;
+    public static final double CELL_CHANCE = 0.3D;
 
     // Base radius of each Terravale area.
-    public static final int BIOME_RADIUS_BLOCKS = 12_000;
+    public static final int BIOME_RADIUS_BLOCKS = 10_000;
 
     // How much the edge can expand or contract.
-    public static final int EDGE_ROUGHNESS_BLOCKS = 3_000;
+    public static final int EDGE_ROUGHNESS_BLOCKS = 2_000;
 
     // Size of the noise features that shape the edges.
     public static final int EDGE_NOISE_SCALE_BLOCKS = 3_000;
