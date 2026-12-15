@@ -1,4 +1,4 @@
-// 1.21	2026-12-13T23:12:01.5557579	Block States: elementalrealms
+// 1.21	2026-12-13T23:29:53.3152081	Block States: elementalrealms
 32ff6bc19c92ec95ebb9fcaab27ed29b735d3c6f assets/elementalrealms/blockstates/archaic_button.json
 00c0d42ed7be6af662a5b4e2a169555b6189ff5a assets/elementalrealms/blockstates/archaic_door.json
 1de3c0270bca61a04dba19cebf6d35cf3c60429d assets/elementalrealms/blockstates/archaic_fence.json
@@ -96,7 +96,6 @@ ae9681f26d2c43482e912b812670d09220371b6c assets/elementalrealms/models/block/ter
 69571993077758ca328a3f076f255386a57485da assets/elementalrealms/models/block/terraite_wall_post.json
 b4556f4789d2e8153be0f03526f811ef31e2e1b1 assets/elementalrealms/models/block/terraite_wall_side.json
 f4a308c6d551a4aca76d412eb141597cfd87ee38 assets/elementalrealms/models/block/terraite_wall_side_tall.json
-914a5b5feaae2e54519da07c9a65a5b9ad29ae16 assets/elementalrealms/models/item/archaic_button.json
 46b3fdabb2c6eba304ea11546cc7cc3ac493f1e0 assets/elementalrealms/models/item/archaic_fence_gate.json
 aad2e5300f2e02d8d92f867862769f0c738ee683 assets/elementalrealms/models/item/archaic_leaves.json
 33f8ed14eeefb8bd0584da2ac8d9fadbfb24041d assets/elementalrealms/models/item/archaic_log.json

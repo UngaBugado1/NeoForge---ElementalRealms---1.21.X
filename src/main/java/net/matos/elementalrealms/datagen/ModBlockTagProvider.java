@@ -48,6 +48,12 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.ARCHAIC_WOOD.get())
                 .add(ModBlocks.STRIPPED_ARCHAIC_LOG.get())
                 .add(ModBlocks.STRIPPED_ARCHAIC_WOOD.get());
+
+        this.tag(BlockTags.MINEABLE_WITH_HOE)
+                .add(ModBlocks.ARCHAIC_LEAVES.get());
+
+        this.tag(BlockTags.LEAVES)
+                .add(ModBlocks.ARCHAIC_LEAVES.get());
     }
 }
 

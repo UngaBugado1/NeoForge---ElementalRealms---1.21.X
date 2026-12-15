@@ -15,37 +15,14 @@ import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.configurations.TreeConfiguration;
 import net.minecraft.world.level.levelgen.feature.featuresize.TwoLayersFeatureSize;
-import net.minecraft.world.level.levelgen.feature.foliageplacers.BlobFoliagePlacer;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
-import net.minecraft.world.level.levelgen.feature.trunkplacers.ForkingTrunkPlacer;
 
 public class ModConfiguredFeatures {
-
-    public static final ResourceKey<ConfiguredFeature<?, ?>> ARCHAIC_TREE_SMALL_KEY =
-            registerKey("archaic_tree_small");
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> ARCHAIC_TREE_BIG_KEY =
             registerKey("archaic_tree_mega");
 
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
-
-        // SMALL ARCHAIC TREE
-        register(
-                context,
-                ARCHAIC_TREE_SMALL_KEY,
-                Feature.TREE,
-                new TreeConfiguration.TreeConfigurationBuilder(
-                        BlockStateProvider.simple(ModBlocks.ARCHAIC_LOG.get()),
-                        new ForkingTrunkPlacer(5, 3, 2),
-                        BlockStateProvider.simple(ModBlocks.ARCHAIC_LEAVES.get()),
-                        new BlobFoliagePlacer(
-                                ConstantInt.of(3),
-                                ConstantInt.of(2),
-                                3
-                        ),
-                        new TwoLayersFeatureSize(1, 0, 2)
-                ).build()
-        );
 
         // GIANT ARCHAIC TREE
         register(

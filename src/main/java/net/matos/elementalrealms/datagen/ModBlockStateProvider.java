@@ -65,6 +65,8 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockWithItem(ModBlocks.ARCHAIC_PLANKS);
 
 
+
+
         stairsBlock(((StairBlock) ModBlocks.ARCHAIC_STAIRS.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()));
         slabBlock(((SlabBlock) ModBlocks.ARCHAIC_SLAB.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()));
 

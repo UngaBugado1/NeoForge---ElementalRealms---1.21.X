@@ -209,7 +209,7 @@ public class ModBlocks {
 
 
     public static final DeferredBlock<Block> ARCHAIC_LEAVES = registerBlock("archaic_leaves",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)){
+            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)) {
                 @Override
                 public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
                     return true;

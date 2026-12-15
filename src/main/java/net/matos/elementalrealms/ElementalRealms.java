@@ -13,6 +13,8 @@ import net.matos.elementalrealms.item.ModCreativeModeTabs;
 import net.matos.elementalrealms.item.ModItems;
 import net.matos.elementalrealms.particle.ModParticles;
 import net.matos.elementalrealms.sound.ModSounds;
+import net.matos.elementalrealms.worldgen.biome.ModBiomes;
+import net.matos.elementalrealms.worldgen.biome.ModSurfaceRules;
 import net.matos.elementalrealms.worldgen.tree.ModFoliagePlacers;
 import net.matos.elementalrealms.worldgen.tree.ModTrunkPlacers;
 import net.minecraft.client.renderer.entity.EntityRenderers;
@@ -34,6 +36,7 @@ import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
+import terrablender.api.SurfaceRuleManager;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
 @Mod(ElementalRealms.MOD_ID)
@@ -76,6 +79,11 @@ public class ElementalRealms {
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
+        ModBiomes.registerBiomes();
+
+        SurfaceRuleManager.addSurfaceRules(SurfaceRuleManager.RuleCategory.OVERWORLD, MOD_ID, ModSurfaceRules.makeTerravaleRules());
+
+
         // Some common setup code
         LOGGER.info("HELLO FROM COMMON SETUP");
 

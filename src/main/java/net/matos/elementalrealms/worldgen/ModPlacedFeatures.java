@@ -30,7 +30,7 @@ public class ModPlacedFeatures {
         register(
                 context,
                 ARCHAIC_PLACED_KEY,
-                configuredFeatures.getOrThrow(ModConfiguredFeatures.ARCHAIC_TREE_SMALL_KEY),
+                configuredFeatures.getOrThrow(ModConfiguredFeatures.ARCHAIC_TREE_BIG_KEY),
                 VegetationPlacements.treePlacement(
                         PlacementUtils.countExtra(3, 0.1f, 2),
                         ModBlocks.ARCHAIC_SAPLING.get()

@@ -1,5 +1,5 @@
-// 1.21	2026-12-13T16:37:14.429705	Registries
-a16d91edebeac37e70f26c36472292e9b9b532a5 data/elementalrealms/neoforge/biome_modifier/add_tree_ebony.json
-6a1c85ddd6b9af918b1c4f0bd1fd8260f5b3e1ef data/elementalrealms/worldgen/configured_feature/archaic_tree_mega.json
-96f49a05d1b17e6d59e27e18ed5a74fc90d2d821 data/elementalrealms/worldgen/configured_feature/archaic_tree_small.json
-274ac02daa5756dffc900fcb479f97a03d600b22 data/elementalrealms/worldgen/placed_feature/archaic_placed.json
+// 1.21	2026-12-14T21:32:45.5534488	Registries
+73b978aff637c110f6d7190c3f6fae5bd86f6086 data/elementalrealms/neoforge/biome_modifier/add_tree_archaic.json
+615a5ecf126431590985d0532be9f6dbf5ec5c89 data/elementalrealms/worldgen/biome/terravale.json
+dd6d221950b46ed7440cd0c06d8d29f573c66864 data/elementalrealms/worldgen/configured_feature/archaic_tree_mega.json
+77894c9f9277961feb4643361d4b2aea331ccead data/elementalrealms/worldgen/placed_feature/archaic_placed.json

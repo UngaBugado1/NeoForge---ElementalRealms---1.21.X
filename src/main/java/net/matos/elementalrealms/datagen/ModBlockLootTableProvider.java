@@ -66,7 +66,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
         dropSelf(ModBlocks.ARCHAIC_STAIRS.get());
         this.add(ModBlocks.ARCHAIC_SLAB.get(),
-                block -> createSlabItemTable(ModBlocks.TERRAITE_BRICKS_SLAB.get()));;
+                block -> createSlabItemTable(ModBlocks.ARCHAIC_SLAB.get()));;
 
         this.add(ModBlocks.ARCHAIC_LEAVES.get(), block ->
                 createLeavesDrops(block, ModBlocks.ARCHAIC_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));

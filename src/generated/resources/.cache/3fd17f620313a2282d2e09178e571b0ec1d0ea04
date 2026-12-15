@@ -1,7 +1,9 @@
-// 1.21	2026-12-13T23:03:46.9148151	Tags for minecraft:block mod id elementalrealms
+// 1.21	2026-12-13T23:20:40.351764	Tags for minecraft:block mod id elementalrealms
 579ea35ecc4e7532229400da3d618f221b645806 data/minecraft/tags/block/fences.json
 c1804785ab6a27d676b8d095f4ae249084a5bb7e data/minecraft/tags/block/fence_gates.json
+bc5c5d142856c0ed6fc585c9691b81ea5af2933c data/minecraft/tags/block/leaves.json
 1c3d766a18577c126f58233467795db04fa869c0 data/minecraft/tags/block/logs_that_burn.json
+bc5c5d142856c0ed6fc585c9691b81ea5af2933c data/minecraft/tags/block/mineable/hoe.json
 8c4b95483df3344507b3a355dcc03f971cc86e1a data/minecraft/tags/block/mineable/pickaxe.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/needs_diamond_tool.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/needs_iron_tool.json
