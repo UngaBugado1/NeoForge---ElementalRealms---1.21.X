@@ -6,13 +6,19 @@ import net.matos.elementalrealms.block.ModBlocks;
 import net.matos.elementalrealms.worldgen.tree.ArchaicTrunkPlacer;
 import net.matos.elementalrealms.worldgen.tree.ArchaicFoliagePlacer;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.data.worldgen.placement.PlacementUtils;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.util.valueproviders.UniformInt;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
+import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
+import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
+import net.minecraft.world.level.levelgen.feature.configurations.RandomPatchConfiguration;
+import net.minecraft.world.level.levelgen.feature.configurations.SimpleBlockConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.TreeConfiguration;
 import net.minecraft.world.level.levelgen.feature.featuresize.TwoLayersFeatureSize;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
@@ -22,7 +28,31 @@ public class ModConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> ARCHAIC_TREE_BIG_KEY =
             registerKey("archaic_tree_mega");
 
-    public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
+    // Vegetation growing on moss
+    public static final ResourceKey<ConfiguredFeature<?, ?>> MOSS_GRASS_KEY =
+            registerKey("moss_grass");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TALL_MOSS_GRASS_KEY =
+            registerKey("tall_moss_grass");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> MOSS_FERN_KEY =
+            registerKey("moss_fern");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> GLOWING_FUNGUS_KEY =
+            registerKey("glowing_fungus");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> MOSS_DANDELION_KEY =
+            registerKey("moss_dandelion");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> MOSS_AZURE_BLUET_KEY =
+            registerKey("moss_azure_bluet");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ANCIENT_ROOTS_KEY =
+            registerKey("ancient_roots");
+
+    public static void bootstrap(
+            BootstrapContext<ConfiguredFeature<?, ?>> context
+    ) {
 
         // GIANT ARCHAIC TREE
         register(
@@ -40,22 +70,104 @@ public class ModConfiguredFeatures {
                         new TwoLayersFeatureSize(2, 1, 2)
                 ).ignoreVines().build()
         );
-    }
 
-    private static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {
-        return ResourceKey.create(
-                Registries.CONFIGURED_FEATURE,
-                ResourceLocation.fromNamespaceAndPath(ElementalRealms.MOD_ID, name)
+        // GRASS ON MOSS
+        register(
+                context,
+                MOSS_GRASS_KEY,
+                Feature.SIMPLE_BLOCK,
+                new SimpleBlockConfiguration(
+                        BlockStateProvider.simple(Blocks.SHORT_GRASS)
+                )
+        );
+
+        // TALL GRASS ON MOSS
+        register(
+                context,
+                TALL_MOSS_GRASS_KEY,
+                Feature.RANDOM_PATCH,
+                new RandomPatchConfiguration(
+                        8,
+                        5,
+                        3,
+                        PlacementUtils.inlinePlaced(
+                                Feature.SIMPLE_BLOCK,
+                                new SimpleBlockConfiguration(
+                                        BlockStateProvider.simple(Blocks.TALL_GRASS)
+                                )
+                        )
+                )
+        );
+
+        // FERNS ON MOSS
+        register(
+                context,
+                MOSS_FERN_KEY,
+                Feature.SIMPLE_BLOCK,
+                new SimpleBlockConfiguration(
+                        BlockStateProvider.simple(Blocks.FERN)
+                )
+        );
+
+        // FLOWERS ON MOSS
+        register(
+                context,
+                GLOWING_FUNGUS_KEY,
+                Feature.SIMPLE_BLOCK,
+                new SimpleBlockConfiguration(
+                        BlockStateProvider.simple(ModBlocks.GLOWING_FUNGUS.get())
+                )
+        );
+
+        register(
+                context,
+                MOSS_DANDELION_KEY,
+                Feature.SIMPLE_BLOCK,
+                new SimpleBlockConfiguration(
+                        BlockStateProvider.simple(Blocks.DANDELION)
+                )
+        );
+
+        register(
+                context,
+                MOSS_AZURE_BLUET_KEY,
+                Feature.SIMPLE_BLOCK,
+                new SimpleBlockConfiguration(
+                        BlockStateProvider.simple(Blocks.AZURE_BLUET)
+                )
+        );
+
+        // ANCIENT ROOTS
+        register(
+                context,
+                ANCIENT_ROOTS_KEY,
+                ModFeatures.ANCIENT_ROOTS.get(),
+                NoneFeatureConfiguration.INSTANCE
         );
     }
 
-    private static <FC extends net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration,
+    private static ResourceKey<ConfiguredFeature<?, ?>> registerKey(
+            String name
+    ) {
+        return ResourceKey.create(
+                Registries.CONFIGURED_FEATURE,
+                ResourceLocation.fromNamespaceAndPath(
+                        ElementalRealms.MOD_ID,
+                        name
+                )
+        );
+    }
+
+    private static <FC extends FeatureConfiguration,
             F extends Feature<FC>> void register(
             BootstrapContext<ConfiguredFeature<?, ?>> context,
             ResourceKey<ConfiguredFeature<?, ?>> key,
             F feature,
             FC configuration
     ) {
-        context.register(key, new ConfiguredFeature<>(feature, configuration));
+        context.register(
+                key,
+                new ConfiguredFeature<>(feature, configuration)
+        );
     }
 }

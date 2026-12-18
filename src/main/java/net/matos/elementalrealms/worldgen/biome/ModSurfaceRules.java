@@ -14,6 +14,9 @@ public class ModSurfaceRules {
     private static final SurfaceRules.RuleSource MOSS =
             makeStateRule(Blocks.MOSS_BLOCK);
 
+    private static final SurfaceRules.RuleSource PACKED_MUD =
+            makeStateRule(Blocks.PACKED_MUD);
+
     public static SurfaceRules.RuleSource makeTerravaleRules() {
         return SurfaceRules.ifTrue(
                 SurfaceRules.isBiome(ModBiomes.TERRAVALE),
@@ -24,19 +27,19 @@ public class ModSurfaceRules {
 
                         SurfaceRules.sequence(
 
-                                // Moss on cave floors.
+                                // Moss on all exposed terrain floors.
                                 SurfaceRules.ifTrue(
                                         SurfaceRules.ON_FLOOR,
                                         MOSS
                                 ),
 
-                                // Terraite immediately underneath cave floors.
+                                // Packed mud immediately underneath the moss.
                                 SurfaceRules.ifTrue(
                                         SurfaceRules.UNDER_FLOOR,
-                                        TERRAITE
+                                        PACKED_MUD
                                 ),
 
-                                // Terraite on remaining evaluated terrain surfaces.
+                                // Terraite everywhere underneath.
                                 TERRAITE
                         )
                 )

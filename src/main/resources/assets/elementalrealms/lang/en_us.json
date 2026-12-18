@@ -17,6 +17,7 @@
 
   "block.elementalrealms.raw_ancient_meat": "Raw Ancient Meat",
   "block.elementalrealms.cooked_ancient_meat": "Cooked Ancient Meat",
+  "block.elementalrealms.mossed_terraite": "Mossed Terraite",
   "block.elementalrealms.terraite": "Terraite",
   "block.elementalrealms.terraite_stairs": "Terraite Stairs",
   "block.elementalrealms.terraite_slab": "Terraite Slab",
@@ -46,6 +47,11 @@
   "block.elementalrealms.archaic_pressure_plate": "Archaic Pressure Plate",
   "block.elementalrealms.archaic_button": "Archaic Button",
   "block.elementalrealms.archaic_sapling": "Archaic Sapling",
+  "block.elementalrealms.ancient_roots": "Ancient Roots",
+  "block.elementalrealms.ancient_roots_plant": "Ancient Roots Plant",
+  "block.elementalrealms.glowing_fungus": "Glowing Fungus",
+  "block.elementalrealms.potted_glowing_fungus": "Potted Glowing Fungus",
+  "block.elementalrealms.ancient_light": "Ancient Light",
 
   "tooltip.elementalrealms.mosshroom_cap": "How could you do §4§lTHIS?§r",
 

@@ -1,13 +1,12 @@
 package net.matos.elementalrealms.block;
 
 import net.matos.elementalrealms.ElementalRealms;
-import net.matos.elementalrealms.block.custom.CookedAncientMeatBlock;
-import net.matos.elementalrealms.block.custom.ModFlammableRotatedPillarBlock;
-import net.matos.elementalrealms.block.custom.RawAncientMeatBlock;
+import net.matos.elementalrealms.block.custom.*;
 import net.matos.elementalrealms.item.ModItems;
 import net.matos.elementalrealms.worldgen.tree.ModTreeGrowers;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.BlockGetter;
@@ -52,8 +51,9 @@ public class ModBlocks {
     public static final DeferredBlock<Block> TERRAITE_WALL = registerBlock("terraite_wall",
             () -> new WallBlock(BlockBehaviour.Properties.of().sound(SoundType.TUFF).strength(3f).requiresCorrectToolForDrops()));
 
-
-
+    public static final DeferredBlock<Block> MOSSED_TERRAITE =
+            registerBlock("mossed_terraite",
+                    () -> new MossedTerraiteBlock(ModBlocks.TERRAITE.get().defaultBlockState(), BlockBehaviour.Properties.of().sound(SoundType.TUFF).strength(3f).requiresCorrectToolForDrops().randomTicks()));
 
     public static final DeferredBlock<Block> POLISHED_TERRAITE = registerBlock("polished_terraite",
             () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.POLISHED_TUFF).strength(3)));
@@ -209,7 +209,8 @@ public class ModBlocks {
 
 
     public static final DeferredBlock<Block> ARCHAIC_LEAVES = registerBlock("archaic_leaves",
-            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)) {
+            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)
+                    .lightLevel(state -> 3)) {
                 @Override
                 public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
                     return true;
@@ -231,19 +232,64 @@ public class ModBlocks {
             () -> new SaplingBlock(ModTreeGrowers.ARCHAIC, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
 
 
+    // Ancient Roots
+
+    public static final DeferredBlock<AncientRootsBlock> ANCIENT_ROOTS =
+            registerBlock("ancient_roots",
+                    () -> new AncientRootsBlock(
+                            BlockBehaviour.Properties.of()
+                                    .noCollission()
+                                    .instabreak()
+                                    .sound(SoundType.WEEPING_VINES)
+                    ));
+
+    public static final DeferredBlock<AncientRootsPlantBlock> ANCIENT_ROOTS_PLANT =
+            BLOCKS.register("ancient_roots_plant",
+                    () -> new AncientRootsPlantBlock(
+                            BlockBehaviour.Properties.of()
+                                    .noCollission()
+                                    .instabreak()
+                                    .sound(SoundType.WEEPING_VINES)
+                    ));
+    // Glowing Fungus
+    public static final DeferredBlock<Block> GLOWING_FUNGUS = registerBlock("glowing_fungus",
+            () -> new FlowerBlock(MobEffects.GLOWING, 8, BlockBehaviour.Properties.ofFullCopy(Blocks.CRIMSON_FUNGUS).lightLevel(state -> 10)));
+    public static final DeferredBlock<Block> POTTED_GLOWING_FUNGUS = BLOCKS.register("potted_glowing_fungus",
+            () -> new FlowerPotBlock(() -> ((FlowerPotBlock) Blocks.FLOWER_POT), GLOWING_FUNGUS, BlockBehaviour.Properties.ofFullCopy(Blocks.CRIMSON_FUNGUS).lightLevel(state -> 10)));
+
+    // Ancient Light
+    public static final DeferredBlock<AncientLightBlock> ANCIENT_LIGHT = registerBlock("ancient_light",
+            () -> new AncientLightBlock(BlockBehaviour.Properties.of()
+                    .strength(1.5f)
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.AMETHYST)
+            ));
+
+
+    public static final DeferredBlock<AncientLightNodeBlock> ANCIENT_LIGHT_NODE = BLOCKS.register("ancient_light_node",
+            () -> new AncientLightNodeBlock(BlockBehaviour.Properties.of()
+                    .noCollission()
+                    .noOcclusion()
+                    .noLootTable()
+                    .replaceable()
+                    .strength(-1.0f, 3600000.0f)
+                    .lightLevel(state -> 15)
+            ));
+
+
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
-        DeferredBlock<T> toReturn = BLOCKS.register(name, block);
-        registerBlockItem(name, toReturn);
-        return toReturn;
-    }
+            DeferredBlock<T> toReturn = BLOCKS.register(name, block);
+            registerBlockItem(name, toReturn);
+            return toReturn;
+        }
 
-    private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) {
-        ModItems.ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
-    }
+        private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) {
+            ModItems.ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
+        }
 
-    public static void register(IEventBus eventBus) {
-        BLOCKS.register(eventBus);
+        public static void register(IEventBus eventBus) {
+            BLOCKS.register(eventBus);
+        }
     }
-}

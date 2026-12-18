@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "elementalrealms:block/mossed_terraite_bottom",
+    "side": "elementalrealms:block/mossed_terraite_side",
+    "top": "elementalrealms:block/mossed_terraite_top"
+  }
+}

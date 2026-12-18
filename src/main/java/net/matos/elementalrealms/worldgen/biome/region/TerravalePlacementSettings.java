@@ -6,7 +6,7 @@ public final class TerravalePlacementSettings {
     public static final long CELL_SPACING_BLOCKS = 15_000L;
 
     // Chance that a placement cell contains a Terravale area.
-    public static final double CELL_CHANCE = 0.3D;
+    public static final double CELL_CHANCE = 0.25D;
 
     // Base radius of each Terravale area.
     public static final int BIOME_RADIUS_BLOCKS = 10_000;

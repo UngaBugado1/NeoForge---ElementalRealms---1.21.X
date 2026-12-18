@@ -1,25 +1,32 @@
+
 package net.matos.elementalrealms.datagen;
 
 import net.matos.elementalrealms.block.ModBlocks;
-import net.matos.elementalrealms.item.ModItems;
+import net.minecraft.advancements.critereon.ItemPredicate;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.entries.AlternativesEntry;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.functions.ApplyBonusCount;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
+import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
+import net.minecraft.world.level.storage.loot.predicates.MatchTool;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 
 import java.util.Set;
 
 public class ModBlockLootTableProvider extends BlockLootSubProvider {
+
     protected ModBlockLootTableProvider(HolderLookup.Provider provider) {
         super(Set.of(), FeatureFlags.REGISTRY.allFlags(), provider);
     }
@@ -32,6 +39,13 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         this.add(ModBlocks.TERRAITE_SLAB.get(),
                 block -> createSlabItemTable(ModBlocks.TERRAITE_SLAB.get()));
         dropSelf(ModBlocks.TERRAITE_WALL.get());
+
+        // Mossed Terraite: Silk Touch drops itself, otherwise Terraite.
+        this.add(ModBlocks.MOSSED_TERRAITE.get(),
+                block -> createSilkTouchDispatchTable(
+                        block,
+                        LootItem.lootTableItem(ModBlocks.TERRAITE.get())
+                ));
 
         dropSelf(ModBlocks.POLISHED_TERRAITE.get());
         dropSelf(ModBlocks.POLISHED_TERRAITE_STAIRS.get());
@@ -66,18 +80,45 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
         dropSelf(ModBlocks.ARCHAIC_STAIRS.get());
         this.add(ModBlocks.ARCHAIC_SLAB.get(),
-                block -> createSlabItemTable(ModBlocks.ARCHAIC_SLAB.get()));;
+                block -> createSlabItemTable(ModBlocks.ARCHAIC_SLAB.get()));
 
         this.add(ModBlocks.ARCHAIC_LEAVES.get(), block ->
-                createLeavesDrops(block, ModBlocks.ARCHAIC_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
+                createLeavesDrops(
+                        block,
+                        ModBlocks.ARCHAIC_SAPLING.get(),
+                        NORMAL_LEAVES_SAPLING_CHANCES
+                ));
+
+        // Glowing Fungus
+        dropSelf(ModBlocks.GLOWING_FUNGUS.get());
+        this.add(ModBlocks.POTTED_GLOWING_FUNGUS.get(), createPotFlowerItemTable(ModBlocks.GLOWING_FUNGUS));
+
+        // Ancient Light
+        dropSelf(ModBlocks.ANCIENT_LIGHT.get());
     }
 
-    protected LootTable.Builder createMultipleOreDrops(Block pBlock, Item item, float minDrops, float maxDrops) {
-        HolderLookup.RegistryLookup<Enchantment> registrylookup = this.registries.lookupOrThrow(Registries.ENCHANTMENT);
-        return this.createSilkTouchDispatchTable(pBlock, this.applyExplosionDecay(pBlock,
+    protected LootTable.Builder createMultipleOreDrops(
+            Block pBlock,
+            Item item,
+            float minDrops,
+            float maxDrops
+    ) {
+        HolderLookup.RegistryLookup<Enchantment> registrylookup =
+                this.registries.lookupOrThrow(Registries.ENCHANTMENT);
+
+        return this.createSilkTouchDispatchTable(
+                pBlock,
+                this.applyExplosionDecay(
+                        pBlock,
                         LootItem.lootTableItem(item)
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(minDrops, maxDrops)))
-                                .apply(ApplyBonusCount.addOreBonusCount(registrylookup.getOrThrow(Enchantments.FORTUNE)))));
+                                .apply(SetItemCountFunction.setCount(
+                                        UniformGenerator.between(minDrops, maxDrops)
+                                ))
+                                .apply(ApplyBonusCount.addOreBonusCount(
+                                        registrylookup.getOrThrow(Enchantments.FORTUNE)
+                                ))
+                )
+        );
     }
 
     @Override
@@ -85,8 +126,11 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         return ModBlocks.BLOCKS.getEntries().stream()
                 .map(Holder::value)
                 .filter(block ->
-                           block != ModBlocks.RAW_ANCIENT_MEAT.get()
-                        && block != ModBlocks.COOKED_ANCIENT_MEAT.get())
+                        block != ModBlocks.RAW_ANCIENT_MEAT.get()
+                                && block != ModBlocks.COOKED_ANCIENT_MEAT.get()
+                                && block != ModBlocks.ANCIENT_ROOTS.get()
+                                && block != ModBlocks.ANCIENT_ROOTS_PLANT.get()
+                )
                 ::iterator;
     }
 }

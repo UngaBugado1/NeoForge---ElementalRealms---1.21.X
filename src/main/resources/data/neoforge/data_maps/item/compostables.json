@@ -1,0 +1,10 @@
+{
+  "values": {
+    "elementalrealms:ancient_roots": {
+      "chance": 0.5
+    },
+    "elementalrealms:glowing_fungus": {
+      "chance": 0.65
+    }
+  }
+}

@@ -1,3 +1,4 @@
+
 package net.matos.elementalrealms.datagen;
 
 import net.matos.elementalrealms.ElementalRealms;
@@ -11,19 +12,33 @@ import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.registries.DeferredBlock;
 
-import java.awt.*;
-
 public class ModBlockStateProvider extends BlockStateProvider {
-    public ModBlockStateProvider(PackOutput output, ExistingFileHelper exFileHelper) {
+
+    public ModBlockStateProvider(
+            PackOutput output,
+            ExistingFileHelper exFileHelper
+    ) {
         super(output, ElementalRealms.MOD_ID, exFileHelper);
     }
 
     @Override
     protected void registerStatesAndModels() {
+
         blockWithItem(ModBlocks.TERRAITE);
         stairsBlock(((StairBlock) ModBlocks.TERRAITE_STAIRS.get()), blockTexture(ModBlocks.TERRAITE.get()));
         slabBlock(((SlabBlock) ModBlocks.TERRAITE_SLAB.get()), blockTexture(ModBlocks.TERRAITE.get()), blockTexture(ModBlocks.TERRAITE.get()));
         wallBlock(((WallBlock) ModBlocks.TERRAITE_WALL.get()), blockTexture(ModBlocks.TERRAITE.get()));
+
+        // Mossed Terraite: separate top, side and bottom textures.
+        simpleBlockWithItem(
+                ModBlocks.MOSSED_TERRAITE.get(),
+                models().cubeBottomTop(
+                        "mossed_terraite",
+                        modLoc("block/mossed_terraite_side"),
+                        modLoc("block/mossed_terraite_bottom"),
+                        modLoc("block/mossed_terraite_top")
+                )
+        );
 
         blockWithItem(ModBlocks.POLISHED_TERRAITE);
         stairsBlock(((StairBlock) ModBlocks.POLISHED_TERRAITE_STAIRS.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()));
@@ -61,11 +76,7 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockItem(ModBlocks.ARCHAIC_FENCE_GATE);
         blockItem(ModBlocks.ARCHAIC_TRAPDOOR, "_bottom");
 
-
         blockWithItem(ModBlocks.ARCHAIC_PLANKS);
-
-
-
 
         stairsBlock(((StairBlock) ModBlocks.ARCHAIC_STAIRS.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()));
         slabBlock(((SlabBlock) ModBlocks.ARCHAIC_SLAB.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()));
@@ -79,31 +90,71 @@ public class ModBlockStateProvider extends BlockStateProvider {
         doorBlockWithRenderType(((DoorBlock) ModBlocks.ARCHAIC_DOOR.get()), modLoc("block/archaic_door_bottom"), modLoc("block/archaic_door_top"), "cutout");
         trapdoorBlockWithRenderType(((TrapDoorBlock) ModBlocks.ARCHAIC_TRAPDOOR.get()), modLoc("block/archaic_trapdoor"), true, "cutout");
 
-
         leavesBlock(ModBlocks.ARCHAIC_LEAVES);
         saplingBlock(ModBlocks.ARCHAIC_SAPLING);
+
+        // Glowing Fungus
+        simpleBlock(ModBlocks.GLOWING_FUNGUS.get(),
+                models().cross("glowing_fungus", blockTexture(ModBlocks.GLOWING_FUNGUS.get())).renderType("cutout"));
+
+        simpleBlock(ModBlocks.POTTED_GLOWING_FUNGUS.get(),
+                models().singleTexture("potted_glowing_fungus", ResourceLocation.parse("flower_pot_cross"), "plant",
+                        blockTexture(ModBlocks.GLOWING_FUNGUS.get())).renderType("cutout"));
+
+        // Ancient Roots
+        simpleBlock(ModBlocks.ANCIENT_ROOTS.get(), models().cross("ancient_roots", modLoc("block/ancient_roots")).renderType("cutout"));
+        simpleBlock(ModBlocks.ANCIENT_ROOTS_PLANT.get(), models().cross("ancient_roots_plant", modLoc("block/ancient_roots_plant")).renderType("cutout"));
+
+        // Ancient Light
+        blockWithItem(ModBlocks.ANCIENT_LIGHT);
     }
 
     private void leavesBlock(DeferredBlock<Block> deferredBlock) {
-        simpleBlockWithItem(deferredBlock.get(),
-                models().singleTexture(BuiltInRegistries.BLOCK.getKey(deferredBlock.get()).getPath(), ResourceLocation.parse("minecraft:block/leaves"),
-                        "all", blockTexture(deferredBlock.get())).renderType("cutout"));
+        simpleBlockWithItem(
+                deferredBlock.get(),
+                models().singleTexture(
+                        BuiltInRegistries.BLOCK.getKey(deferredBlock.get()).getPath(),
+                        ResourceLocation.parse("minecraft:block/leaves"),
+                        "all",
+                        blockTexture(deferredBlock.get())
+                ).renderType("cutout")
+        );
     }
 
     private void saplingBlock(DeferredBlock<Block> deferredBlock) {
-        simpleBlock(deferredBlock.get(), models().cross(BuiltInRegistries.BLOCK.getKey(deferredBlock.get()).getPath(), blockTexture(deferredBlock.get())).renderType("cutout"));
+        simpleBlock(
+                deferredBlock.get(),
+                models().cross(
+                        BuiltInRegistries.BLOCK.getKey(deferredBlock.get()).getPath(),
+                        blockTexture(deferredBlock.get())
+                ).renderType("cutout")
+        );
     }
 
-    private void blockWithItem(DeferredBlock<Block> deferredBlock) {
+    private <T extends Block> void blockWithItem(DeferredBlock<T> deferredBlock) {
         simpleBlockWithItem(deferredBlock.get(), cubeAll(deferredBlock.get()));
     }
 
     private void blockItem(DeferredBlock<Block> deferredBlock) {
-        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("elementalrealms:block/" + deferredBlock.getId().getPath()));
+        simpleBlockItem(
+                deferredBlock.get(),
+                new ModelFile.UncheckedModelFile(
+                        "elementalrealms:block/" + deferredBlock.getId().getPath()
+                )
+        );
     }
 
-    private void blockItem(DeferredBlock<Block> deferredBlock, String appendix) {
-        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("elementalrealms:block/" + deferredBlock.getId().getPath() + appendix));
+    private void blockItem(
+            DeferredBlock<Block> deferredBlock,
+            String appendix
+    ) {
+        simpleBlockItem(
+                deferredBlock.get(),
+                new ModelFile.UncheckedModelFile(
+                        "elementalrealms:block/"
+                                + deferredBlock.getId().getPath()
+                                + appendix
+                )
+        );
     }
-
 }

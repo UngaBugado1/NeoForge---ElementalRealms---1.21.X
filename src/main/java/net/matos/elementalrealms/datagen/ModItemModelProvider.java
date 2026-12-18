@@ -55,6 +55,14 @@ public class ModItemModelProvider extends ItemModelProvider {
         fenceItem(ModBlocks.ARCHAIC_FENCE, ModBlocks.ARCHAIC_PLANKS);
 
         basicItem(ModBlocks.ARCHAIC_DOOR.asItem());
+
+        flowerItem(ModBlocks.GLOWING_FUNGUS);
+    }
+
+    public void flowerItem(DeferredBlock<Block> block) {
+        this.withExistingParent(block.getId().getPath(), mcLoc("item/generated"))
+                .texture("layer0", ResourceLocation.fromNamespaceAndPath(ElementalRealms.MOD_ID,
+                        "block/" + block.getId().getPath()));
     }
 
     private ItemModelBuilder saplingItem(DeferredBlock<Block> item) {

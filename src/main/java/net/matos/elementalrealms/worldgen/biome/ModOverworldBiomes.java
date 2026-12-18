@@ -2,12 +2,15 @@
 package net.matos.elementalrealms.worldgen.biome;
 
 import net.matos.elementalrealms.particle.ModParticles;
+import net.matos.elementalrealms.worldgen.ModPlacedFeatures;
 import net.minecraft.core.HolderGetter;
 import net.minecraft.data.worldgen.BiomeDefaultFeatures;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.Musics;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.Mth;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.level.biome.*;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.carver.ConfiguredWorldCarver;
@@ -27,9 +30,23 @@ public class ModOverworldBiomes {
             HolderGetter<PlacedFeature> placedFeatureGetter,
             HolderGetter<ConfiguredWorldCarver<?>> carverGetter
     ) {
+
         // Mob spawns
-        MobSpawnSettings.Builder spawnBuilder = new MobSpawnSettings.Builder();
+        MobSpawnSettings.Builder spawnBuilder =
+                new MobSpawnSettings.Builder();
+
         BiomeDefaultFeatures.commonSpawns(spawnBuilder, 30);
+
+        // Tropical fish
+        spawnBuilder.addSpawn(
+                MobCategory.WATER_AMBIENT,
+                new MobSpawnSettings.SpawnerData(
+                        EntityType.TROPICAL_FISH,
+                        10,
+                        4,
+                        8
+                )
+        );
 
         // Biome features
         BiomeGenerationSettings.Builder biomeBuilder =
@@ -45,6 +62,53 @@ public class ModOverworldBiomes {
         BiomeDefaultFeatures.addDefaultOres(biomeBuilder);
         BiomeDefaultFeatures.addDefaultMushrooms(biomeBuilder);
 
+        // Custom vegetation growing on moss
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.MOSS_GRASS_PLACED_KEY
+        );
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.TALL_MOSS_GRASS_PLACED_KEY
+        );
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.MOSS_FERN_PLACED_KEY
+        );
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.MOSS_POPPY_PLACED_KEY
+        );
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.MOSS_DANDELION_PLACED_KEY
+        );
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.MOSS_AZURE_BLUET_PLACED_KEY
+        );
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.ANCIENT_ROOTS_PLACED_KEY
+        );
+
+        // Aquatic vegetation
+        BiomeDefaultFeatures.addDefaultSeagrass(biomeBuilder);
+        BiomeDefaultFeatures.addLukeWarmKelp(biomeBuilder);
+
         return new Biome.BiomeBuilder()
                 .hasPrecipitation(false)
                 .temperature(4.0F)
@@ -52,9 +116,17 @@ public class ModOverworldBiomes {
                 .specialEffects(
                         new BiomeSpecialEffects.Builder()
 
-                                // Crystal-clear blue water
+                                // Water colours
                                 .waterColor(0x45CDEB)
                                 .waterFogColor(0x16859F)
+
+                                // Fog and sky colours
+                                .fogColor(0xE5F084)
+                                .skyColor(0xBDB133)
+
+                                // Grass colours
+                                .grassColorOverride(0x789F43)
+                                .grassColorModifier(BiomeSpecialEffects.GrassColorModifier.NONE)
 
                                 .ambientParticle(
                                         new AmbientParticleSettings(

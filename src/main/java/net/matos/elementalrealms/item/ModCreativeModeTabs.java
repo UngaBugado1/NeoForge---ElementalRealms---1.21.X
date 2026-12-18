@@ -36,6 +36,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.TECTORAX_SPAWN_EGG.get());
                         pOutput.accept(ModItems.ROCKSPINE_SPAWN_EGG.get());
                         pOutput.accept(ModItems.PRIMAL_CLUB.get());
+                        pOutput.accept(ModBlocks.MOSSED_TERRAITE.get());
                         pOutput.accept(ModBlocks.TERRAITE.get());
                         pOutput.accept(ModBlocks.TERRAITE_STAIRS.get());
                         pOutput.accept(ModBlocks.TERRAITE_SLAB.get());
@@ -65,6 +66,9 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.ARCHAIC_BUTTON.get());
                         pOutput.accept(ModBlocks.ARCHAIC_LEAVES.get());
                         pOutput.accept(ModBlocks.ARCHAIC_SAPLING.get());
+                        pOutput.accept(ModBlocks.ANCIENT_ROOTS.get());
+                        pOutput.accept(ModBlocks.GLOWING_FUNGUS.get());
+                        pOutput.accept(ModBlocks.ANCIENT_LIGHT.get());
                     })
                     .build());
 

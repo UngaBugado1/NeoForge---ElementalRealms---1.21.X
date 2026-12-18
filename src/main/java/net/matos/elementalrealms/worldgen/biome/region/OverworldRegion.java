@@ -1,4 +1,3 @@
-
 package net.matos.elementalrealms.worldgen.biome.region;
 
 import com.mojang.datafixers.util.Pair;
@@ -31,29 +30,17 @@ public class OverworldRegion extends Region {
                 new VanillaParameterOverlayBuilder();
 
         new ParameterPointListBuilder()
-                // Include every temperature.
                 .temperature(Temperature.FULL_RANGE)
-
-                // Include every humidity level.
                 .humidity(Humidity.FULL_RANGE)
-
-                // Include inland areas, but exclude coast and oceans.
                 .continentalness(
                         Continentalness.span(
                                 Continentalness.NEAR_INLAND,
                                 Continentalness.FAR_INLAND
                         )
                 )
-
-                // Include every terrain erosion level.
                 .erosion(Erosion.FULL_RANGE)
-
-                // Surface biome only.
-                .depth(Depth.SURFACE)
-
-                // Include every weirdness / terrain variation.
+                .depth(Depth.FULL_RANGE)
                 .weirdness(Weirdness.FULL_RANGE)
-
                 .build()
                 .forEach(point -> builder.add(point, ModBiomes.TERRAVALE));
 
