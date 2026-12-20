@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "elementalrealms:terravale",
+  "spawners": {
+    "type": "elementalrealms:mosshroom",
+    "weight": 80,
+    "minCount": 4,
+    "maxCount": 8
+  }
+}

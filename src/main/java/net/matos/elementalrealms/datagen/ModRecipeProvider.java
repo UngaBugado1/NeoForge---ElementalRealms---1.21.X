@@ -47,7 +47,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .requires(ModItems.MOSSHROOM_CAP.get())
                 .unlockedBy("has_golden_essence", has(ModItems.GOLDEN_ESSENCE.get())).save(pRecipeOutput);
 
-// Terraite
+        // Terraite
         polishedRecipe(pRecipeOutput, ModBlocks.TERRAITE.get(), ModBlocks.POLISHED_TERRAITE.get());
         brickRecipe(pRecipeOutput, ModBlocks.POLISHED_TERRAITE.get(), ModBlocks.TERRAITE_BRICKS.get());
 
@@ -97,6 +97,89 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
         pressurePlate(pRecipeOutput, ModBlocks.ARCHAIC_PRESSURE_PLATE.get(), ModBlocks.ARCHAIC_PLANKS.get());
         buttonBuilder(ModBlocks.ARCHAIC_BUTTON.get(), Ingredient.of(ModBlocks.ARCHAIC_PLANKS.get())).group("archaic")
                 .unlockedBy("has_archaic_planks", has(ModBlocks.ARCHAIC_PLANKS.get())).save(pRecipeOutput);
+
+
+        // Dense Terraite
+
+        // Dense to cobbled
+        polishedRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.COBBLED_DENSE_TERRAITE.get());
+
+        // Cobbled to polished
+        polishedRecipe(pRecipeOutput, ModBlocks.COBBLED_DENSE_TERRAITE.get(), ModBlocks.DENSE_POLISHED_TERRAITE.get());
+
+        // Polished to bricks
+        brickRecipe(pRecipeOutput, ModBlocks.DENSE_POLISHED_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_BRICKS.get());
+
+        // Bricks to tiles
+        brickRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE_BRICKS.get(), ModBlocks.DENSE_TERRAITE_TILES.get());
+
+
+        // Dense Terraite Stonecutting
+
+        // Dense Terraite
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.COBBLED_DENSE_TERRAITE.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_POLISHED_TERRAITE.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_BRICKS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_TILES.get(), 1);
+
+        // Cobbled Dense Terraite
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.COBBLED_DENSE_TERRAITE_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.COBBLED_DENSE_TERRAITE_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.COBBLED_DENSE_TERRAITE_WALL.get(), 1);
+
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.COBBLED_DENSE_TERRAITE.get(), ModBlocks.COBBLED_DENSE_TERRAITE_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.COBBLED_DENSE_TERRAITE.get(), ModBlocks.COBBLED_DENSE_TERRAITE_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.COBBLED_DENSE_TERRAITE.get(), ModBlocks.COBBLED_DENSE_TERRAITE_WALL.get(), 1);
+
+        // Polished Dense Terraite
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_POLISHED_TERRAITE_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_POLISHED_TERRAITE_SLAB.get(), 2);
+
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_POLISHED_TERRAITE.get(), ModBlocks.DENSE_POLISHED_TERRAITE_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_POLISHED_TERRAITE.get(), ModBlocks.DENSE_POLISHED_TERRAITE_SLAB.get(), 2);
+
+        // Dense Terraite Bricks
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_BRICK_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_BRICK_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_BRICK_WALL.get(), 1);
+
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE_BRICKS.get(), ModBlocks.DENSE_TERRAITE_BRICK_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE_BRICKS.get(), ModBlocks.DENSE_TERRAITE_BRICK_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE_BRICKS.get(), ModBlocks.DENSE_TERRAITE_BRICK_WALL.get(), 1);
+
+        // Dense Terraite Tiles
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_TILE_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_TILE_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_TILE_WALL.get(), 1);
+
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE_TILES.get(), ModBlocks.DENSE_TERRAITE_TILE_STAIRS.get(), 1);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE_TILES.get(), ModBlocks.DENSE_TERRAITE_TILE_SLAB.get(), 2);
+        stonecuttingRecipe(pRecipeOutput, ModBlocks.DENSE_TERRAITE_TILES.get(), ModBlocks.DENSE_TERRAITE_TILE_WALL.get(), 1);
+
+
+        // Dense Terraite Slabs
+
+        slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DENSE_TERRAITE_SLAB.get(), ModBlocks.COBBLED_DENSE_TERRAITE.get());
+        slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.DENSE_POLISHED_TERRAITE_SLAB.get(), ModBlocks.DENSE_POLISHED_TERRAITE.get());
+        slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.DENSE_TERRAITE_BRICK_SLAB.get(), ModBlocks.DENSE_TERRAITE_BRICKS.get());
+        slab(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.DENSE_TERRAITE_TILE_SLAB.get(), ModBlocks.DENSE_TERRAITE_TILES.get());
+
+        // Dense Terraite Stairs
+
+        stairBuilder(ModBlocks.COBBLED_DENSE_TERRAITE_STAIRS.get(), Ingredient.of(ModBlocks.COBBLED_DENSE_TERRAITE.get())).group("cobbled_dense_terraite")
+                .unlockedBy("has_cobbled_dense_terraite", has(ModBlocks.COBBLED_DENSE_TERRAITE.get())).save(pRecipeOutput);
+        stairBuilder(ModBlocks.DENSE_POLISHED_TERRAITE_STAIRS.get(), Ingredient.of(ModBlocks.DENSE_POLISHED_TERRAITE.get())).group("dense_polished_terraite")
+                .unlockedBy("has_dense_polished_terraite", has(ModBlocks.DENSE_POLISHED_TERRAITE.get())).save(pRecipeOutput);
+        stairBuilder(ModBlocks.DENSE_TERRAITE_BRICK_STAIRS.get(), Ingredient.of(ModBlocks.DENSE_TERRAITE_BRICKS.get())).group("dense_terraite_bricks")
+                .unlockedBy("has_dense_terraite_bricks", has(ModBlocks.DENSE_TERRAITE_BRICKS.get())).save(pRecipeOutput);
+        stairBuilder(ModBlocks.DENSE_TERRAITE_TILE_STAIRS.get(), Ingredient.of(ModBlocks.DENSE_TERRAITE_TILES.get())).group("dense_terraite_tiles")
+                .unlockedBy("has_dense_terraite_tiles", has(ModBlocks.DENSE_TERRAITE_TILES.get())).save(pRecipeOutput);
+
+        // Dense Terraite Walls
+
+        wall(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DENSE_TERRAITE_WALL.get(), ModBlocks.COBBLED_DENSE_TERRAITE.get());
+        wall(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.DENSE_TERRAITE_BRICK_WALL.get(), ModBlocks.DENSE_TERRAITE_BRICKS.get());
+        wall(pRecipeOutput, RecipeCategory.BUILDING_BLOCKS, ModBlocks.DENSE_TERRAITE_TILE_WALL.get(), ModBlocks.DENSE_TERRAITE_TILES.get());
 
 
         // Logs to planks

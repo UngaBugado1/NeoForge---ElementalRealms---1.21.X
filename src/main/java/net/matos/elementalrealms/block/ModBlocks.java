@@ -76,7 +76,6 @@ public class ModBlocks {
 
 
 
-
     public static final DeferredBlock<Block> TERRAITE_BRICKS = registerBlock("terraite_bricks",
             () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.TUFF_BRICKS).strength(3)));
 
@@ -88,6 +87,73 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> TERRAITE_BRICKS_WALL = registerBlock("terraite_bricks_wall",
             () -> new WallBlock(BlockBehaviour.Properties.of().sound(SoundType.TUFF_BRICKS).strength(3f).requiresCorrectToolForDrops()));
+
+
+
+    // Dense Terraite
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE = registerBlock("dense_terraite",
+            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+
+    public static final DeferredBlock<Block> COBBLED_DENSE_TERRAITE = registerBlock("cobbled_dense_terraite",
+            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> COBBLED_DENSE_TERRAITE_STAIRS = registerBlock("cobbled_dense_terraite_stairs",
+            () -> new StairBlock(ModBlocks.COBBLED_DENSE_TERRAITE.get().defaultBlockState(),
+                    BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> COBBLED_DENSE_TERRAITE_SLAB = registerBlock("cobbled_dense_terraite_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> COBBLED_DENSE_TERRAITE_WALL = registerBlock("cobbled_dense_terraite_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_BRICKS = registerBlock("dense_terraite_bricks",
+            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_BRICK_STAIRS = registerBlock("dense_terraite_stairs_bricks",
+            () -> new StairBlock(ModBlocks.DENSE_TERRAITE_BRICKS.get().defaultBlockState(),
+                    BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_BRICK_SLAB = registerBlock("dense_terraite_slab_bricks",
+            () -> new SlabBlock(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_BRICK_WALL = registerBlock("dense_terraite_wall_bricks",
+            () -> new WallBlock(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+
+
+
+    public static final DeferredBlock<Block> DENSE_POLISHED_TERRAITE = registerBlock("dense_polished_terraite",
+            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> DENSE_POLISHED_TERRAITE_STAIRS = registerBlock("dense_polished_terraite_stairs",
+            () -> new StairBlock(ModBlocks.DENSE_TERRAITE_BRICKS.get().defaultBlockState(),
+                    BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> DENSE_POLISHED_TERRAITE_SLAB = registerBlock("dense_polished_terraite_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> DENSE_POLISHED_TERRAITE_WALL = registerBlock("dense_polished_terraite_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_TILES = registerBlock("dense_terraite_tiles",
+            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_TILE_STAIRS = registerBlock("dense_terraite_tile_stairs",
+            () -> new StairBlock(ModBlocks.DENSE_TERRAITE_BRICKS.get().defaultBlockState(),
+                    BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_TILE_SLAB = registerBlock("dense_terraite_tile_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_TILE_WALL = registerBlock("dense_terraite_tile_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.of().sound(SoundType.DEEPSLATE).strength(4f).requiresCorrectToolForDrops()));
 
 
 
@@ -264,7 +330,6 @@ public class ModBlocks {
                     .lightLevel(state -> 15)
                     .sound(SoundType.AMETHYST)
             ));
-
 
     public static final DeferredBlock<AncientLightNodeBlock> ANCIENT_LIGHT_NODE = BLOCKS.register("ancient_light_node",
             () -> new AncientLightNodeBlock(BlockBehaviour.Properties.of()

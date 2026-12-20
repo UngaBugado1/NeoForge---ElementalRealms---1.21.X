@@ -52,6 +52,12 @@ public class ModItemModelProvider extends ItemModelProvider {
         wallItem(ModBlocks.POLISHED_TERRAITE_WALL, ModBlocks.POLISHED_TERRAITE);
         wallItem(ModBlocks.TERRAITE_BRICKS_WALL, ModBlocks.TERRAITE_BRICKS);
 
+        wallItem(ModBlocks.COBBLED_DENSE_TERRAITE_WALL, ModBlocks.COBBLED_DENSE_TERRAITE);
+        wallItem(ModBlocks.DENSE_POLISHED_TERRAITE_WALL, ModBlocks.DENSE_POLISHED_TERRAITE);
+        wallItem(ModBlocks.DENSE_TERRAITE_BRICK_WALL, ModBlocks.DENSE_TERRAITE_BRICKS);
+        wallItem(ModBlocks.DENSE_TERRAITE_TILE_WALL, ModBlocks.DENSE_TERRAITE_TILES);
+
+
         fenceItem(ModBlocks.ARCHAIC_FENCE, ModBlocks.ARCHAIC_PLANKS);
 
         basicItem(ModBlocks.ARCHAIC_DOOR.asItem());

@@ -1,4 +1,6 @@
-// 1.21	2026-12-17T23:02:04.2291246	Tags for minecraft:block mod id elementalrealms
+// 1.21	2026-12-19T23:39:16.8047047	Tags for minecraft:block mod id elementalrealms
+5eaacbd702d0cec1fe8dfb3b4b7ea54b91f776ec data/elementalrealms/tags/block/fungus_blocks.json
+158a4877fad0ee79d00e8c9f641ad661e822cdb5 data/minecraft/tags/block/animals_spawnable_on.json
 5e926659506ecda9dd2508e568ab7f284c44eb58 data/minecraft/tags/block/climbable.json
 fd31c89a9e03fedd19792b86c6d10adc17202524 data/minecraft/tags/block/dirt.json
 579ea35ecc4e7532229400da3d618f221b645806 data/minecraft/tags/block/fences.json
@@ -7,7 +9,7 @@ c729153eded385b595768e19e78644a90acbea87 data/minecraft/tags/block/flowers.json
 bc5c5d142856c0ed6fc585c9691b81ea5af2933c data/minecraft/tags/block/leaves.json
 1c3d766a18577c126f58233467795db04fa869c0 data/minecraft/tags/block/logs_that_burn.json
 bc5c5d142856c0ed6fc585c9691b81ea5af2933c data/minecraft/tags/block/mineable/hoe.json
-f337368a4607f3116f8655f116785a0b51a86982 data/minecraft/tags/block/mineable/pickaxe.json
+5e0f22173a1d1c69c78d8d29215860822421a8af data/minecraft/tags/block/mineable/pickaxe.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/needs_diamond_tool.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/needs_iron_tool.json
 8987a4705c1546e069d475dc960da1d7c818bb30 data/minecraft/tags/block/walls.json

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dense_terraite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "elementalrealms:dense_terraite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "elementalrealms:cobbled_dense_terraite_stairs_from_dense_terraite_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dense_terraite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "elementalrealms:cobbled_dense_terraite_stairs_from_dense_terraite_stonecutting"
+    ]
+  }
+}

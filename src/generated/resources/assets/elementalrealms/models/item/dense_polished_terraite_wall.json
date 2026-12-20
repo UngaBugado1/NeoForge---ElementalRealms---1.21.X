@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "elementalrealms:block/dense_polished_terraite"
+  }
+}

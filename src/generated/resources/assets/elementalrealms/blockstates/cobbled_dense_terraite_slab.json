@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "elementalrealms:block/cobbled_dense_terraite_slab"
+    },
+    "type=double": {
+      "model": "elementalrealms:block/cobbled_dense_terraite"
+    },
+    "type=top": {
+      "model": "elementalrealms:block/cobbled_dense_terraite_slab_top"
+    }
+  }
+}

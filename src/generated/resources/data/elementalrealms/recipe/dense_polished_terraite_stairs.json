@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "dense_polished_terraite",
+  "key": {
+    "#": {
+      "item": "elementalrealms:dense_polished_terraite"
+    }
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "elementalrealms:dense_polished_terraite_stairs"
+  }
+}

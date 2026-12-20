@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "elementalrealms:block/dense_polished_terraite_slab"
+    },
+    "type=double": {
+      "model": "elementalrealms:block/dense_polished_terraite"
+    },
+    "type=top": {
+      "model": "elementalrealms:block/dense_polished_terraite_slab_top"
+    }
+  }
+}

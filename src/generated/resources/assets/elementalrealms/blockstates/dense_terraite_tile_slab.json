@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "elementalrealms:block/dense_terraite_tile_slab"
+    },
+    "type=double": {
+      "model": "elementalrealms:block/dense_terraite_tiles"
+    },
+    "type=top": {
+      "model": "elementalrealms:block/dense_terraite_tile_slab_top"
+    }
+  }
+}

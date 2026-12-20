@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "elementalrealms:block/cobbled_dense_terraite",
+    "side": "elementalrealms:block/cobbled_dense_terraite",
+    "top": "elementalrealms:block/cobbled_dense_terraite"
+  }
+}

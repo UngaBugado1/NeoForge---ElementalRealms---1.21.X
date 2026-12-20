@@ -12,6 +12,23 @@
     "elementalrealms:terraite_bricks",
     "elementalrealms:terraite_bricks_stairs",
     "elementalrealms:terraite_bricks_slab",
+    "elementalrealms:terraite_bricks_wall",
+    "elementalrealms:dense_terraite",
+    "elementalrealms:cobbled_dense_terraite",
+    "elementalrealms:cobbled_dense_terraite_stairs",
+    "elementalrealms:cobbled_dense_terraite_slab",
+    "elementalrealms:cobbled_dense_terraite_wall",
+    "elementalrealms:dense_terraite_bricks",
+    "elementalrealms:dense_terraite_stairs_bricks",
+    "elementalrealms:dense_terraite_slab_bricks",
+    "elementalrealms:dense_terraite_wall_bricks",
+    "elementalrealms:dense_polished_terraite",
+    "elementalrealms:dense_polished_terraite_stairs",
+    "elementalrealms:dense_polished_terraite_slab",
+    "elementalrealms:dense_polished_terraite_wall",
+    "elementalrealms:terraite_bricks",
+    "elementalrealms:terraite_bricks_stairs",
+    "elementalrealms:terraite_bricks_slab",
     "elementalrealms:terraite_bricks_wall"
   ]
 }

@@ -4,9 +4,13 @@ package net.matos.elementalrealms.datagen;
 import net.matos.elementalrealms.ElementalRealms;
 import net.matos.elementalrealms.block.ModBlocks;
 import net.minecraft.core.HolderLookup;
-import net.minecraft.data.PackOutput;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
+import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import org.jetbrains.annotations.Nullable;
 
@@ -35,6 +39,27 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.POLISHED_TERRAITE_STAIRS.get())
                 .add(ModBlocks.POLISHED_TERRAITE_SLAB.get())
                 .add(ModBlocks.POLISHED_TERRAITE_WALL.get())
+                .add(ModBlocks.TERRAITE_BRICKS.get())
+                .add(ModBlocks.TERRAITE_BRICKS_STAIRS.get())
+                .add(ModBlocks.TERRAITE_BRICKS_SLAB.get())
+                .add(ModBlocks.TERRAITE_BRICKS_WALL.get())
+
+                .add(ModBlocks.DENSE_TERRAITE.get())
+                .add(ModBlocks.COBBLED_DENSE_TERRAITE.get())
+                .add(ModBlocks.COBBLED_DENSE_TERRAITE_STAIRS.get())
+                .add(ModBlocks.COBBLED_DENSE_TERRAITE_SLAB.get())
+                .add(ModBlocks.COBBLED_DENSE_TERRAITE_WALL.get())
+
+                .add(ModBlocks.DENSE_TERRAITE_BRICKS.get())
+                .add(ModBlocks.DENSE_TERRAITE_BRICK_STAIRS.get())
+                .add(ModBlocks.DENSE_TERRAITE_BRICK_SLAB.get())
+                .add(ModBlocks.DENSE_TERRAITE_BRICK_WALL.get())
+
+                .add(ModBlocks.DENSE_POLISHED_TERRAITE.get())
+                .add(ModBlocks.DENSE_POLISHED_TERRAITE_STAIRS.get())
+                .add(ModBlocks.DENSE_POLISHED_TERRAITE_SLAB.get())
+                .add(ModBlocks.DENSE_POLISHED_TERRAITE_WALL.get())
+
                 .add(ModBlocks.TERRAITE_BRICKS.get())
                 .add(ModBlocks.TERRAITE_BRICKS_STAIRS.get())
                 .add(ModBlocks.TERRAITE_BRICKS_SLAB.get())
@@ -72,5 +97,29 @@ public class ModBlockTagProvider extends BlockTagsProvider {
 
         this.tag(BlockTags.FLOWERS)
                 .add(ModBlocks.GLOWING_FUNGUS.get());
+
+        // Allows animals to spawn naturally on moss blocks.
+        this.tag(TagKey.create(
+                        Registries.BLOCK,
+                        ResourceLocation.fromNamespaceAndPath("minecraft", "animals_spawnable_on")
+                ))
+                .add(Blocks.MOSS_BLOCK);
+
+        // Blocks that support fungus growth.
+        this.tag(TagKey.create(
+                        Registries.BLOCK,
+                        ResourceLocation.fromNamespaceAndPath(ElementalRealms.MOD_ID, "fungus_blocks")
+                ))
+                .add(ModBlocks.MOSSED_TERRAITE.get())
+                .add(Blocks.MOSS_BLOCK)
+                .add(Blocks.MOSS_CARPET)
+                .add(Blocks.MYCELIUM)
+                .add(Blocks.NETHER_WART_BLOCK)
+                .add(Blocks.WARPED_WART_BLOCK)
+                .add(Blocks.CRIMSON_NYLIUM)
+                .add(Blocks.WARPED_NYLIUM)
+                .add(Blocks.SHROOMLIGHT)
+                .add(Blocks.BROWN_MUSHROOM_BLOCK)
+                .add(Blocks.RED_MUSHROOM_BLOCK);
     }
 }

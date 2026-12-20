@@ -61,6 +61,37 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
                 block -> createSlabItemTable(ModBlocks.TERRAITE_BRICKS_SLAB.get()));
         dropSelf(ModBlocks.TERRAITE_BRICKS_WALL.get());
 
+
+
+        dropSelf(ModBlocks.DENSE_TERRAITE.get());
+        dropSelf(ModBlocks.COBBLED_DENSE_TERRAITE.get());
+        dropSelf(ModBlocks.COBBLED_DENSE_TERRAITE_STAIRS.get());
+        this.add(ModBlocks.COBBLED_DENSE_TERRAITE_SLAB.get(),
+                block -> createSlabItemTable(ModBlocks.COBBLED_DENSE_TERRAITE_SLAB.get()));
+        dropSelf(ModBlocks.COBBLED_DENSE_TERRAITE_WALL.get());
+
+
+        dropSelf(ModBlocks.DENSE_POLISHED_TERRAITE.get());
+        dropSelf(ModBlocks.DENSE_POLISHED_TERRAITE_STAIRS.get());
+        this.add(ModBlocks.DENSE_POLISHED_TERRAITE_SLAB.get(),
+                block -> createSlabItemTable(ModBlocks.DENSE_POLISHED_TERRAITE_SLAB.get()));
+        dropSelf(ModBlocks.DENSE_POLISHED_TERRAITE_WALL.get());
+
+
+        dropSelf(ModBlocks.DENSE_TERRAITE_BRICKS.get());
+        dropSelf(ModBlocks.DENSE_TERRAITE_BRICK_STAIRS.get());
+        this.add(ModBlocks.DENSE_TERRAITE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(ModBlocks.DENSE_TERRAITE_BRICK_SLAB.get()));
+        dropSelf(ModBlocks.DENSE_TERRAITE_BRICK_WALL.get());
+
+
+        dropSelf(ModBlocks.DENSE_TERRAITE_TILES.get());
+        dropSelf(ModBlocks.DENSE_TERRAITE_TILE_STAIRS.get());
+        this.add(ModBlocks.DENSE_TERRAITE_TILE_SLAB.get(),
+                block -> createSlabItemTable(ModBlocks.DENSE_TERRAITE_TILE_SLAB.get()));
+        dropSelf(ModBlocks.DENSE_TERRAITE_TILE_WALL.get());
+
+
         this.dropSelf(ModBlocks.ARCHAIC_LOG.get());
         this.dropSelf(ModBlocks.ARCHAIC_WOOD.get());
         this.dropSelf(ModBlocks.STRIPPED_ARCHAIC_LOG.get());

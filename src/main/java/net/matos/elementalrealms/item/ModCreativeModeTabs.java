@@ -51,6 +51,28 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.TERRAITE_BRICKS_STAIRS.get());
                         pOutput.accept(ModBlocks.TERRAITE_BRICKS_SLAB.get());
                         pOutput.accept(ModBlocks.TERRAITE_BRICKS_WALL.get());
+
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE.get());
+                        pOutput.accept(ModBlocks.COBBLED_DENSE_TERRAITE.get());
+                        pOutput.accept(ModBlocks.COBBLED_DENSE_TERRAITE_STAIRS.get());
+                        pOutput.accept(ModBlocks.COBBLED_DENSE_TERRAITE_SLAB.get());
+                        pOutput.accept(ModBlocks.COBBLED_DENSE_TERRAITE_WALL.get());
+
+                        pOutput.accept(ModBlocks.DENSE_POLISHED_TERRAITE.get());
+                        pOutput.accept(ModBlocks.DENSE_POLISHED_TERRAITE_STAIRS.get());
+                        pOutput.accept(ModBlocks.DENSE_POLISHED_TERRAITE_SLAB.get());
+                        pOutput.accept(ModBlocks.DENSE_POLISHED_TERRAITE_WALL.get());
+
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_BRICKS.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_BRICK_STAIRS.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_BRICK_SLAB.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_BRICK_WALL.get());
+
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_TILES.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_TILE_STAIRS.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_TILE_SLAB.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_TILE_WALL.get());
+
                         pOutput.accept(ModBlocks.ARCHAIC_LOG.get());
                         pOutput.accept(ModBlocks.ARCHAIC_WOOD.get());
                         pOutput.accept(ModBlocks.STRIPPED_ARCHAIC_LOG.get());

@@ -50,6 +50,28 @@ public class ModBlockStateProvider extends BlockStateProvider {
         slabBlock(((SlabBlock) ModBlocks.TERRAITE_BRICKS_SLAB.get()), blockTexture(ModBlocks.TERRAITE_BRICKS.get()), blockTexture(ModBlocks.TERRAITE_BRICKS.get()));
         wallBlock(((WallBlock) ModBlocks.TERRAITE_BRICKS_WALL.get()), blockTexture(ModBlocks.TERRAITE_BRICKS.get()));
 
+        // Dense Terraite
+        blockWithItem(ModBlocks.DENSE_TERRAITE);
+        blockWithItem(ModBlocks.COBBLED_DENSE_TERRAITE);
+        stairsBlock(((StairBlock) ModBlocks.COBBLED_DENSE_TERRAITE_STAIRS.get()), blockTexture(ModBlocks.COBBLED_DENSE_TERRAITE.get()));
+        slabBlock(((SlabBlock) ModBlocks.COBBLED_DENSE_TERRAITE_SLAB.get()), blockTexture(ModBlocks.COBBLED_DENSE_TERRAITE.get()), blockTexture(ModBlocks.COBBLED_DENSE_TERRAITE.get()));
+        wallBlock(((WallBlock) ModBlocks.COBBLED_DENSE_TERRAITE_WALL.get()), blockTexture(ModBlocks.COBBLED_DENSE_TERRAITE.get()));
+
+        blockWithItem(ModBlocks.DENSE_TERRAITE_BRICKS);
+        stairsBlock(((StairBlock) ModBlocks.DENSE_TERRAITE_BRICK_STAIRS.get()), blockTexture(ModBlocks.DENSE_TERRAITE_BRICKS.get()));
+        slabBlock(((SlabBlock) ModBlocks.DENSE_TERRAITE_BRICK_SLAB.get()), blockTexture(ModBlocks.DENSE_TERRAITE_BRICKS.get()), blockTexture(ModBlocks.DENSE_TERRAITE_BRICKS.get()));
+        wallBlock(((WallBlock) ModBlocks.DENSE_TERRAITE_BRICK_WALL.get()), blockTexture(ModBlocks.DENSE_TERRAITE_BRICKS.get()));
+
+        blockWithItem(ModBlocks.DENSE_POLISHED_TERRAITE);
+        stairsBlock(((StairBlock) ModBlocks.DENSE_POLISHED_TERRAITE_STAIRS.get()), blockTexture(ModBlocks.DENSE_POLISHED_TERRAITE.get()));
+        slabBlock(((SlabBlock) ModBlocks.DENSE_POLISHED_TERRAITE_SLAB.get()), blockTexture(ModBlocks.DENSE_POLISHED_TERRAITE.get()), blockTexture(ModBlocks.DENSE_POLISHED_TERRAITE.get()));
+        wallBlock(((WallBlock) ModBlocks.DENSE_POLISHED_TERRAITE_WALL.get()), blockTexture(ModBlocks.DENSE_POLISHED_TERRAITE.get()));
+
+        blockWithItem(ModBlocks.DENSE_TERRAITE_TILES);
+        stairsBlock(((StairBlock) ModBlocks.DENSE_TERRAITE_TILE_STAIRS.get()), blockTexture(ModBlocks.DENSE_TERRAITE_TILES.get()));
+        slabBlock(((SlabBlock) ModBlocks.DENSE_TERRAITE_TILE_SLAB.get()), blockTexture(ModBlocks.DENSE_TERRAITE_TILES.get()), blockTexture(ModBlocks.DENSE_TERRAITE_TILES.get()));
+        wallBlock(((WallBlock) ModBlocks.DENSE_TERRAITE_TILE_WALL.get()), blockTexture(ModBlocks.DENSE_TERRAITE_TILES.get()));
+
         blockItem(ModBlocks.TERRAITE_STAIRS);
         blockItem(ModBlocks.TERRAITE_SLAB);
         blockItem(ModBlocks.POLISHED_TERRAITE_STAIRS);
@@ -57,6 +79,19 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockItem(ModBlocks.POLISHED_TERRAITE_PRESSURE_PLATE);
         blockItem(ModBlocks.TERRAITE_BRICKS_STAIRS);
         blockItem(ModBlocks.TERRAITE_BRICKS_SLAB);
+
+        // Dense Terraite block items
+        blockItem(ModBlocks.COBBLED_DENSE_TERRAITE_STAIRS);
+        blockItem(ModBlocks.COBBLED_DENSE_TERRAITE_SLAB);
+
+        blockItem(ModBlocks.DENSE_TERRAITE_BRICK_STAIRS);
+        blockItem(ModBlocks.DENSE_TERRAITE_BRICK_SLAB);
+
+        blockItem(ModBlocks.DENSE_POLISHED_TERRAITE_STAIRS);
+        blockItem(ModBlocks.DENSE_POLISHED_TERRAITE_SLAB);
+
+        blockItem(ModBlocks.DENSE_TERRAITE_TILE_STAIRS);
+        blockItem(ModBlocks.DENSE_TERRAITE_TILE_SLAB);
 
         pressurePlateBlock(((PressurePlateBlock) ModBlocks.POLISHED_TERRAITE_PRESSURE_PLATE.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()));
         buttonBlock(((ButtonBlock) ModBlocks.POLISHED_TERRAITE_BUTTON.get()), blockTexture(ModBlocks.POLISHED_TERRAITE.get()));
@@ -80,7 +115,6 @@ public class ModBlockStateProvider extends BlockStateProvider {
 
         stairsBlock(((StairBlock) ModBlocks.ARCHAIC_STAIRS.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()));
         slabBlock(((SlabBlock) ModBlocks.ARCHAIC_SLAB.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()));
-
         pressurePlateBlock(((PressurePlateBlock) ModBlocks.ARCHAIC_PRESSURE_PLATE.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()));
         buttonBlock(((ButtonBlock) ModBlocks.ARCHAIC_BUTTON.get()), blockTexture(ModBlocks.ARCHAIC_PLANKS.get()));
 

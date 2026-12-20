@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "elementalrealms:dense_terraite"
+  },
+  "result": {
+    "count": 1,
+    "id": "elementalrealms:dense_terraite_tiles"
+  }
+}

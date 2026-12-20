@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "elementalrealms:block/dense_polished_terraite",
+    "side": "elementalrealms:block/dense_polished_terraite",
+    "top": "elementalrealms:block/dense_polished_terraite"
+  }
+}

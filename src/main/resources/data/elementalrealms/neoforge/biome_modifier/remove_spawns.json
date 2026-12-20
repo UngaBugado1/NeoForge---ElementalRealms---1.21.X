@@ -1,0 +1,11 @@
+
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": "elementalrealms:terravale",
+  "entity_types": [
+    "minecraft:skeleton",
+    "minecraft:enderman",
+    "minecraft:spider",
+    "minecraft:cave_spider"
+  ]
+}
