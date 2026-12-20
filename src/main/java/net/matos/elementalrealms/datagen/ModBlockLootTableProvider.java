@@ -63,7 +63,15 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
 
 
-        dropSelf(ModBlocks.DENSE_TERRAITE.get());
+        this.add(ModBlocks.DENSE_TERRAITE.get(),
+                block -> createSilkTouchDispatchTable(
+                        block,
+                        this.applyExplosionCondition(
+                                block,
+                                LootItem.lootTableItem(ModBlocks.COBBLED_DENSE_TERRAITE.get())
+                        )
+                ));
+
         dropSelf(ModBlocks.COBBLED_DENSE_TERRAITE.get());
         dropSelf(ModBlocks.COBBLED_DENSE_TERRAITE_STAIRS.get());
         this.add(ModBlocks.COBBLED_DENSE_TERRAITE_SLAB.get(),

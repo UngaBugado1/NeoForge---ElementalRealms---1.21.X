@@ -5,11 +5,15 @@ import net.matos.elementalrealms.block.ModBlocks;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.levelgen.SurfaceRules;
+import net.minecraft.world.level.levelgen.VerticalAnchor;
 
 public class ModSurfaceRules {
 
     private static final SurfaceRules.RuleSource TERRAITE =
             makeStateRule(ModBlocks.TERRAITE.get());
+
+    private static final SurfaceRules.RuleSource DENSE_TERRAITE =
+            makeStateRule(ModBlocks.DENSE_TERRAITE.get());
 
     private static final SurfaceRules.RuleSource MOSS =
             makeStateRule(Blocks.MOSS_BLOCK);
@@ -21,27 +25,32 @@ public class ModSurfaceRules {
         return SurfaceRules.ifTrue(
                 SurfaceRules.isBiome(ModBiomes.TERRAVALE),
 
-                // Only apply Terravale surface rules above water.
-                SurfaceRules.ifTrue(
-                        SurfaceRules.waterBlockCheck(0, 0),
+                SurfaceRules.sequence(
 
-                        SurfaceRules.sequence(
-
-                                // Moss on all exposed terrain floors.
-                                SurfaceRules.ifTrue(
-                                        SurfaceRules.ON_FLOOR,
-                                        MOSS
+                        // Dense Terraite at deep levels.
+                        SurfaceRules.ifTrue(
+                                SurfaceRules.verticalGradient(
+                                        "terravale_dense_terraite",
+                                        VerticalAnchor.absolute(0),
+                                        VerticalAnchor.absolute(8)
                                 ),
+                                DENSE_TERRAITE
+                        ),
 
-                                // Packed mud immediately underneath the moss.
-                                SurfaceRules.ifTrue(
-                                        SurfaceRules.UNDER_FLOOR,
-                                        PACKED_MUD
-                                ),
+                        // Moss on exposed terrain and cave floors.
+                        SurfaceRules.ifTrue(
+                                SurfaceRules.ON_FLOOR,
+                                MOSS
+                        ),
 
-                                // Terraite everywhere underneath.
-                                TERRAITE
-                        )
+                        // Packed mud directly underneath moss.
+                        SurfaceRules.ifTrue(
+                                SurfaceRules.UNDER_FLOOR,
+                                PACKED_MUD
+                        ),
+
+                        // Terraite everywhere else.
+                        TERRAITE
                 )
         );
     }

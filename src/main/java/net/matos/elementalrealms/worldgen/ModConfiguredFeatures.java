@@ -41,11 +41,11 @@ public class ModConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> GLOWING_FUNGUS_KEY =
             registerKey("glowing_fungus");
 
-    public static final ResourceKey<ConfiguredFeature<?, ?>> MOSS_DANDELION_KEY =
-            registerKey("moss_dandelion");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> MOSS_TORCHFLOWER_KEY =
+            registerKey("moss_torchflower");
 
-    public static final ResourceKey<ConfiguredFeature<?, ?>> MOSS_AZURE_BLUET_KEY =
-            registerKey("moss_azure_bluet");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> MOSS_PITCHER_PLANT_KEY =
+            registerKey("moss_pitcher_plant");
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> ANCIENT_ROOTS_KEY =
             registerKey("ancient_roots");
@@ -109,7 +109,7 @@ public class ModConfiguredFeatures {
                 )
         );
 
-        // FLOWERS ON MOSS
+        // GLOWING FUNGUS ON MOSS
         register(
                 context,
                 GLOWING_FUNGUS_KEY,
@@ -119,21 +119,23 @@ public class ModConfiguredFeatures {
                 )
         );
 
+        // TORCHFLOWERS ON MOSS
         register(
                 context,
-                MOSS_DANDELION_KEY,
+                MOSS_TORCHFLOWER_KEY,
                 Feature.SIMPLE_BLOCK,
                 new SimpleBlockConfiguration(
-                        BlockStateProvider.simple(Blocks.DANDELION)
+                        BlockStateProvider.simple(Blocks.TORCHFLOWER)
                 )
         );
 
+        // PITCHER PLANTS ON MOSS
         register(
                 context,
-                MOSS_AZURE_BLUET_KEY,
+                MOSS_PITCHER_PLANT_KEY,
                 Feature.SIMPLE_BLOCK,
                 new SimpleBlockConfiguration(
-                        BlockStateProvider.simple(Blocks.AZURE_BLUET)
+                        BlockStateProvider.simple(Blocks.PITCHER_PLANT)
                 )
         );
 

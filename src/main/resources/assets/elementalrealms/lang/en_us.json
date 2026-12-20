@@ -35,10 +35,10 @@
 
   "block.elementalrealms.dense_terraite": "Dense Terraite",
 
-  "block.elementalrealms.cobbled_dense_terraite": "Terraite Bricks",
-  "block.elementalrealms.cobbled_dense_terraite_stairs": "Terraite Bricks Stairs",
-  "block.elementalrealms.cobbled_dense_terraite_slab": "Terraite Bricks Slab",
-  "block.elementalrealms.cobbled_dense_terraite_wall": "Terraite Bricks Wall",
+  "block.elementalrealms.cobbled_dense_terraite": "Cobbled Dense Terraite",
+  "block.elementalrealms.cobbled_dense_terraite_stairs": "Cobbled Dense Terraite Stairs",
+  "block.elementalrealms.cobbled_dense_terraite_slab": "Cobbled Dense Terraite Slab",
+  "block.elementalrealms.cobbled_dense_terraite_wall": "Cobbled Dense Terraite Wall",
 
   "block.elementalrealms.dense_terraite_bricks": "Dense Terraite Bricks",
   "block.elementalrealms.dense_terraite_bricks_stairs": "Dense Terraite Bricks Stairs",

@@ -4,7 +4,10 @@
     "to_place": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:dandelion"
+        "Name": "minecraft:pitcher_plant",
+        "Properties": {
+          "half": "lower"
+        }
       }
     }
   }

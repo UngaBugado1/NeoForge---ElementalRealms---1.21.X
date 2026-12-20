@@ -21,15 +21,14 @@ public class ModOverworldBiomes {
     private static void addFeature(
             BiomeGenerationSettings.Builder builder,
             GenerationStep.Decoration step,
-            ResourceKey<PlacedFeature> feature
-    ) {
+            ResourceKey<PlacedFeature> feature) {
         builder.addFeature(step, feature);
     }
 
     public static Biome terravale(
             HolderGetter<PlacedFeature> placedFeatureGetter,
-            HolderGetter<ConfiguredWorldCarver<?>> carverGetter
-    ) {
+            HolderGetter<ConfiguredWorldCarver<?>> carverGetter)
+    {
 
         // Mob spawns
         MobSpawnSettings.Builder spawnBuilder =
@@ -41,19 +40,13 @@ public class ModOverworldBiomes {
         spawnBuilder.addSpawn(
                 MobCategory.WATER_AMBIENT,
                 new MobSpawnSettings.SpawnerData(
-                        EntityType.TROPICAL_FISH,
-                        10,
-                        4,
-                        8
-                )
-        );
+                        EntityType.TROPICAL_FISH, 10, 4, 8));
 
         // Biome features
         BiomeGenerationSettings.Builder biomeBuilder =
                 new BiomeGenerationSettings.Builder(
                         placedFeatureGetter,
-                        carverGetter
-                );
+                        carverGetter);
 
         BiomeDefaultFeatures.addDefaultCarversAndLakes(biomeBuilder);
         BiomeDefaultFeatures.addDefaultCrystalFormations(biomeBuilder);
@@ -62,48 +55,79 @@ public class ModOverworldBiomes {
         BiomeDefaultFeatures.addDefaultOres(biomeBuilder);
         BiomeDefaultFeatures.addDefaultMushrooms(biomeBuilder);
 
-        // Custom vegetation growing on moss
-        addFeature(
-                biomeBuilder,
-                GenerationStep.Decoration.VEGETAL_DECORATION,
-                ModPlacedFeatures.MOSS_GRASS_PLACED_KEY
-        );
+        // SURFACE VEGETATION
 
         addFeature(
                 biomeBuilder,
                 GenerationStep.Decoration.VEGETAL_DECORATION,
-                ModPlacedFeatures.TALL_MOSS_GRASS_PLACED_KEY
-        );
+                ModPlacedFeatures.MOSS_GRASS_PLACED_KEY);
 
         addFeature(
                 biomeBuilder,
                 GenerationStep.Decoration.VEGETAL_DECORATION,
-                ModPlacedFeatures.MOSS_FERN_PLACED_KEY
-        );
+                ModPlacedFeatures.TALL_MOSS_GRASS_PLACED_KEY);
 
         addFeature(
                 biomeBuilder,
                 GenerationStep.Decoration.VEGETAL_DECORATION,
-                ModPlacedFeatures.MOSS_POPPY_PLACED_KEY
-        );
+                ModPlacedFeatures.MOSS_FERN_PLACED_KEY);
 
         addFeature(
                 biomeBuilder,
                 GenerationStep.Decoration.VEGETAL_DECORATION,
-                ModPlacedFeatures.MOSS_DANDELION_PLACED_KEY
-        );
+                ModPlacedFeatures.MOSS_GLOWING_FUNGUS_PLACED_KEY);
 
         addFeature(
                 biomeBuilder,
                 GenerationStep.Decoration.VEGETAL_DECORATION,
-                ModPlacedFeatures.MOSS_AZURE_BLUET_PLACED_KEY
-        );
+                ModPlacedFeatures.MOSS_TORCHFLOWER_PLACED_KEY);
 
         addFeature(
                 biomeBuilder,
                 GenerationStep.Decoration.VEGETAL_DECORATION,
-                ModPlacedFeatures.ANCIENT_ROOTS_PLACED_KEY
-        );
+                ModPlacedFeatures.MOSS_PITCHER_PLANT_PLACED_KEY);
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.ANCIENT_ROOTS_PLACED_KEY);
+
+        // CAVE VEGETATION
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.CAVE_MOSS_GRASS_PLACED_KEY);
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.CAVE_TALL_MOSS_GRASS_PLACED_KEY);
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.CAVE_MOSS_FERN_PLACED_KEY);
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.CAVE_MOSS_GLOWING_FUNGUS_PLACED_KEY);
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.CAVE_MOSS_TORCHFLOWER_PLACED_KEY);
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.CAVE_MOSS_PITCHER_PLANT_PLACED_KEY);
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.CAVE_ANCIENT_ROOTS_PLACED_KEY);
 
         // Aquatic vegetation
         BiomeDefaultFeatures.addDefaultSeagrass(biomeBuilder);
@@ -128,30 +152,10 @@ public class ModOverworldBiomes {
                                 .grassColorOverride(0x789F43)
                                 .grassColorModifier(BiomeSpecialEffects.GrassColorModifier.NONE)
 
-                                .ambientParticle(
-                                        new AmbientParticleSettings(
-                                                ModParticles.MOSS_POISON.get(),
-                                                0.00725f
-                                        )
-                                )
-                                .ambientLoopSound(
-                                        SoundEvents.AMBIENT_SOUL_SAND_VALLEY_LOOP
-                                )
-                                .ambientMoodSound(
-                                        new AmbientMoodSettings(
-                                                SoundEvents.AMBIENT_BASALT_DELTAS_MOOD,
-                                                90000,
-                                                8,
-                                                2.0D
-                                        )
-                                )
-                                .backgroundMusic(
-                                        Musics.createGameMusic(
-                                                SoundEvents.AMBIENT_SOUL_SAND_VALLEY_LOOP
-                                        )
-                                )
-                                .build()
-                )
+                                .ambientParticle(new AmbientParticleSettings(ModParticles.MOSS_POISON.get(), 0.00725f))
+                                .ambientLoopSound(SoundEvents.AMBIENT_SOUL_SAND_VALLEY_LOOP)
+                                .ambientMoodSound(new AmbientMoodSettings(SoundEvents.AMBIENT_BASALT_DELTAS_MOOD, 90000, 8, 2.0D))
+                                .backgroundMusic(Musics.createGameMusic(SoundEvents.AMBIENT_SOUL_SAND_VALLEY_LOOP)).build())
                 .mobSpawnSettings(spawnBuilder.build())
                 .generationSettings(biomeBuilder.build())
                 .build();

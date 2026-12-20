@@ -1,4 +1,4 @@
-// 1.21	2026-12-19T23:39:16.8013682	Loot Tables
+// 1.21	2026-12-20T02:48:59.5155151	Loot Tables
 0c2d02a5175ceb48dcbb9cd661487b6e1a1e029c data/elementalrealms/loot_table/blocks/ancient_light.json
 127e07d71d901db798ef2344e1c0ea4aa7fa13e0 data/elementalrealms/loot_table/blocks/archaic_button.json
 ca9edda266829a2f31698aff0b4d7c7a74116525 data/elementalrealms/loot_table/blocks/archaic_door.json
@@ -21,7 +21,7 @@ eecccb4dd44ca6633508e927e64efadbffcb69dc data/elementalrealms/loot_table/blocks/
 cd1d9fbf540f422ae6c91e1bd4056270725b5638 data/elementalrealms/loot_table/blocks/dense_polished_terraite_slab.json
 9f92d273fde3c66c37286c04930cf22650532523 data/elementalrealms/loot_table/blocks/dense_polished_terraite_stairs.json
 cf90bc4949e08f29a96d1b80736aefea36664dca data/elementalrealms/loot_table/blocks/dense_polished_terraite_wall.json
-4f26a6f4247d17b3296aa20c73e9605b24605849 data/elementalrealms/loot_table/blocks/dense_terraite.json
+fccf8e9e3e21bbc7e37730680c7fb1e910289a23 data/elementalrealms/loot_table/blocks/dense_terraite.json
 fa29a506045812228afcf05bd18a3b4eee5f0021 data/elementalrealms/loot_table/blocks/dense_terraite_bricks.json
 ee08a2d31be825a84daae84083f84146ff035bce data/elementalrealms/loot_table/blocks/dense_terraite_slab_bricks.json
 d4b0f18aad654293f0b178d5cf48defe83c4ccce data/elementalrealms/loot_table/blocks/dense_terraite_stairs_bricks.json

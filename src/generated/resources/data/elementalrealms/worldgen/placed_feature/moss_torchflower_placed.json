@@ -1,9 +1,9 @@
 {
-  "feature": "elementalrealms:moss_dandelion",
+  "feature": "elementalrealms:moss_torchflower",
   "placement": [
     {
       "type": "minecraft:count",
-      "count": 2
+      "count": 1
     },
     {
       "type": "minecraft:in_square"

@@ -6,6 +6,8 @@
     "minecraft:skeleton",
     "minecraft:enderman",
     "minecraft:spider",
-    "minecraft:cave_spider"
+    "minecraft:cave_spider",
+    "minecraft:zombie",
+    "minecraft:creeper"
   ]
 }
