@@ -38,6 +38,16 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.PRIMAL_CLUB.get());
                         pOutput.accept(ModBlocks.MOSSED_TERRAITE.get());
                         pOutput.accept(ModBlocks.TERRAITE.get());
+
+                        pOutput.accept(ModBlocks.TERRAITE_COAL_ORE.get());
+                        pOutput.accept(ModBlocks.TERRAITE_IRON_ORE.get());
+                        pOutput.accept(ModBlocks.TERRAITE_COPPER_ORE.get());
+                        pOutput.accept(ModBlocks.TERRAITE_GOLD_ORE.get());
+                        pOutput.accept(ModBlocks.TERRAITE_LAPIS_ORE.get());
+                        pOutput.accept(ModBlocks.TERRAITE_REDSTONE_ORE.get());
+                        pOutput.accept(ModBlocks.TERRAITE_DIAMOND_ORE.get());
+                        pOutput.accept(ModBlocks.TERRAITE_EMERALD_ORE.get());
+
                         pOutput.accept(ModBlocks.TERRAITE_STAIRS.get());
                         pOutput.accept(ModBlocks.TERRAITE_SLAB.get());
                         pOutput.accept(ModBlocks.TERRAITE_WALL.get());
@@ -53,6 +63,16 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.TERRAITE_BRICKS_WALL.get());
 
                         pOutput.accept(ModBlocks.DENSE_TERRAITE.get());
+
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_COAL_ORE.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_IRON_ORE.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_COPPER_ORE.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_GOLD_ORE.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_LAPIS_ORE.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_REDSTONE_ORE.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_DIAMOND_ORE.get());
+                        pOutput.accept(ModBlocks.DENSE_TERRAITE_EMERALD_ORE.get());
+
                         pOutput.accept(ModBlocks.COBBLED_DENSE_TERRAITE.get());
                         pOutput.accept(ModBlocks.COBBLED_DENSE_TERRAITE_STAIRS.get());
                         pOutput.accept(ModBlocks.COBBLED_DENSE_TERRAITE_SLAB.get());

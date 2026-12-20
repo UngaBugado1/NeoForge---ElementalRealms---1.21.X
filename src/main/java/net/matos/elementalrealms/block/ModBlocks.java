@@ -6,6 +6,7 @@ import net.matos.elementalrealms.item.ModItems;
 import net.matos.elementalrealms.worldgen.tree.ModTreeGrowers;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -341,6 +342,56 @@ public class ModBlocks {
                     .lightLevel(state -> 15)
             ));
 
+
+    public static final DeferredBlock<Block> TERRAITE_COAL_ORE = registerBlock("terraite_coal_ore",
+            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
+
+    public static final DeferredBlock<Block> TERRAITE_COPPER_ORE = registerBlock("terraite_copper_ore",
+            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
+
+    public static final DeferredBlock<Block> TERRAITE_IRON_ORE = registerBlock("terraite_iron_ore",
+            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
+
+    public static final DeferredBlock<Block> TERRAITE_GOLD_ORE = registerBlock("terraite_gold_ore",
+            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
+
+    public static final DeferredBlock<Block> TERRAITE_REDSTONE_ORE = registerBlock("terraite_redstone_ore",
+            () -> new DropExperienceBlock(UniformInt.of(1, 5), BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
+
+    public static final DeferredBlock<Block> TERRAITE_LAPIS_ORE = registerBlock("terraite_lapis_ore",
+            () -> new DropExperienceBlock(UniformInt.of(2, 5), BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
+
+    public static final DeferredBlock<Block> TERRAITE_DIAMOND_ORE = registerBlock("terraite_diamond_ore",
+            () -> new DropExperienceBlock(UniformInt.of(3, 7), BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
+
+    public static final DeferredBlock<Block> TERRAITE_EMERALD_ORE = registerBlock("terraite_emerald_ore",
+            () -> new DropExperienceBlock(UniformInt.of(3, 7), BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
+
+
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_COAL_ORE = registerBlock("dense_terraite_coal_ore",
+            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE_IRON_ORE)));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_COPPER_ORE = registerBlock("dense_terraite_copper_ore",
+            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE_IRON_ORE)));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_IRON_ORE = registerBlock("dense_terraite_iron_ore",
+            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE_IRON_ORE)));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_GOLD_ORE = registerBlock("dense_terraite_gold_ore",
+            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE_IRON_ORE)));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_REDSTONE_ORE = registerBlock("dense_terraite_redstone_ore",
+            () -> new DropExperienceBlock(UniformInt.of(1, 5), BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE_IRON_ORE)));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_LAPIS_ORE = registerBlock("dense_terraite_lapis_ore",
+            () -> new DropExperienceBlock(UniformInt.of(2, 5), BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE_IRON_ORE)));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_DIAMOND_ORE = registerBlock("dense_terraite_diamond_ore",
+            () -> new DropExperienceBlock(UniformInt.of(3, 7), BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE_IRON_ORE)));
+
+    public static final DeferredBlock<Block> DENSE_TERRAITE_EMERALD_ORE = registerBlock("dense_terraite_emerald_ore",
+            () -> new DropExperienceBlock(UniformInt.of(3, 7), BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE_IRON_ORE)));
 
 
 

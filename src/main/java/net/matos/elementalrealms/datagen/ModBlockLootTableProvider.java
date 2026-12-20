@@ -134,6 +134,58 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
         // Ancient Light
         dropSelf(ModBlocks.ANCIENT_LIGHT.get());
+
+
+        // Normal Terraite Ores
+        this.add(ModBlocks.TERRAITE_COAL_ORE.get(),
+                block -> createOreDrop(block, Items.COAL));
+
+        this.add(ModBlocks.TERRAITE_COPPER_ORE.get(),
+                block -> createOreDrop(block, Items.RAW_COPPER));
+
+        this.add(ModBlocks.TERRAITE_IRON_ORE.get(),
+                block -> createOreDrop(block, Items.RAW_IRON));
+
+        this.add(ModBlocks.TERRAITE_GOLD_ORE.get(),
+                block -> createOreDrop(block, Items.RAW_GOLD));
+
+        this.add(ModBlocks.TERRAITE_REDSTONE_ORE.get(),
+                block -> createRedstoneOreDrops(block));
+
+        this.add(ModBlocks.TERRAITE_LAPIS_ORE.get(),
+                block -> createLapisOreDrops(block));
+
+        this.add(ModBlocks.TERRAITE_DIAMOND_ORE.get(),
+                block -> createOreDrop(block, Items.DIAMOND));
+
+        this.add(ModBlocks.TERRAITE_EMERALD_ORE.get(),
+                block -> createOreDrop(block, Items.EMERALD));
+
+
+// Dense Terraite Ores
+        this.add(ModBlocks.DENSE_TERRAITE_COAL_ORE.get(),
+                block -> createOreDrop(block, Items.COAL));
+
+        this.add(ModBlocks.DENSE_TERRAITE_COPPER_ORE.get(),
+                block -> createOreDrop(block, Items.RAW_COPPER));
+
+        this.add(ModBlocks.DENSE_TERRAITE_IRON_ORE.get(),
+                block -> createOreDrop(block, Items.RAW_IRON));
+
+        this.add(ModBlocks.DENSE_TERRAITE_GOLD_ORE.get(),
+                block -> createOreDrop(block, Items.RAW_GOLD));
+
+        this.add(ModBlocks.DENSE_TERRAITE_REDSTONE_ORE.get(),
+                block -> createRedstoneOreDrops(block));
+
+        this.add(ModBlocks.DENSE_TERRAITE_LAPIS_ORE.get(),
+                block -> createLapisOreDrops(block));
+
+        this.add(ModBlocks.DENSE_TERRAITE_DIAMOND_ORE.get(),
+                block -> createOreDrop(block, Items.DIAMOND));
+
+        this.add(ModBlocks.DENSE_TERRAITE_EMERALD_ORE.get(),
+                block -> createOreDrop(block, Items.EMERALD));
     }
 
     protected LootTable.Builder createMultipleOreDrops(

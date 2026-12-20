@@ -35,6 +35,24 @@
 
   "block.elementalrealms.dense_terraite": "Dense Terraite",
 
+  "block.elementalrealms.dense_terraite_coal_ore": "Dense Terraite Coal Ore",
+  "block.elementalrealms.dense_terraite_iron_ore": "Dense Terraite Iron Ore",
+  "block.elementalrealms.dense_terraite_copper_ore": "Dense Terraite Copper Ore",
+  "block.elementalrealms.dense_terraite_gold_ore": "Dense Terraite Gold Ore",
+  "block.elementalrealms.dense_terraite_lapis_ore": "Dense Terraite Lapis Ore",
+  "block.elementalrealms.dense_terraite_redstone_ore": "Dense Terraite Redstone Ore",
+  "block.elementalrealms.dense_terraite_diamond_ore": "Dense Terraite Diamond Ore",
+  "block.elementalrealms.dense_terraite_emerald_ore": "Dense Terraite Emerald Ore",
+
+  "block.elementalrealms.terraite_coal_ore": "Terraite Coal Ore",
+  "block.elementalrealms.terraite_iron_ore": "Terraite Iron Ore",
+  "block.elementalrealms.terraite_copper_ore": "Terraite Copper Ore",
+  "block.elementalrealms.terraite_gold_ore": "Terraite Gold Ore",
+  "block.elementalrealms.terraite_lapis_ore": "Terraite Lapis Ore",
+  "block.elementalrealms.terraite_redstone_ore": "Terraite Redstone Ore",
+  "block.elementalrealms.terraite_diamond_ore": "Terraite Diamond Ore",
+  "block.elementalrealms.terraite_emerald_ore": "Terraite Emerald Ore",
+
   "block.elementalrealms.cobbled_dense_terraite": "Cobbled Dense Terraite",
   "block.elementalrealms.cobbled_dense_terraite_stairs": "Cobbled Dense Terraite Stairs",
   "block.elementalrealms.cobbled_dense_terraite_slab": "Cobbled Dense Terraite Slab",

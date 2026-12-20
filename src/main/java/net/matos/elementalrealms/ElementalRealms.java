@@ -77,6 +77,7 @@ public class ElementalRealms {
     }
 
     private void registerSpawnPlacements(RegisterSpawnPlacementsEvent event) {
+
         event.register(
                 ModEntities.MOSSHROOM.get(),
                 SpawnPlacementTypes.ON_GROUND,
@@ -99,7 +100,13 @@ public class ElementalRealms {
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 (type, level, spawnType, pos, random) ->
                         !level.canSeeSky(pos)
-                                && Monster.checkMonsterSpawnRules(type, level, spawnType, pos, random),
+                                && Monster.checkMonsterSpawnRules(
+                                type,
+                                level,
+                                spawnType,
+                                pos,
+                                random
+                        ),
                 RegisterSpawnPlacementsEvent.Operation.REPLACE
         );
 
@@ -131,12 +138,21 @@ public class ElementalRealms {
         LOGGER.info("HELLO FROM COMMON SETUP");
 
         if (Config.LOG_DIRT_BLOCK.getAsBoolean()) {
-            LOGGER.info("DIRT BLOCK >> {}", BuiltInRegistries.BLOCK.getKey(Blocks.DIRT));
+            LOGGER.info(
+                    "DIRT BLOCK >> {}",
+                    BuiltInRegistries.BLOCK.getKey(Blocks.DIRT)
+            );
         }
 
-        LOGGER.info("{}{}", Config.MAGIC_NUMBER_INTRODUCTION.get(), Config.MAGIC_NUMBER.getAsInt());
+        LOGGER.info(
+                "{}{}",
+                Config.MAGIC_NUMBER_INTRODUCTION.get(),
+                Config.MAGIC_NUMBER.getAsInt()
+        );
 
-        Config.ITEM_STRINGS.get().forEach((item) -> LOGGER.info("ITEM >> {}", item));
+        Config.ITEM_STRINGS.get().forEach(
+                (item) -> LOGGER.info("ITEM >> {}", item)
+        );
     }
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
@@ -147,14 +163,34 @@ public class ElementalRealms {
         LOGGER.info("HELLO from server starting");
     }
 
-    @EventBusSubscriber(modid = MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+    @EventBusSubscriber(
+            modid = MOD_ID,
+            bus = EventBusSubscriber.Bus.MOD,
+            value = Dist.CLIENT
+    )
     public static class ClientModEvents {
+
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event) {
-            EntityRenderers.register(ModEntities.MOSSHROOM.get(), MosshroomRenderer::new);
-            EntityRenderers.register(ModEntities.MOSSBACK_TOAD.get(), MossbackToadRenderer::new);
-            EntityRenderers.register(ModEntities.TECTORAX.get(), TectoraxRenderer::new);
-            EntityRenderers.register(ModEntities.ROCKSPINE.get(), RockspineRenderer::new);
+            EntityRenderers.register(
+                    ModEntities.MOSSHROOM.get(),
+                    MosshroomRenderer::new
+            );
+
+            EntityRenderers.register(
+                    ModEntities.MOSSBACK_TOAD.get(),
+                    MossbackToadRenderer::new
+            );
+
+            EntityRenderers.register(
+                    ModEntities.TECTORAX.get(),
+                    TectoraxRenderer::new
+            );
+
+            EntityRenderers.register(
+                    ModEntities.ROCKSPINE.get(),
+                    RockspineRenderer::new
+            );
 
             event.enqueueWork(() ->
                     BlockEntityRenderers.register(

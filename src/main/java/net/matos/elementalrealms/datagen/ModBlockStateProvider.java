@@ -141,6 +141,27 @@ public class ModBlockStateProvider extends BlockStateProvider {
 
         // Ancient Light
         blockWithItem(ModBlocks.ANCIENT_LIGHT);
+
+        // Normal Terraite Ores
+        simpleBlockWithItem(ModBlocks.TERRAITE_COAL_ORE.get(), cubeAll(ModBlocks.TERRAITE_COAL_ORE.get()));
+        simpleBlockWithItem(ModBlocks.TERRAITE_COPPER_ORE.get(), cubeAll(ModBlocks.TERRAITE_COPPER_ORE.get()));
+        simpleBlockWithItem(ModBlocks.TERRAITE_IRON_ORE.get(), cubeAll(ModBlocks.TERRAITE_IRON_ORE.get()));
+        simpleBlockWithItem(ModBlocks.TERRAITE_GOLD_ORE.get(), cubeAll(ModBlocks.TERRAITE_GOLD_ORE.get()));
+        simpleBlockWithItem(ModBlocks.TERRAITE_REDSTONE_ORE.get(), cubeAll(ModBlocks.TERRAITE_REDSTONE_ORE.get()));
+        simpleBlockWithItem(ModBlocks.TERRAITE_LAPIS_ORE.get(), cubeAll(ModBlocks.TERRAITE_LAPIS_ORE.get()));
+        simpleBlockWithItem(ModBlocks.TERRAITE_DIAMOND_ORE.get(), cubeAll(ModBlocks.TERRAITE_DIAMOND_ORE.get()));
+        simpleBlockWithItem(ModBlocks.TERRAITE_EMERALD_ORE.get(), cubeAll(ModBlocks.TERRAITE_EMERALD_ORE.get()));
+
+        // Dense Terraite Ores
+        simpleBlockWithItem(ModBlocks.DENSE_TERRAITE_COAL_ORE.get(), cubeAll(ModBlocks.DENSE_TERRAITE_COAL_ORE.get()));
+        simpleBlockWithItem(ModBlocks.DENSE_TERRAITE_COPPER_ORE.get(), cubeAll(ModBlocks.DENSE_TERRAITE_COPPER_ORE.get()));
+        simpleBlockWithItem(ModBlocks.DENSE_TERRAITE_IRON_ORE.get(), cubeAll(ModBlocks.DENSE_TERRAITE_IRON_ORE.get()));
+        simpleBlockWithItem(ModBlocks.DENSE_TERRAITE_GOLD_ORE.get(), cubeAll(ModBlocks.DENSE_TERRAITE_GOLD_ORE.get()));
+        simpleBlockWithItem(ModBlocks.DENSE_TERRAITE_REDSTONE_ORE.get(), cubeAll(ModBlocks.DENSE_TERRAITE_REDSTONE_ORE.get()));
+        simpleBlockWithItem(ModBlocks.DENSE_TERRAITE_LAPIS_ORE.get(), cubeAll(ModBlocks.DENSE_TERRAITE_LAPIS_ORE.get()));
+        simpleBlockWithItem(ModBlocks.DENSE_TERRAITE_DIAMOND_ORE.get(), cubeAll(ModBlocks.DENSE_TERRAITE_DIAMOND_ORE.get()));
+        simpleBlockWithItem(ModBlocks.DENSE_TERRAITE_EMERALD_ORE.get(), cubeAll(ModBlocks.DENSE_TERRAITE_EMERALD_ORE.get()));
+
     }
 
     private void leavesBlock(DeferredBlock<Block> deferredBlock) {

@@ -60,10 +60,25 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.DENSE_POLISHED_TERRAITE_SLAB.get())
                 .add(ModBlocks.DENSE_POLISHED_TERRAITE_WALL.get())
 
-                .add(ModBlocks.TERRAITE_BRICKS.get())
-                .add(ModBlocks.TERRAITE_BRICKS_STAIRS.get())
-                .add(ModBlocks.TERRAITE_BRICKS_SLAB.get())
-                .add(ModBlocks.TERRAITE_BRICKS_WALL.get());
+                // Normal Terraite Ores
+                .add(ModBlocks.TERRAITE_COAL_ORE.get())
+                .add(ModBlocks.TERRAITE_COPPER_ORE.get())
+                .add(ModBlocks.TERRAITE_IRON_ORE.get())
+                .add(ModBlocks.TERRAITE_GOLD_ORE.get())
+                .add(ModBlocks.TERRAITE_REDSTONE_ORE.get())
+                .add(ModBlocks.TERRAITE_LAPIS_ORE.get())
+                .add(ModBlocks.TERRAITE_DIAMOND_ORE.get())
+                .add(ModBlocks.TERRAITE_EMERALD_ORE.get())
+
+                // Dense Terraite Ores
+                .add(ModBlocks.DENSE_TERRAITE_COAL_ORE.get())
+                .add(ModBlocks.DENSE_TERRAITE_COPPER_ORE.get())
+                .add(ModBlocks.DENSE_TERRAITE_IRON_ORE.get())
+                .add(ModBlocks.DENSE_TERRAITE_GOLD_ORE.get())
+                .add(ModBlocks.DENSE_TERRAITE_REDSTONE_ORE.get())
+                .add(ModBlocks.DENSE_TERRAITE_LAPIS_ORE.get())
+                .add(ModBlocks.DENSE_TERRAITE_DIAMOND_ORE.get())
+                .add(ModBlocks.DENSE_TERRAITE_EMERALD_ORE.get());
 
         // Allows vegetation and saplings to use Mossed Terraite as soil.
         this.tag(BlockTags.DIRT)
@@ -121,5 +136,29 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(Blocks.SHROOMLIGHT)
                 .add(Blocks.BROWN_MUSHROOM_BLOCK)
                 .add(Blocks.RED_MUSHROOM_BLOCK);
+
+        // Ores requiring stone tools.
+        this.tag(BlockTags.NEEDS_STONE_TOOL)
+                .add(
+                        ModBlocks.TERRAITE_COPPER_ORE.get(),
+                        ModBlocks.TERRAITE_IRON_ORE.get(),
+                        ModBlocks.TERRAITE_LAPIS_ORE.get(),
+                        ModBlocks.DENSE_TERRAITE_COPPER_ORE.get(),
+                        ModBlocks.DENSE_TERRAITE_IRON_ORE.get(),
+                        ModBlocks.DENSE_TERRAITE_LAPIS_ORE.get()
+                );
+
+        // Ores requiring iron tools.
+        this.tag(BlockTags.NEEDS_IRON_TOOL)
+                .add(
+                        ModBlocks.TERRAITE_REDSTONE_ORE.get(),
+                        ModBlocks.TERRAITE_GOLD_ORE.get(),
+                        ModBlocks.TERRAITE_DIAMOND_ORE.get(),
+                        ModBlocks.TERRAITE_EMERALD_ORE.get(),
+                        ModBlocks.DENSE_TERRAITE_REDSTONE_ORE.get(),
+                        ModBlocks.DENSE_TERRAITE_GOLD_ORE.get(),
+                        ModBlocks.DENSE_TERRAITE_DIAMOND_ORE.get(),
+                        ModBlocks.DENSE_TERRAITE_EMERALD_ORE.get()
+                );
     }
 }

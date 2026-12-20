@@ -74,7 +74,23 @@
       "minecraft:ore_lapis",
       "minecraft:ore_lapis_buried",
       "minecraft:ore_copper",
-      "minecraft:underwater_magma"
+      "minecraft:underwater_magma",
+      "elementalrealms:terraite_coal_ore_placed",
+      "elementalrealms:terraite_copper_ore_placed",
+      "elementalrealms:terraite_iron_ore_placed",
+      "elementalrealms:terraite_gold_ore_placed",
+      "elementalrealms:terraite_redstone_ore_placed",
+      "elementalrealms:terraite_lapis_ore_placed",
+      "elementalrealms:terraite_diamond_ore_placed",
+      "elementalrealms:terraite_emerald_ore_placed",
+      "elementalrealms:dense_terraite_coal_ore_placed",
+      "elementalrealms:dense_terraite_copper_ore_placed",
+      "elementalrealms:dense_terraite_iron_ore_placed",
+      "elementalrealms:dense_terraite_gold_ore_placed",
+      "elementalrealms:dense_terraite_redstone_ore_placed",
+      "elementalrealms:dense_terraite_lapis_ore_placed",
+      "elementalrealms:dense_terraite_diamond_ore_placed",
+      "elementalrealms:dense_terraite_emerald_ore_placed"
     ],
     [],
     [],
@@ -162,6 +178,12 @@
         "maxCount": 1,
         "minCount": 1,
         "weight": 5
+      },
+      {
+        "type": "elementalrealms:rockspine",
+        "maxCount": 5,
+        "minCount": 2,
+        "weight": 50
       }
     ],
     "underground_water_creature": [

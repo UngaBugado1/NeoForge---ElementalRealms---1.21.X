@@ -72,6 +72,57 @@ public class ModPlacedFeatures {
     public static final ResourceKey<PlacedFeature> CAVE_ANCIENT_ROOTS_PLACED_KEY =
             registerKey("cave_ancient_roots_placed");
 
+    // Normal Terraite ores
+    public static final ResourceKey<PlacedFeature> TERRAITE_COAL_ORE_PLACED_KEY =
+            registerKey("terraite_coal_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> TERRAITE_COPPER_ORE_PLACED_KEY =
+            registerKey("terraite_copper_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> TERRAITE_IRON_ORE_PLACED_KEY =
+            registerKey("terraite_iron_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> TERRAITE_GOLD_ORE_PLACED_KEY =
+            registerKey("terraite_gold_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> TERRAITE_REDSTONE_ORE_PLACED_KEY =
+            registerKey("terraite_redstone_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> TERRAITE_LAPIS_ORE_PLACED_KEY =
+            registerKey("terraite_lapis_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> TERRAITE_DIAMOND_ORE_PLACED_KEY =
+            registerKey("terraite_diamond_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> TERRAITE_EMERALD_ORE_PLACED_KEY =
+            registerKey("terraite_emerald_ore_placed");
+
+    // Dense Terraite ores
+    public static final ResourceKey<PlacedFeature> DENSE_TERRAITE_COAL_ORE_PLACED_KEY =
+            registerKey("dense_terraite_coal_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> DENSE_TERRAITE_COPPER_ORE_PLACED_KEY =
+            registerKey("dense_terraite_copper_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> DENSE_TERRAITE_IRON_ORE_PLACED_KEY =
+            registerKey("dense_terraite_iron_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> DENSE_TERRAITE_GOLD_ORE_PLACED_KEY =
+            registerKey("dense_terraite_gold_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> DENSE_TERRAITE_REDSTONE_ORE_PLACED_KEY =
+            registerKey("dense_terraite_redstone_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> DENSE_TERRAITE_LAPIS_ORE_PLACED_KEY =
+            registerKey("dense_terraite_lapis_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> DENSE_TERRAITE_DIAMOND_ORE_PLACED_KEY =
+            registerKey("dense_terraite_diamond_ore_placed");
+
+    public static final ResourceKey<PlacedFeature> DENSE_TERRAITE_EMERALD_ORE_PLACED_KEY =
+            registerKey("dense_terraite_emerald_ore_placed");
+
+
     public static void bootstrap(BootstrapContext<PlacedFeature> context) {
 
         HolderGetter<ConfiguredFeature<?, ?>> configuredFeatures =
@@ -227,6 +278,228 @@ public class ModPlacedFeatures {
                 ),
                 mossCaveVegetationPlacement(96)
         );
+
+        // NORMAL TERRAITE ORES
+        // Normal Terraite generates above the Dense Terraite layer.
+
+        // Coal: higher elevations
+        registerOre(
+                context,
+                TERRAITE_COAL_ORE_PLACED_KEY,
+                ModConfiguredFeatures.TERRAITE_COAL_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        10,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(64),
+                                VerticalAnchor.absolute(319)
+                        )
+                )
+        );
+
+        // Copper: middle elevations
+        registerOre(
+                context,
+                TERRAITE_COPPER_ORE_PLACED_KEY,
+                ModConfiguredFeatures.TERRAITE_COPPER_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        8,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(9),
+                                VerticalAnchor.absolute(112)
+                        )
+                )
+        );
+
+        // Iron: middle and lower elevations
+        registerOre(
+                context,
+                TERRAITE_IRON_ORE_PLACED_KEY,
+                ModConfiguredFeatures.TERRAITE_IRON_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        8,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(9),
+                                VerticalAnchor.absolute(80)
+                        )
+                )
+        );
+
+        // Gold: lower elevations
+        registerOre(
+                context,
+                TERRAITE_GOLD_ORE_PLACED_KEY,
+                ModConfiguredFeatures.TERRAITE_GOLD_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        5,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(9),
+                                VerticalAnchor.absolute(40)
+                        )
+                )
+        );
+
+        // Redstone: deepest normal Terraite
+        registerOre(
+                context,
+                TERRAITE_REDSTONE_ORE_PLACED_KEY,
+                ModConfiguredFeatures.TERRAITE_REDSTONE_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        5,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(9),
+                                VerticalAnchor.absolute(32)
+                        )
+                )
+        );
+
+        // Lapis: lower-middle elevations
+        registerOre(
+                context,
+                TERRAITE_LAPIS_ORE_PLACED_KEY,
+                ModConfiguredFeatures.TERRAITE_LAPIS_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        4,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(9),
+                                VerticalAnchor.absolute(64)
+                        )
+                )
+        );
+
+        // Diamond: deepest normal Terraite
+        registerOre(
+                context,
+                TERRAITE_DIAMOND_ORE_PLACED_KEY,
+                ModConfiguredFeatures.TERRAITE_DIAMOND_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        3,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(9),
+                                VerticalAnchor.absolute(24)
+                        )
+                )
+        );
+
+        // Emerald: distributed throughout normal Terraite
+        registerOre(
+                context,
+                TERRAITE_EMERALD_ORE_PLACED_KEY,
+                ModConfiguredFeatures.TERRAITE_EMERALD_ORE_KEY,
+                ModOrePlacements.rareOrePlacement(
+                        5,
+                        HeightRangePlacement.uniform(
+                                VerticalAnchor.absolute(9),
+                                VerticalAnchor.absolute(319)
+                        )
+                )
+        );
+
+        // DENSE TERRAITE ORES
+        // Dense Terraite occupies the deep layer, fading out towards Y=8.
+
+        registerOre(
+                context,
+                DENSE_TERRAITE_COAL_ORE_PLACED_KEY,
+                ModConfiguredFeatures.DENSE_TERRAITE_COAL_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        4,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(-24),
+                                VerticalAnchor.absolute(8)
+                        )
+                )
+        );
+
+        registerOre(
+                context,
+                DENSE_TERRAITE_COPPER_ORE_PLACED_KEY,
+                ModConfiguredFeatures.DENSE_TERRAITE_COPPER_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        4,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(-48),
+                                VerticalAnchor.absolute(8)
+                        )
+                )
+        );
+
+        registerOre(
+                context,
+                DENSE_TERRAITE_IRON_ORE_PLACED_KEY,
+                ModConfiguredFeatures.DENSE_TERRAITE_IRON_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        3,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(-64),
+                                VerticalAnchor.absolute(8)
+                        )
+                )
+        );
+
+        registerOre(
+                context,
+                DENSE_TERRAITE_GOLD_ORE_PLACED_KEY,
+                ModConfiguredFeatures.DENSE_TERRAITE_GOLD_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        2,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(-64),
+                                VerticalAnchor.absolute(0)
+                        )
+                )
+        );
+
+        registerOre(
+                context,
+                DENSE_TERRAITE_REDSTONE_ORE_PLACED_KEY,
+                ModConfiguredFeatures.DENSE_TERRAITE_REDSTONE_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        3,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(-64),
+                                VerticalAnchor.absolute(8)
+                        )
+                )
+        );
+
+        registerOre(
+                context,
+                DENSE_TERRAITE_LAPIS_ORE_PLACED_KEY,
+                ModConfiguredFeatures.DENSE_TERRAITE_LAPIS_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        2,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(-48),
+                                VerticalAnchor.absolute(8)
+                        )
+                )
+        );
+
+        registerOre(
+                context,
+                DENSE_TERRAITE_DIAMOND_ORE_PLACED_KEY,
+                ModConfiguredFeatures.DENSE_TERRAITE_DIAMOND_ORE_KEY,
+                ModOrePlacements.commonOrePlacement(
+                        2,
+                        HeightRangePlacement.triangle(
+                                VerticalAnchor.absolute(-64),
+                                VerticalAnchor.absolute(8)
+                        )
+                )
+        );
+
+        registerOre(
+                context,
+                DENSE_TERRAITE_EMERALD_ORE_PLACED_KEY,
+                ModConfiguredFeatures.DENSE_TERRAITE_EMERALD_ORE_KEY,
+                ModOrePlacements.rareOrePlacement(
+                        8,
+                        HeightRangePlacement.uniform(
+                                VerticalAnchor.absolute(-64),
+                                VerticalAnchor.absolute(8)
+                        )
+                )
+        );
     }
 
     // Surface placement: only the highest surface is targeted.
@@ -302,6 +575,23 @@ public class ModPlacedFeatures {
                 ),
 
                 BiomeFilter.biome()
+        );
+    }
+
+    private static void registerOre(
+            BootstrapContext<PlacedFeature> context,
+            ResourceKey<PlacedFeature> placedKey,
+            ResourceKey<ConfiguredFeature<?, ?>> configuredKey,
+            List<PlacementModifier> modifiers
+    ) {
+        HolderGetter<ConfiguredFeature<?, ?>> configuredFeatures =
+                context.lookup(Registries.CONFIGURED_FEATURE);
+
+        register(
+                context,
+                placedKey,
+                configuredFeatures.getOrThrow(configuredKey),
+                modifiers
         );
     }
 

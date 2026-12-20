@@ -26,9 +26,21 @@
     "elementalrealms:dense_polished_terraite_stairs",
     "elementalrealms:dense_polished_terraite_slab",
     "elementalrealms:dense_polished_terraite_wall",
-    "elementalrealms:terraite_bricks",
-    "elementalrealms:terraite_bricks_stairs",
-    "elementalrealms:terraite_bricks_slab",
-    "elementalrealms:terraite_bricks_wall"
+    "elementalrealms:terraite_coal_ore",
+    "elementalrealms:terraite_copper_ore",
+    "elementalrealms:terraite_iron_ore",
+    "elementalrealms:terraite_gold_ore",
+    "elementalrealms:terraite_redstone_ore",
+    "elementalrealms:terraite_lapis_ore",
+    "elementalrealms:terraite_diamond_ore",
+    "elementalrealms:terraite_emerald_ore",
+    "elementalrealms:dense_terraite_coal_ore",
+    "elementalrealms:dense_terraite_copper_ore",
+    "elementalrealms:dense_terraite_iron_ore",
+    "elementalrealms:dense_terraite_gold_ore",
+    "elementalrealms:dense_terraite_redstone_ore",
+    "elementalrealms:dense_terraite_lapis_ore",
+    "elementalrealms:dense_terraite_diamond_ore",
+    "elementalrealms:dense_terraite_emerald_ore"
   ]
 }

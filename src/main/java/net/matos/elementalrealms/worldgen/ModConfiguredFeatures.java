@@ -12,16 +12,21 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.util.valueproviders.UniformInt;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
+import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.RandomPatchConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.SimpleBlockConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.TreeConfiguration;
 import net.minecraft.world.level.levelgen.feature.featuresize.TwoLayersFeatureSize;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
+import net.minecraft.world.level.levelgen.structure.templatesystem.BlockMatchTest;
+
+import java.util.List;
 
 public class ModConfiguredFeatures {
 
@@ -49,6 +54,57 @@ public class ModConfiguredFeatures {
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> ANCIENT_ROOTS_KEY =
             registerKey("ancient_roots");
+
+    // Normal Terraite ores
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TERRAITE_COAL_ORE_KEY =
+            registerKey("terraite_coal_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TERRAITE_COPPER_ORE_KEY =
+            registerKey("terraite_copper_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TERRAITE_IRON_ORE_KEY =
+            registerKey("terraite_iron_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TERRAITE_GOLD_ORE_KEY =
+            registerKey("terraite_gold_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TERRAITE_REDSTONE_ORE_KEY =
+            registerKey("terraite_redstone_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TERRAITE_LAPIS_ORE_KEY =
+            registerKey("terraite_lapis_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TERRAITE_DIAMOND_ORE_KEY =
+            registerKey("terraite_diamond_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TERRAITE_EMERALD_ORE_KEY =
+            registerKey("terraite_emerald_ore");
+
+    // Dense Terraite ores
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DENSE_TERRAITE_COAL_ORE_KEY =
+            registerKey("dense_terraite_coal_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DENSE_TERRAITE_COPPER_ORE_KEY =
+            registerKey("dense_terraite_copper_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DENSE_TERRAITE_IRON_ORE_KEY =
+            registerKey("dense_terraite_iron_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DENSE_TERRAITE_GOLD_ORE_KEY =
+            registerKey("dense_terraite_gold_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DENSE_TERRAITE_REDSTONE_ORE_KEY =
+            registerKey("dense_terraite_redstone_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DENSE_TERRAITE_LAPIS_ORE_KEY =
+            registerKey("dense_terraite_lapis_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DENSE_TERRAITE_DIAMOND_ORE_KEY =
+            registerKey("dense_terraite_diamond_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DENSE_TERRAITE_EMERALD_ORE_KEY =
+            registerKey("dense_terraite_emerald_ore");
+
 
     public static void bootstrap(
             BootstrapContext<ConfiguredFeature<?, ?>> context
@@ -145,6 +201,79 @@ public class ModConfiguredFeatures {
                 ANCIENT_ROOTS_KEY,
                 ModFeatures.ANCIENT_ROOTS.get(),
                 NoneFeatureConfiguration.INSTANCE
+        );
+
+        // NORMAL TERRAITE ORES
+        registerOre(context, TERRAITE_COAL_ORE_KEY,
+                ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_COAL_ORE.get(), 8);
+
+        registerOre(context, TERRAITE_COPPER_ORE_KEY,
+                ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_COPPER_ORE.get(), 8);
+
+        registerOre(context, TERRAITE_IRON_ORE_KEY,
+                ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_IRON_ORE.get(), 7);
+
+        registerOre(context, TERRAITE_GOLD_ORE_KEY,
+                ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_GOLD_ORE.get(), 6);
+
+        registerOre(context, TERRAITE_REDSTONE_ORE_KEY,
+                ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_REDSTONE_ORE.get(), 7);
+
+        registerOre(context, TERRAITE_LAPIS_ORE_KEY,
+                ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_LAPIS_ORE.get(), 6);
+
+        registerOre(context, TERRAITE_DIAMOND_ORE_KEY,
+                ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_DIAMOND_ORE.get(), 5);
+
+        registerOre(context, TERRAITE_EMERALD_ORE_KEY,
+                ModBlocks.TERRAITE.get(), ModBlocks.TERRAITE_EMERALD_ORE.get(), 3);
+
+        // DENSE TERRAITE ORES
+        registerOre(context, DENSE_TERRAITE_COAL_ORE_KEY,
+                ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_COAL_ORE.get(), 6);
+
+        registerOre(context, DENSE_TERRAITE_COPPER_ORE_KEY,
+                ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_COPPER_ORE.get(), 6);
+
+        registerOre(context, DENSE_TERRAITE_IRON_ORE_KEY,
+                ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_IRON_ORE.get(), 5);
+
+        registerOre(context, DENSE_TERRAITE_GOLD_ORE_KEY,
+                ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_GOLD_ORE.get(), 4);
+
+        registerOre(context, DENSE_TERRAITE_REDSTONE_ORE_KEY,
+                ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_REDSTONE_ORE.get(), 5);
+
+        registerOre(context, DENSE_TERRAITE_LAPIS_ORE_KEY,
+                ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_LAPIS_ORE.get(), 4);
+
+        registerOre(context, DENSE_TERRAITE_DIAMOND_ORE_KEY,
+                ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_DIAMOND_ORE.get(), 3);
+
+        registerOre(context, DENSE_TERRAITE_EMERALD_ORE_KEY,
+                ModBlocks.DENSE_TERRAITE.get(), ModBlocks.DENSE_TERRAITE_EMERALD_ORE.get(), 2);
+    }
+
+    private static void registerOre(
+            BootstrapContext<ConfiguredFeature<?, ?>> context,
+            ResourceKey<ConfiguredFeature<?, ?>> key,
+            Block targetBlock,
+            Block oreBlock,
+            int veinSize
+    ) {
+        register(
+                context,
+                key,
+                Feature.ORE,
+                new OreConfiguration(
+                        List.of(
+                                OreConfiguration.target(
+                                        new BlockMatchTest(targetBlock),
+                                        oreBlock.defaultBlockState()
+                                )
+                        ),
+                        veinSize
+                )
         );
     }
 

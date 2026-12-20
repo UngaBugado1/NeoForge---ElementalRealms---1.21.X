@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "elementalrealms:block/dense_terraite_iron_ore"
+  }
+}
