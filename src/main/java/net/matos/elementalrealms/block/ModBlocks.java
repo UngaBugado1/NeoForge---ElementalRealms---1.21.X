@@ -276,24 +276,12 @@ public class ModBlocks {
 
 
 
-    public static final DeferredBlock<Block> ARCHAIC_LEAVES = registerBlock("archaic_leaves",
-            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)
-                    .lightLevel(state -> 3)) {
-                @Override
-                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
-                    return true;
-                }
-
-                @Override
-                public int getFlammability(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
-                    return 10;
-                }
-
-                @Override
-                public int getFireSpreadSpeed(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
-                    return 5;
-                }
-            });
+    public static final DeferredBlock<Block> ARCHAIC_LEAVES =
+            registerBlock("archaic_leaves",
+                    () -> new ArchaicLeavesBlock(
+                            BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)
+                                    .lightLevel(state -> 3)
+                    ));
 
 
     public static final DeferredBlock<Block> ARCHAIC_SAPLING = registerBlock("archaic_sapling",

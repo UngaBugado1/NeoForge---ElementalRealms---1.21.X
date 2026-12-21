@@ -1,3 +1,4 @@
+
 package net.matos.elementalrealms.worldgen;
 
 import net.matos.elementalrealms.ElementalRealms;
@@ -51,6 +52,14 @@ public class ModPlacedFeatures {
 
     public static final ResourceKey<PlacedFeature> EMBEROOT_CROP_PLACED_KEY =
             registerKey("emberoot_crop_placed");
+
+    // Mud shoreline
+    public static final ResourceKey<PlacedFeature> MUD_PLACED_KEY =
+            registerKey("mud_placed");
+
+    // Dense Terraite formations
+    public static final ResourceKey<PlacedFeature> DENSE_TERRAITE_FORMATION_PLACED_KEY =
+            registerKey("dense_terraite_formation_placed");
 
     // Cave vegetation
     public static final ResourceKey<PlacedFeature> CAVE_MOSS_GRASS_PLACED_KEY =
@@ -221,6 +230,48 @@ public class ModPlacedFeatures {
                         ModConfiguredFeatures.EMBEROOT_CROP_KEY
                 ),
                 mossSurfaceVegetationPlacement(2)
+        );
+
+        // MUD SHORELINE
+        register(
+                context,
+                MUD_PLACED_KEY,
+                configuredFeatures.getOrThrow(
+                        ModConfiguredFeatures.MUD_KEY
+                ),
+                List.of(
+                        CountPlacement.of(1),
+                        InSquarePlacement.spread(),
+                        PlacementUtils.HEIGHTMAP
+                )
+        );
+
+        // DENSE TERRAITE BOULDERS AND SPIRES
+        // The feature itself checks that the position is directly above moss.
+        register(
+                context,
+                DENSE_TERRAITE_FORMATION_PLACED_KEY,
+                configuredFeatures.getOrThrow(
+                        ModConfiguredFeatures.DENSE_TERRAITE_FORMATION_KEY
+                ),
+                List.of(
+                        RarityFilter.onAverageOnceEvery(16),
+                        InSquarePlacement.spread(),
+                        PlacementUtils.HEIGHTMAP,
+                        BlockPredicateFilter.forPredicate(
+                                BlockPredicate.allOf(
+                                        BlockPredicate.matchesBlocks(
+                                                new Vec3i(0, -1, 0),
+                                                Blocks.MOSS_BLOCK
+                                        ),
+                                        BlockPredicate.matchesBlocks(
+                                                new Vec3i(0, 0, 0),
+                                                Blocks.AIR
+                                        )
+                                )
+                        ),
+                        BiomeFilter.biome()
+                )
         );
 
 

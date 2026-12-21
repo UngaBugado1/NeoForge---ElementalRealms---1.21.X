@@ -1,3 +1,4 @@
+
 package net.matos.elementalrealms.worldgen.biome;
 
 import net.matos.elementalrealms.entity.ModEntities;
@@ -147,8 +148,20 @@ public class ModOverworldBiomes {
                 GenerationStep.Decoration.UNDERGROUND_ORES,
                 ModPlacedFeatures.DENSE_TERRAITE_EMERALD_ORE_PLACED_KEY);
 
-
         // SURFACE VEGETATION
+
+        // Mud shoreline
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.MUD_PLACED_KEY);
+
+        // Dense Terraite formations
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.DENSE_TERRAITE_FORMATION_PLACED_KEY);
+
         // Generate Emberoot before the other plants can occupy the moss surface.
         addFeature(
                 biomeBuilder,

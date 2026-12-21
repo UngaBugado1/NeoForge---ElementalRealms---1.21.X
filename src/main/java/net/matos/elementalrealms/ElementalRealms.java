@@ -22,6 +22,7 @@ import net.matos.elementalrealms.worldgen.tree.ModTrunkPlacers;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
 import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.entity.monster.Monster;
@@ -77,6 +78,15 @@ public class ElementalRealms {
     }
 
     private void registerSpawnPlacements(RegisterSpawnPlacementsEvent event) {
+
+        // Sniffer
+        event.register(
+                EntityType.SNIFFER,
+                SpawnPlacementTypes.ON_GROUND,
+                Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                Animal::checkAnimalSpawnRules,
+                RegisterSpawnPlacementsEvent.Operation.REPLACE
+        );
 
         event.register(
                 ModEntities.MOSSHROOM.get(),

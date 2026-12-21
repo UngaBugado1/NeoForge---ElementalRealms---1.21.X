@@ -85,13 +85,10 @@ public class ArchaicFoliagePlacer extends FoliagePlacer {
                     // Slightly extend the lower foliage towards the branches.
                     int verticalOffset = layer;
 
-                    tryPlaceLeaf(
-                            level,
-                            foliageSetter,
-                            random,
-                            config,
-                            center.offset(x, verticalOffset, z)
-                    );
+                    BlockPos leafPos = center.offset(x, verticalOffset, z);
+
+                    // Use vanilla leaf placement and decay behaviour.
+                    tryPlaceLeaf(level, foliageSetter, random, config, leafPos);
                 }
             }
         }

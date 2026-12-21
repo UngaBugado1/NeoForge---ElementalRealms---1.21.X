@@ -2,7 +2,6 @@ package net.matos.elementalrealms.worldgen;
 
 import net.matos.elementalrealms.ElementalRealms;
 import net.matos.elementalrealms.block.ModBlocks;
-import net.matos.elementalrealms.block.custom.EmberootCropBlock;
 import net.matos.elementalrealms.worldgen.tree.ArchaicTrunkPlacer;
 import net.matos.elementalrealms.worldgen.tree.ArchaicFoliagePlacer;
 import net.minecraft.core.registries.Registries;
@@ -57,6 +56,14 @@ public class ModConfiguredFeatures {
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> EMBEROOT_CROP_KEY =
             registerKey("emberoot_crop");
+
+    // Mud shoreline
+    public static final ResourceKey<ConfiguredFeature<?, ?>> MUD_KEY =
+            registerKey("mud");
+
+    // Dense Terraite formations
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DENSE_TERRAITE_FORMATION_KEY =
+            registerKey("dense_terraite_formation");
 
     // Normal Terraite ores
     public static final ResourceKey<ConfiguredFeature<?, ?>> TERRAITE_COAL_ORE_KEY =
@@ -214,6 +221,21 @@ public class ModConfiguredFeatures {
                 NoneFeatureConfiguration.INSTANCE
         );
 
+        // Mud shoreline
+        register(
+                context,
+                MUD_KEY,
+                ModFeatures.MUD.get(),
+                NoneFeatureConfiguration.INSTANCE
+        );
+
+        // Dense Terraite surface formations.
+        register(
+                context,
+                DENSE_TERRAITE_FORMATION_KEY,
+                ModFeatures.DENSE_TERRAITE_FORMATION.get(),
+                NoneFeatureConfiguration.INSTANCE
+        );
 
         // NORMAL TERRAITE ORES
         registerOre(context, TERRAITE_COAL_ORE_KEY,
