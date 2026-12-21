@@ -1,4 +1,4 @@
-// 1.21	2026-12-20T22:12:49.8503487	Loot Tables
+// 1.21	2026-12-20T22:51:39.8217694	Loot Tables
 0c2d02a5175ceb48dcbb9cd661487b6e1a1e029c data/elementalrealms/loot_table/blocks/ancient_light.json
 127e07d71d901db798ef2344e1c0ea4aa7fa13e0 data/elementalrealms/loot_table/blocks/archaic_button.json
 ca9edda266829a2f31698aff0b4d7c7a74116525 data/elementalrealms/loot_table/blocks/archaic_door.json
@@ -38,6 +38,7 @@ a8131825d88ddaf3b4861ee19d6ab03dc8041298 data/elementalrealms/loot_table/blocks/
 53a20a201e74abea8af72900c4e9ba117879de34 data/elementalrealms/loot_table/blocks/dense_terraite_tile_stairs.json
 6d8686ead94e1760e45462dbaf51814181e74600 data/elementalrealms/loot_table/blocks/dense_terraite_tile_wall.json
 a555e9bcc32e803163f870b06d5d065227470569 data/elementalrealms/loot_table/blocks/dense_terraite_wall_bricks.json
+9a23a73f5b2bd132dde3a4eca1bdb95546bcfcd8 data/elementalrealms/loot_table/blocks/emberoot_crop.json
 4260f108e5ff08aa2fea34463acd0c8157464069 data/elementalrealms/loot_table/blocks/glowing_fungus.json
 2089c5be281247653ed2cab4e6b04b74bacda21f data/elementalrealms/loot_table/blocks/mossed_terraite.json
 be7b7283b7ad2639287778952ad3a99cd3650283 data/elementalrealms/loot_table/blocks/polished_terraite.json

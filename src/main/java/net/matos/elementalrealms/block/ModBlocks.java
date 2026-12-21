@@ -1,3 +1,4 @@
+
 package net.matos.elementalrealms.block;
 
 import net.matos.elementalrealms.ElementalRealms;
@@ -343,6 +344,11 @@ public class ModBlocks {
             ));
 
 
+    // Emberoot Crop
+    public static final DeferredBlock<EmberootCropBlock> EMBEROOT_CROP = BLOCKS.register("emberoot_crop",
+            () -> new EmberootCropBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.POTATOES)));
+
+
     public static final DeferredBlock<Block> TERRAITE_COAL_ORE = registerBlock("terraite_coal_ore",
             () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
 
@@ -396,16 +402,16 @@ public class ModBlocks {
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
-            DeferredBlock<T> toReturn = BLOCKS.register(name, block);
-            registerBlockItem(name, toReturn);
-            return toReturn;
-        }
-
-        private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) {
-            ModItems.ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
-        }
-
-        public static void register(IEventBus eventBus) {
-            BLOCKS.register(eventBus);
-        }
+        DeferredBlock<T> toReturn = BLOCKS.register(name, block);
+        registerBlockItem(name, toReturn);
+        return toReturn;
     }
+
+    private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) {
+        ModItems.ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
+    }
+
+    public static void register(IEventBus eventBus) {
+        BLOCKS.register(eventBus);
+    }
+}

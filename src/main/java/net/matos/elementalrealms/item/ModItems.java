@@ -1,11 +1,14 @@
 package net.matos.elementalrealms.item;
 
 import net.matos.elementalrealms.ElementalRealms;
+import net.matos.elementalrealms.block.ModBlocks;
 import net.matos.elementalrealms.entity.ModEntities;
+import net.matos.elementalrealms.item.custom.EmberootBlockItem;
 import net.matos.elementalrealms.item.custom.*;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.neoforged.bus.api.IEventBus;
@@ -17,6 +20,21 @@ import java.util.List;
 
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ElementalRealms.MOD_ID);
+
+    public static final DeferredItem<Item> EMBEROOT =
+            ITEMS.registerItem(
+                    "emberoot",
+                    properties -> new EmberootBlockItem(
+                            ModBlocks.EMBEROOT_CROP.get(),
+                            properties
+                    ),
+                    new Item.Properties().food(
+                            new FoodProperties.Builder()
+                                    .nutrition(1)
+                                    .saturationModifier(0.3f)
+                                    .build()
+                    )
+            );
 
     public static final DeferredItem<Item> VERINDITE_CRYSTAL =
             ITEMS.registerItem("verindite_crystal", Item::new, new Item.Properties());
@@ -39,7 +57,7 @@ public class ModItems {
                     new Item.Properties()));
 
     public static final DeferredItem<Item> BUCKET_OF_MOSSHROOM = ITEMS.register("bucket_of_mosshroom",
-                    () -> new MosshroomBucketItem(new Item.Properties()));
+            () -> new MosshroomBucketItem(new Item.Properties()));
 
     public static final DeferredItem<Item> GOLDEN_ESSENCE = ITEMS.register("golden_essence",
             () -> new GoldenEssenceItem());
@@ -72,7 +90,7 @@ public class ModItems {
 
     public static final DeferredItem<PrimalClubItem> PRIMAL_CLUB =
             ITEMS.register("primal_club",
-            () -> new PrimalClubItem(new Item.Properties()));
+                    () -> new PrimalClubItem(new Item.Properties()));
 
 
 

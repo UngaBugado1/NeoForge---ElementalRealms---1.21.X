@@ -1,8 +1,9 @@
-
 package net.matos.elementalrealms.datagen;
 
 import net.matos.elementalrealms.block.ModBlocks;
-import net.minecraft.advancements.critereon.ItemPredicate;
+import net.matos.elementalrealms.block.custom.EmberootCropBlock;
+import net.matos.elementalrealms.item.ModItems;
+import net.minecraft.advancements.critereon.StatePropertiesPredicate;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
@@ -13,14 +14,11 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
-import net.minecraft.world.level.storage.loot.entries.AlternativesEntry;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.functions.ApplyBonusCount;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
-import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
-import net.minecraft.world.level.storage.loot.predicates.MatchTool;
+import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 
 import java.util.Set;
@@ -33,6 +31,21 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
     @Override
     protected void generate() {
+
+        // Emberoot: mature crops drop Emberoot, with Fortune support.
+        this.add(
+                ModBlocks.EMBEROOT_CROP.get(),
+                block -> createCropDrops(
+                        block,
+                        ModItems.EMBEROOT.get(),
+                        ModItems.EMBEROOT.get(),
+                        LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
+                                .setProperties(
+                                        StatePropertiesPredicate.Builder.properties()
+                                                .hasProperty(EmberootCropBlock.AGE, 7)
+                                )
+                )
+        );
 
         dropSelf(ModBlocks.TERRAITE.get());
         dropSelf(ModBlocks.TERRAITE_STAIRS.get());

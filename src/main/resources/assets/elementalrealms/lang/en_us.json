@@ -14,6 +14,7 @@
   "item.elementalrealms.tectorax_spawn_egg": "Tectorax Spawn Egg",
   "item.elementalrealms.rockspine_spawn_egg": "Rockspine Spawn Egg",
   "item.elementalrealms.primal_club": "Primal Club",
+  "item.elementalrealms.emberoot": "Emberoot",
 
   "block.elementalrealms.raw_ancient_meat": "Raw Ancient Meat",
   "block.elementalrealms.cooked_ancient_meat": "Cooked Ancient Meat",
@@ -93,6 +94,7 @@
   "block.elementalrealms.glowing_fungus": "Glowing Fungus",
   "block.elementalrealms.potted_glowing_fungus": "Potted Glowing Fungus",
   "block.elementalrealms.ancient_light": "Ancient Light",
+  "block.elementalrealms.emberoot_crop": "Emberoot Crop",
 
   "tooltip.elementalrealms.mosshroom_cap": "How could you do §4§lTHIS?§r",
 

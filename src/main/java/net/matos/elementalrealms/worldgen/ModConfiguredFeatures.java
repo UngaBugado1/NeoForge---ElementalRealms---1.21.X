@@ -1,8 +1,8 @@
-
 package net.matos.elementalrealms.worldgen;
 
 import net.matos.elementalrealms.ElementalRealms;
 import net.matos.elementalrealms.block.ModBlocks;
+import net.matos.elementalrealms.block.custom.EmberootCropBlock;
 import net.matos.elementalrealms.worldgen.tree.ArchaicTrunkPlacer;
 import net.matos.elementalrealms.worldgen.tree.ArchaicFoliagePlacer;
 import net.minecraft.core.registries.Registries;
@@ -54,6 +54,9 @@ public class ModConfiguredFeatures {
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> ANCIENT_ROOTS_KEY =
             registerKey("ancient_roots");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> EMBEROOT_CROP_KEY =
+            registerKey("emberoot_crop");
 
     // Normal Terraite ores
     public static final ResourceKey<ConfiguredFeature<?, ?>> TERRAITE_COAL_ORE_KEY =
@@ -201,6 +204,20 @@ public class ModConfiguredFeatures {
                 ANCIENT_ROOTS_KEY,
                 ModFeatures.ANCIENT_ROOTS.get(),
                 NoneFeatureConfiguration.INSTANCE
+        );
+
+        // Fully grown Emberoot crop; its block can survive on moss.
+        register(
+                context,
+                EMBEROOT_CROP_KEY,
+                Feature.SIMPLE_BLOCK,
+                new SimpleBlockConfiguration(
+                        BlockStateProvider.simple(
+                                ModBlocks.EMBEROOT_CROP.get()
+                                        .defaultBlockState()
+                                        .setValue(EmberootCropBlock.AGE, 7)
+                        )
+                )
         );
 
         // NORMAL TERRAITE ORES

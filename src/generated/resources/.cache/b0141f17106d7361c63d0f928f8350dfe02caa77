@@ -1,4 +1,4 @@
-// 1.21	2026-12-19T23:39:16.8037014	Item Models: elementalrealms
+// 1.21	2026-12-20T22:51:39.8232839	Item Models: elementalrealms
 cde9552bc679449c15894234549ea44773a46b52 assets/elementalrealms/models/item/ancient_stew.json
 6589c57ee21c350b912dd544d2b3bb3463d2207b assets/elementalrealms/models/item/archaic_button.json
 0018dfa13d7b7e0756d279e656449801a6627867 assets/elementalrealms/models/item/archaic_door.json
@@ -10,6 +10,7 @@ f288261c7d8b5e0998343d370dff06176f111d8b assets/elementalrealms/models/item/buck
 956bd1b1e46f9b6d361a0e12c18ca29a882e0b2c assets/elementalrealms/models/item/dense_polished_terraite_wall.json
 e2437d2abcfeb997a07927f16f46a1b8558dfa96 assets/elementalrealms/models/item/dense_terraite_tile_wall.json
 dcece9f23a0e410bdc3f543020c12f8e8e0eb94d assets/elementalrealms/models/item/dense_terraite_wall_bricks.json
+9422f1a20aaf76b57aae669edd499ddf6987fe64 assets/elementalrealms/models/item/emberoot.json
 c16964b8de10956d87a970d15b919f5256407b78 assets/elementalrealms/models/item/fungus_spores.json
 d25033ccbd333f9ae03640e4890b835240aaef1b assets/elementalrealms/models/item/glowing_fungus.json
 57432e98a1687041c6cebe6b882c622e12692ee3 assets/elementalrealms/models/item/golden_essence.json

@@ -1,4 +1,3 @@
-
 package net.matos.elementalrealms.worldgen.biome;
 
 import net.matos.elementalrealms.entity.ModEntities;
@@ -184,6 +183,11 @@ public class ModOverworldBiomes {
                 biomeBuilder,
                 GenerationStep.Decoration.VEGETAL_DECORATION,
                 ModPlacedFeatures.ANCIENT_ROOTS_PLACED_KEY);
+
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.EMBEROOT_CROP_PLACED_KEY);
 
 
         // CAVE VEGETATION

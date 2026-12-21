@@ -1,4 +1,3 @@
-
 package net.matos.elementalrealms.datagen;
 
 import net.matos.elementalrealms.ElementalRealms;
@@ -7,6 +6,8 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.*;
+import net.matos.elementalrealms.block.custom.EmberootCropBlock;
+import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -23,6 +24,21 @@ public class ModBlockStateProvider extends BlockStateProvider {
 
     @Override
     protected void registerStatesAndModels() {
+
+    // Emberoot Crop
+        getVariantBuilder(ModBlocks.EMBEROOT_CROP.get()).forAllStates(state -> {
+            int age = state.getValue(EmberootCropBlock.AGE);
+            int textureStage = Math.min(age, 6);
+
+            return ConfiguredModel.builder()
+                    .modelFile(models()
+                            .crop(
+                                    "emberoot_crop_stage" + textureStage,
+                                    modLoc("block/emberoot_crop_stage" + textureStage)
+                            )
+                            .renderType("cutout"))
+                    .build();
+        });
 
         blockWithItem(ModBlocks.TERRAITE);
         stairsBlock(((StairBlock) ModBlocks.TERRAITE_STAIRS.get()), blockTexture(ModBlocks.TERRAITE.get()));

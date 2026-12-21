@@ -1,4 +1,3 @@
-
 package net.matos.elementalrealms.datagen;
 
 import net.matos.elementalrealms.ElementalRealms;
@@ -19,6 +18,7 @@ public class ModItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
+        basicItem(ModItems.EMBEROOT.get());
         basicItem(ModItems.ANCIENT_STEW.get());
         basicItem(ModItems.FUNGUS_SPORES.get());
         basicItem(ModItems.VERINDITE_CRYSTAL.get());

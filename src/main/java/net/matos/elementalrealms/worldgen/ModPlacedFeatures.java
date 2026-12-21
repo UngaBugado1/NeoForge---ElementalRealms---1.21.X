@@ -1,4 +1,3 @@
-
 package net.matos.elementalrealms.worldgen;
 
 import net.matos.elementalrealms.ElementalRealms;
@@ -49,6 +48,9 @@ public class ModPlacedFeatures {
 
     public static final ResourceKey<PlacedFeature> ANCIENT_ROOTS_PLACED_KEY =
             registerKey("ancient_roots_placed");
+
+    public static final ResourceKey<PlacedFeature> EMBEROOT_CROP_PLACED_KEY =
+            registerKey("emberoot_crop_placed");
 
     // Cave vegetation
     public static final ResourceKey<PlacedFeature> CAVE_MOSS_GRASS_PLACED_KEY =
@@ -208,6 +210,16 @@ public class ModPlacedFeatures {
                         ModConfiguredFeatures.ANCIENT_ROOTS_KEY
                 ),
                 mossSurfaceVegetationPlacement(2)
+        );
+
+        // Emberoot growing naturally on the surface moss.
+        register(
+                context,
+                EMBEROOT_CROP_PLACED_KEY,
+                configuredFeatures.getOrThrow(
+                        ModConfiguredFeatures.EMBEROOT_CROP_KEY
+                ),
+                mossSurfaceVegetationPlacement(3)
         );
 
         // CAVE VEGETATION
