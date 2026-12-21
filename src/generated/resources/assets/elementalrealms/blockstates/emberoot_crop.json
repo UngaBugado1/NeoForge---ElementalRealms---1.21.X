@@ -1,27 +1,51 @@
 {
   "variants": {
-    "age=0": {
+    "age=0,natural=false": {
       "model": "elementalrealms:block/emberoot_crop_stage0"
     },
-    "age=1": {
+    "age=0,natural=true": {
+      "model": "elementalrealms:block/emberoot_crop_stage0"
+    },
+    "age=1,natural=false": {
       "model": "elementalrealms:block/emberoot_crop_stage1"
     },
-    "age=2": {
+    "age=1,natural=true": {
+      "model": "elementalrealms:block/emberoot_crop_stage1"
+    },
+    "age=2,natural=false": {
       "model": "elementalrealms:block/emberoot_crop_stage2"
     },
-    "age=3": {
+    "age=2,natural=true": {
+      "model": "elementalrealms:block/emberoot_crop_stage2"
+    },
+    "age=3,natural=false": {
       "model": "elementalrealms:block/emberoot_crop_stage3"
     },
-    "age=4": {
+    "age=3,natural=true": {
+      "model": "elementalrealms:block/emberoot_crop_stage3"
+    },
+    "age=4,natural=false": {
       "model": "elementalrealms:block/emberoot_crop_stage4"
     },
-    "age=5": {
+    "age=4,natural=true": {
+      "model": "elementalrealms:block/emberoot_crop_stage4"
+    },
+    "age=5,natural=false": {
       "model": "elementalrealms:block/emberoot_crop_stage5"
     },
-    "age=6": {
+    "age=5,natural=true": {
+      "model": "elementalrealms:block/emberoot_crop_stage5"
+    },
+    "age=6,natural=false": {
       "model": "elementalrealms:block/emberoot_crop_stage6"
     },
-    "age=7": {
+    "age=6,natural=true": {
+      "model": "elementalrealms:block/emberoot_crop_stage6"
+    },
+    "age=7,natural=false": {
+      "model": "elementalrealms:block/emberoot_crop_stage6"
+    },
+    "age=7,natural=true": {
       "model": "elementalrealms:block/emberoot_crop_stage6"
     }
   }

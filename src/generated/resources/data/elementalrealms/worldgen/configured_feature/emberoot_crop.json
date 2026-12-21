@@ -1,14 +1,4 @@
 {
-  "type": "minecraft:simple_block",
-  "config": {
-    "to_place": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "Name": "elementalrealms:emberoot_crop",
-        "Properties": {
-          "age": "7"
-        }
-      }
-    }
-  }
+  "type": "elementalrealms:emberoot_surface",
+  "config": {}
 }

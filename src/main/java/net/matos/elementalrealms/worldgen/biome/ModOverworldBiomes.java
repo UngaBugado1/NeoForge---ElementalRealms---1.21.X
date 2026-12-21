@@ -149,6 +149,12 @@ public class ModOverworldBiomes {
 
 
         // SURFACE VEGETATION
+        // Generate Emberoot before the other plants can occupy the moss surface.
+        addFeature(
+                biomeBuilder,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacedFeatures.EMBEROOT_CROP_PLACED_KEY);
+
         addFeature(
                 biomeBuilder,
                 GenerationStep.Decoration.VEGETAL_DECORATION,
@@ -183,11 +189,6 @@ public class ModOverworldBiomes {
                 biomeBuilder,
                 GenerationStep.Decoration.VEGETAL_DECORATION,
                 ModPlacedFeatures.ANCIENT_ROOTS_PLACED_KEY);
-
-        addFeature(
-                biomeBuilder,
-                GenerationStep.Decoration.VEGETAL_DECORATION,
-                ModPlacedFeatures.EMBEROOT_CROP_PLACED_KEY);
 
 
         // CAVE VEGETATION

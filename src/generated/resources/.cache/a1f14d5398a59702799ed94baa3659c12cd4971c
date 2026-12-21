@@ -1,4 +1,4 @@
-// 1.21	2026-12-20T23:20:39.9843443	Block States: elementalrealms
+// 1.21	2026-12-21T10:12:00.8371541	Block States: elementalrealms
 45157939160d6a014e24f64561b7c9c11b55ab41 assets/elementalrealms/blockstates/ancient_light.json
 0c39875edb9e69013e7d209039a0d339b9568747 assets/elementalrealms/blockstates/ancient_roots.json
 3b4b3f30a1c2f268c109add24899ac916f78ca25 assets/elementalrealms/blockstates/ancient_roots_plant.json
@@ -40,7 +40,7 @@ a07dee7e83eaea21daa1a9104d8791a1a823b8e5 assets/elementalrealms/blockstates/dens
 d2811f64c055fe57e5fb4f7e02f6b21e8258084c assets/elementalrealms/blockstates/dense_terraite_tile_stairs.json
 c17da5787f83ffefa04058c61c8712385bda0840 assets/elementalrealms/blockstates/dense_terraite_tile_wall.json
 62153f638b5a9005b6e91de525a7420ccce28d25 assets/elementalrealms/blockstates/dense_terraite_wall_bricks.json
-eac01d62ce58e9940e0c74d66e75eae45c868104 assets/elementalrealms/blockstates/emberoot_crop.json
+5ed569f5606e67138041d47b21f5446570069f2a assets/elementalrealms/blockstates/emberoot_crop.json
 8037ce36d789718f74244cf0bc9e158fbf5f826c assets/elementalrealms/blockstates/glowing_fungus.json
 ef4cf781863bb237afdf72d2d33484ee4366f09a assets/elementalrealms/blockstates/mossed_terraite.json
 5abeb1b1ee141edf3738457cc74a75be20923fba assets/elementalrealms/blockstates/polished_terraite.json

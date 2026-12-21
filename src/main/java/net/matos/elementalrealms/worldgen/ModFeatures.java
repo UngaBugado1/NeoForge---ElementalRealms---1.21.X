@@ -2,6 +2,7 @@ package net.matos.elementalrealms.worldgen;
 
 import net.matos.elementalrealms.ElementalRealms;
 import net.matos.elementalrealms.worldgen.feature.AncientRootsFeature;
+import net.matos.elementalrealms.worldgen.feature.EmberootSurfaceFeature;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
@@ -21,6 +22,14 @@ public class ModFeatures {
             FEATURES.register(
                     "ancient_roots",
                     () -> new AncientRootsFeature(
+                            NoneFeatureConfiguration.CODEC
+                    )
+            );
+
+    public static final DeferredHolder<Feature<?>, Feature<NoneFeatureConfiguration>> EMBEROOT_SURFACE =
+            FEATURES.register(
+                    "emberoot_surface",
+                    () -> new EmberootSurfaceFeature(
                             NoneFeatureConfiguration.CODEC
                     )
             );

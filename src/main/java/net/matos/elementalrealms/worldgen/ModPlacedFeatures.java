@@ -212,15 +212,17 @@ public class ModPlacedFeatures {
                 mossSurfaceVegetationPlacement(2)
         );
 
-        // Emberoot growing naturally on the surface moss.
+        // Emberoot: checks every surface column in the current chunk.
+        // The custom feature checks the biome at each candidate position.
         register(
                 context,
                 EMBEROOT_CROP_PLACED_KEY,
                 configuredFeatures.getOrThrow(
                         ModConfiguredFeatures.EMBEROOT_CROP_KEY
                 ),
-                mossSurfaceVegetationPlacement(3)
+                mossSurfaceVegetationPlacement(2)
         );
+
 
         // CAVE VEGETATION
 

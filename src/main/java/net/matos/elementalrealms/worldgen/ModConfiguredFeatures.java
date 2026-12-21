@@ -206,19 +206,14 @@ public class ModConfiguredFeatures {
                 NoneFeatureConfiguration.INSTANCE
         );
 
-        // Fully grown Emberoot crop; its block can survive on moss.
+        // Emberoot naturally generating on surface moss.
         register(
                 context,
                 EMBEROOT_CROP_KEY,
-                Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(
-                        BlockStateProvider.simple(
-                                ModBlocks.EMBEROOT_CROP.get()
-                                        .defaultBlockState()
-                                        .setValue(EmberootCropBlock.AGE, 7)
-                        )
-                )
+                ModFeatures.EMBEROOT_SURFACE.get(),
+                NoneFeatureConfiguration.INSTANCE
         );
+
 
         // NORMAL TERRAITE ORES
         registerOre(context, TERRAITE_COAL_ORE_KEY,
